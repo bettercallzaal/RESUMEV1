@@ -1,4 +1,4 @@
-/* Reset and Base Styles */
+/* Minimal styling inspired by terminally.online and kasra.codes */
 * {
     margin: 0;
     padding: 0;
@@ -6,37 +6,44 @@
 }
 
 body {
-    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
     line-height: 1.6;
     color: #333;
-    background-color: #fafafa;
+    background-color: #fff;
 }
 
 .container {
-    max-width: 1000px;
+    max-width: 800px;
     margin: 0 auto;
-    padding: 0 20px;
+    padding: 40px 20px;
 }
 
-/* Typography */
-h1, h2, h3 {
+/* Typography - minimal like terminally.online */
+h1 {
+    font-size: 2rem;
     font-weight: 600;
     margin-bottom: 1rem;
-}
-
-h1 {
-    font-size: 2.5rem;
     color: #1a1a1a;
 }
 
+h1 .handle {
+    font-weight: 400;
+    color: #666;
+}
+
 h2 {
-    font-size: 2rem;
-    color: #2a2a2a;
-    margin-bottom: 2rem;
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin: 2rem 0 1rem 0;
+    color: #333;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 0.5rem;
 }
 
 h3 {
-    font-size: 1.3rem;
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
     color: #333;
 }
 
@@ -45,14 +52,24 @@ p {
     color: #555;
 }
 
+.intro {
+    font-size: 1.1rem;
+    margin-bottom: 1.5rem;
+    color: #555;
+}
+
+.status {
+    margin-bottom: 2rem;
+    color: #666;
+}
+
+/* Links - terminally.online style */
 a {
     color: #0066cc;
     text-decoration: none;
-    transition: color 0.2s ease;
 }
 
 a:hover {
-    color: #0052a3;
     text-decoration: underline;
 }
 
@@ -65,317 +82,157 @@ a:hover {
     color: #008833;
 }
 
-/* Hero Section */
-.hero {
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-    color: white;
-    padding: 4rem 0;
-    text-align: center;
+.code-link {
+    color: #0066cc;
+    font-weight: 500;
 }
 
-.hero h1 {
-    color: white;
-    margin-bottom: 1rem;
-}
-
-.handle {
-    font-weight: 400;
-    opacity: 0.9;
-}
-
-.intro {
-    font-size: 1.2rem;
-    margin-bottom: 2rem;
-    max-width: 800px;
-    margin-left: auto;
-    margin-right: auto;
-    color: rgba(255, 255, 255, 0.95);
-}
-
-.status {
-    background: rgba(255, 255, 255, 0.1);
-    border-radius: 8px;
-    padding: 1.5rem;
-    margin-top: 2rem;
-    backdrop-filter: blur(10px);
-}
-
-.status p {
-    margin-bottom: 0.5rem;
-    color: rgba(255, 255, 255, 0.95);
-}
-
-/* Section Styles */
-section {
-    padding: 4rem 0;
-}
-
-section:nth-child(even) {
-    background-color: white;
-}
-
-/* Services Grid */
-.service-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-    gap: 2rem;
-    margin-top: 2rem;
-}
-
-.service-card {
-    background: white;
-    padding: 2rem;
-    border-radius: 8px;
-    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
-    border-left: 4px solid #667eea;
-}
-
-.service-card h3 {
-    margin-bottom: 1rem;
-    color: #333;
-}
-
-.service-card ul {
+/* Lists - terminally.online style */
+ul {
     list-style: none;
     padding-left: 0;
+    margin-bottom: 1rem;
 }
 
-.service-card li {
-    margin-bottom: 0.8rem;
+li {
+    margin: 0.5rem 0;
     padding-left: 1rem;
     position: relative;
 }
 
-.service-card li:before {
+li:before {
     content: "•";
-    color: #667eea;
-    font-weight: bold;
     position: absolute;
     left: 0;
-}
-
-/* Work Section */
-.work-item {
-    margin-bottom: 3rem;
-    padding-bottom: 2rem;
-    border-bottom: 1px solid #eee;
-}
-
-.work-item:last-child {
-    border-bottom: none;
-}
-
-.work-item h3 {
-    color: #333;
-    margin-bottom: 0.5rem;
-}
-
-.work-item p {
     color: #666;
-    font-style: italic;
-    margin-bottom: 1rem;
 }
 
-.work-item ul {
-    list-style: none;
-    padding-left: 0;
-}
-
-.work-item li {
-    margin-bottom: 0.5rem;
-    padding-left: 1.5rem;
-    position: relative;
-}
-
-.work-item li:before {
-    content: "✓";
-    color: #00aa44;
-    font-weight: bold;
-    position: absolute;
-    left: 0;
-}
-
-/* Smart Contracts */
-.contracts {
-    background: #f8f9fa;
-}
-
-.contract-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
-    gap: 2rem;
-    margin-top: 2rem;
-}
-
-.contract-card {
-    background: white;
-    padding: 2rem;
-    border-radius: 8px;
-    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
-}
-
-.contract-address {
-    display: block;
-    font-family: 'JetBrains Mono', 'Fira Code', monospace;
-    font-size: 0.9rem;
-    background: #f5f5f5;
-    padding: 0.5rem;
-    border-radius: 4px;
-    margin: 1rem 0;
-    word-break: break-all;
-    color: #333;
-}
-
-/* Network Section */
-.network-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-    gap: 2rem;
-    margin-top: 2rem;
-}
-
-.network-category {
-    background: white;
-    padding: 2rem;
-    border-radius: 8px;
-    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
-}
-
-.network-category ul {
-    list-style: none;
-    padding-left: 0;
-}
-
-.network-category li {
-    margin-bottom: 0.8rem;
-    padding-left: 1rem;
-    position: relative;
-    color: #555;
-}
-
-.network-category li:before {
-    content: "→";
-    color: #667eea;
-    font-weight: bold;
-    position: absolute;
-    left: 0;
-}
-
-/* About Section */
-.about {
-    background: #f8f9fa;
-    text-align: center;
-}
-
-.about p {
-    max-width: 800px;
-    margin: 0 auto 1rem auto;
-    font-size: 1.1rem;
-}
-
-/* Contact Section */
-.contact-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-    gap: 3rem;
+/* Sections - minimal spacing */
+section {
     margin: 2rem 0;
 }
 
-.contact-info ul,
-.availability ul {
-    list-style: none;
-    padding-left: 0;
+/* Timeline - grandtimeline.org inspired */
+.timeline-section {
+    margin: 3rem 0;
 }
 
-.contact-info li,
-.availability li {
-    margin-bottom: 1rem;
-    color: #555;
+.timeline {
+    position: relative;
+    padding-left: 2rem;
 }
 
-.cta {
-    text-align: center;
-    margin-top: 3rem;
-    padding: 2rem;
-    background: #f8f9fa;
-    border-radius: 8px;
+.timeline:before {
+    content: '';
+    position: absolute;
+    left: 0.5rem;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: #eee;
 }
 
-.cta p {
-    font-size: 1.1rem;
-    max-width: 600px;
-    margin: 0 auto 1rem auto;
+.timeline-item {
+    position: relative;
+    margin-bottom: 2rem;
+    padding-left: 2rem;
 }
 
-/* Footer */
-footer {
-    background: #333;
-    color: white;
-    text-align: center;
-    padding: 2rem 0;
+.timeline-marker {
+    position: absolute;
+    left: -1.5rem;
+    top: 0.3rem;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: #0066cc;
+    border: 2px solid #fff;
+    box-shadow: 0 0 0 2px #eee;
 }
 
-footer p {
-    color: rgba(255, 255, 255, 0.8);
-    margin: 0;
+.timeline-item[data-highlight="true"] .timeline-marker {
+    background: #00aa44;
+    box-shadow: 0 0 0 2px #00aa44;
+}
+
+.timeline-item[data-future="true"] .timeline-marker {
+    background: #ff6b00;
+    box-shadow: 0 0 0 2px #ff6b00;
+}
+
+.timeline-content h3 {
+    margin-bottom: 0.5rem;
+    color: #333;
+}
+
+.timeline-content p {
+    color: #666;
+    margin-bottom: 0;
+}
+
+/* Smart Contract Addresses */
+.contract-address {
+    font-family: 'JetBrains Mono', 'Fira Code', monospace;
+    font-size: 0.9rem;
+    background: #f5f5f5;
+    padding: 2px 6px;
+    border-radius: 3px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.contract-address:hover {
+    background: #e9ecef;
 }
 
 /* Responsive Design */
 @media (max-width: 768px) {
     .container {
-        padding: 0 15px;
+        padding: 20px 15px;
     }
     
     h1 {
-        font-size: 2rem;
+        font-size: 1.8rem;
     }
     
     h2 {
-        font-size: 1.5rem;
+        font-size: 1.3rem;
     }
     
-    .intro {
-        font-size: 1.1rem;
+    .timeline {
+        padding-left: 1.5rem;
     }
     
-    .service-grid,
-    .contract-grid,
-    .network-grid {
-        grid-template-columns: 1fr;
+    .timeline-item {
+        padding-left: 1.5rem;
     }
     
-    .hero {
-        padding: 3rem 0;
-    }
-    
-    section {
-        padding: 3rem 0;
-    }
-    
-    .service-card,
-    .contract-card,
-    .network-category {
-        padding: 1.5rem;
+    .timeline-marker {
+        left: -1.2rem;
+        width: 10px;
+        height: 10px;
     }
 }
 
 @media (max-width: 480px) {
+    .container {
+        padding: 20px 10px;
+    }
+    
     h1 {
-        font-size: 1.8rem;
+        font-size: 1.6rem;
     }
     
     .intro {
         font-size: 1rem;
     }
     
-    .status {
-        padding: 1rem;
+    .timeline {
+        padding-left: 1rem;
     }
     
-    .service-card,
-    .contract-card,
-    .network-category {
-        padding: 1rem;
+    .timeline-item {
+        padding-left: 1rem;
     }
 }
 
@@ -384,49 +241,24 @@ html {
     scroll-behavior: smooth;
 }
 
-/* Loading Animation */
-@keyframes fadeInUp {
-    from {
-        opacity: 0;
-        transform: translateY(30px);
-    }
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
-}
-
-.fade-in {
-    animation: fadeInUp 0.6s ease-out;
-}
-
-/* Hover Effects */
-.service-card:hover,
-.contract-card:hover,
-.network-category:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
-    transition: all 0.3s ease;
-}
-
 /* Focus States for Accessibility */
-a:focus,
-button:focus {
-    outline: 2px solid #667eea;
+a:focus {
+    outline: 2px solid #0066cc;
     outline-offset: 2px;
 }
 
 /* Print Styles */
 @media print {
-    .hero {
-        background: white;
+    body {
         color: black;
     }
     
-    .service-card,
-    .contract-card,
-    .network-category {
-        box-shadow: none;
-        border: 1px solid #ddd;
+    .timeline:before {
+        background: #000;
+    }
+    
+    .timeline-marker {
+        background: #000 !important;
+        box-shadow: none !important;
     }
 }
