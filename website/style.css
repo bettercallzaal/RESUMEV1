@@ -8,8 +8,8 @@
 body {
     font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
     line-height: 1.6;
-    color: #333;
-    background-color: #fff;
+    color: #e0ddaa;
+    background-color: #141e27;
     overflow-x: hidden;
 }
 
@@ -20,7 +20,7 @@ body {
     left: 0;
     width: 100%;
     height: 100vh;
-    background: #fff;
+    background: #141e27;
     z-index: 1000;
     display: flex;
     flex-direction: column;
@@ -38,20 +38,22 @@ body {
     font-size: 3rem;
     font-weight: 700;
     margin-bottom: 0.5rem;
-    color: #000;
+    color: #e0ddaa;
     letter-spacing: 2px;
 }
 
 .nav-header h3 {
     font-size: 1.2rem;
     font-weight: 400;
-    color: #666;
+    color: #e0ddaa;
     margin-bottom: 1rem;
+    opacity: 0.8;
 }
 
 .tagline {
     font-size: 1rem;
-    color: #888;
+    color: #e0ddaa;
+    opacity: 0.7;
     max-width: 600px;
     margin: 0 auto 3rem auto;
     line-height: 1.5;
@@ -72,15 +74,18 @@ body {
 
 .nav-link {
     font-size: 1.5rem;
-    color: #333;
+    color: #e0ddaa;
     text-decoration: none;
     font-weight: 300;
-    transition: color 0.2s ease;
+    transition: all 0.2s ease;
     cursor: pointer;
+    opacity: 0.8;
 }
 
 .nav-link:hover {
-    color: #0066cc;
+    color: #e0ddaa;
+    opacity: 1;
+    transform: translateX(5px);
 }
 
 .social-links {
@@ -92,14 +97,17 @@ body {
 }
 
 .social-links a {
-    color: #666;
+    color: #e0ddaa;
     text-decoration: none;
     font-size: 1rem;
-    transition: color 0.2s ease;
+    transition: all 0.2s ease;
+    opacity: 0.6;
 }
 
 .social-links a:hover {
-    color: #0066cc;
+    color: #e0ddaa;
+    opacity: 1;
+    transform: translateY(-2px);
 }
 
 /* Main Content Area - arunphilips.com style */
@@ -109,7 +117,7 @@ body {
     left: 0;
     width: 100%;
     height: 100vh;
-    background: #fff;
+    background: #141e27;
     z-index: 999;
     transform: translateX(100%);
     transition: transform 0.3s ease;
@@ -127,13 +135,16 @@ body {
     left: 2rem;
     cursor: pointer;
     font-size: 1.2rem;
-    color: #666;
+    color: #e0ddaa;
     z-index: 1001;
-    transition: color 0.2s ease;
+    transition: all 0.2s ease;
+    opacity: 0.7;
 }
 
 .back-button:hover {
-    color: #0066cc;
+    color: #e0ddaa;
+    opacity: 1;
+    transform: translateX(-3px);
 }
 
 /* Content Sections */
@@ -152,13 +163,14 @@ body {
     font-size: 2.5rem;
     font-weight: 700;
     margin-bottom: 1rem;
-    color: #000;
+    color: #e0ddaa;
     text-transform: lowercase;
 }
 
 .section-intro {
     font-size: 1.2rem;
-    color: #666;
+    color: #e0ddaa;
+    opacity: 0.8;
     margin-bottom: 3rem;
     line-height: 1.6;
 }
@@ -166,14 +178,17 @@ body {
 /* Back Links */
 .back-link {
     margin-top: 3rem;
-    color: #666;
+    color: #e0ddaa;
     cursor: pointer;
     font-size: 1.1rem;
-    transition: color 0.2s ease;
+    transition: all 0.2s ease;
+    opacity: 0.7;
 }
 
 .back-link:hover {
-    color: #0066cc;
+    color: #e0ddaa;
+    opacity: 1;
+    transform: translateX(-3px);
 }
 
 /* Typography */
@@ -181,34 +196,42 @@ h3 {
     font-size: 1.3rem;
     font-weight: 600;
     margin-bottom: 0.5rem;
-    color: #333;
+    color: #e0ddaa;
 }
 
 p {
     margin-bottom: 1rem;
-    color: #555;
+    color: #e0ddaa;
+    opacity: 0.8;
     line-height: 1.6;
 }
 
 /* Links */
 a {
-    color: #0066cc;
+    color: #e0ddaa;
     text-decoration: none;
-    transition: color 0.2s ease;
+    transition: all 0.2s ease;
+    border-bottom: 1px solid transparent;
 }
 
 a:hover {
-    color: #004499;
-    text-decoration: underline;
+    color: #e0ddaa;
+    border-bottom: 1px solid #e0ddaa;
+    opacity: 1;
 }
 
 .project-link {
-    color: #00aa44;
+    color: #e0ddaa;
     font-weight: 500;
+    background: rgba(224, 221, 170, 0.1);
+    padding: 2px 6px;
+    border-radius: 4px;
+    border-bottom: none;
 }
 
 .project-link:hover {
-    color: #008833;
+    background: rgba(224, 221, 170, 0.2);
+    transform: translateY(-1px);
 }
 
 /* Lists */
@@ -229,8 +252,9 @@ li:before {
     content: "•";
     position: absolute;
     left: 0;
-    color: #0066cc;
+    color: #e0ddaa;
     font-weight: bold;
+    opacity: 0.6;
 }
 
 /* Timeline - grandtimeline.org inspired */
@@ -247,7 +271,7 @@ li:before {
     top: 0;
     bottom: 0;
     width: 2px;
-    background: #eee;
+    background: rgba(224, 221, 170, 0.3);
 }
 
 .timeline-item {
@@ -269,20 +293,21 @@ li:before {
     width: 14px;
     height: 14px;
     border-radius: 50%;
-    background: #0066cc;
-    border: 3px solid #fff;
-    box-shadow: 0 0 0 2px #eee;
+    background: #e0ddaa;
+    border: 3px solid #141e27;
+    box-shadow: 0 0 0 2px rgba(224, 221, 170, 0.3);
     transition: all 0.2s ease;
 }
 
 .timeline-item[data-highlight="true"] .timeline-marker {
-    background: #00aa44;
-    box-shadow: 0 0 0 2px #00aa44;
+    background: #e0ddaa;
+    box-shadow: 0 0 0 2px #e0ddaa;
+    opacity: 1;
 }
 
 .timeline-item[data-future="true"] .timeline-marker {
-    background: #ff6b00;
-    box-shadow: 0 0 0 2px #ff6b00;
+    background: rgba(224, 221, 170, 0.6);
+    box-shadow: 0 0 0 2px rgba(224, 221, 170, 0.6);
 }
 
 .timeline-item:hover .timeline-marker {
@@ -291,12 +316,13 @@ li:before {
 
 .timeline-content h3 {
     margin-bottom: 0.5rem;
-    color: #333;
+    color: #e0ddaa;
     font-size: 1.2rem;
 }
 
 .timeline-content p {
-    color: #666;
+    color: #e0ddaa;
+    opacity: 0.7;
     margin-bottom: 0;
 }
 
@@ -305,7 +331,7 @@ li:before {
 .community-item, .writing-item, .speaking-item, .about-item {
     margin-bottom: 3rem;
     padding-bottom: 2rem;
-    border-bottom: 1px solid #f0f0f0;
+    border-bottom: 1px solid rgba(224, 221, 170, 0.2);
 }
 
 .work-item:last-child, .project-item:last-child, .code-item:last-child, 
@@ -318,13 +344,14 @@ li:before {
 .contract-item h3, .community-item h3, .writing-item h3, 
 .speaking-item h3, .about-item h3 {
     margin-bottom: 0.8rem;
-    color: #000;
+    color: #e0ddaa;
 }
 
 .work-item p, .project-item p, .code-item p, 
 .contract-item p, .community-item p, .writing-item p, 
 .speaking-item p, .about-item p {
-    color: #666;
+    color: #e0ddaa;
+    opacity: 0.8;
     font-style: italic;
     margin-bottom: 1rem;
 }
@@ -334,19 +361,21 @@ li:before {
     display: block;
     font-family: 'JetBrains Mono', 'Fira Code', monospace;
     font-size: 0.9rem;
-    background: #f8f9fa;
+    background: rgba(224, 221, 170, 0.1);
+    color: #e0ddaa;
     padding: 0.8rem;
     border-radius: 6px;
     margin: 1rem 0;
     cursor: pointer;
     transition: all 0.2s ease;
-    border: 1px solid #e9ecef;
+    border: 1px solid rgba(224, 221, 170, 0.3);
     word-break: break-all;
 }
 
 .contract-address:hover {
-    background: #e9ecef;
-    border-color: #0066cc;
+    background: rgba(224, 221, 170, 0.2);
+    border-color: #e0ddaa;
+    transform: translateY(-1px);
 }
 
 /* Contact Styles */
