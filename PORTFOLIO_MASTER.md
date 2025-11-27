@@ -8,8 +8,8 @@
 Backend engineer who transitioned from industrial automation to Web3 ecosystem development. Combines reliability engineering principles with crypto-native development to build production systems serving 1,000+ users with zero security exploits.
 
 **Current Status:** Building automation at Jackson Laboratory + scaling ZAO ecosystem  
-**Availability:** Full-time Web3 engineering roles starting January 2026  
-**Consulting:** Available immediately for Web3 projects and technical advisory
+**Primary Focus:** Web3 consulting and technical advisory services  
+**Availability:** Immediate for consulting projects, contract work, and technical partnerships
 
 ---
 
@@ -192,23 +192,23 @@ Backend engineer who transitioned from industrial automation to Web3 ecosystem d
 
 ## 🎯 **Career Objectives**
 
-### **Immediate Goals (2024-2025)**
-- **Consulting Excellence:** Deliver high-impact Web3 projects while job searching
+### **Immediate Focus (2024-2025)**
+- **Consulting Excellence:** Deliver high-impact Web3 projects and technical advisory
 - **System Scaling:** Grow ZAO ecosystem to 2,000+ participants
 - **Technical Innovation:** Launch additional world-first implementations
-- **Network Building:** Expand professional connections in Web3 space
+- **Network Building:** Expand professional connections and client base
 
 ### **Long-Term Vision (2026+)**
-- **Full-Time Web3 Role:** Senior engineering position at innovative Web3 company
-- **Technical Leadership:** Lead teams building next-generation decentralized systems
-- **Industry Impact:** Contribute to mainstream Web3 adoption and usability
+- **Technical Leadership:** Lead consulting practice and advisory services
+- **Industry Impact:** Contribute to mainstream Web3 adoption through client work
 - **Continued Innovation:** Pioneer new approaches to community coordination
+- **Thought Leadership:** Establish expertise in Web3 consulting and automation
 
-### **Target Roles**
-- **Senior Web3 Engineer:** Full-stack development with multi-chain expertise
-- **Developer Relations Engineer:** Technical community building and advocacy
-- **DevOps Engineer:** Production systems and infrastructure automation
-- **Smart Contract Developer:** DeFi protocols and tokenomics implementation
+### **Service Offerings**
+- **Web3 Development:** Smart contracts, DeFi protocols, multi-chain systems
+- **Community Building:** Technical infrastructure for Web3 communities
+- **Automation Systems:** Industrial and business process automation
+- **Technical Advisory:** Architecture review, security audits, optimization consulting
 
 ---
 
@@ -221,16 +221,16 @@ Backend engineer who transitioned from industrial automation to Web3 ecosystem d
 - **Portfolio:** [Live systems available for demonstration]
 
 ### **Current Availability**
-- **Consulting Projects:** Available immediately
-- **Technical Interviews:** Ready for live system demonstrations
+- **Consulting Projects:** Available immediately for new engagements
+- **Technical Demonstrations:** Ready for live system walkthroughs
 - **Speaking Engagements:** Available for Web3 and automation topics
-- **Full-Time Roles:** Starting January 2026 (flexible for exceptional opportunities)
+- **Advisory Services:** Ongoing technical advisory and architecture review
 
-### **Geographic Preferences**
-- **Remote:** Preferred for Web3 roles (global collaboration experience)
-- **Hybrid:** Open to occasional travel for team collaboration
-- **Relocation:** Willing to relocate for exceptional opportunities
-- **Time Zones:** Flexible, experienced with global team coordination
+### **Service Delivery**
+- **Remote:** Preferred for most consulting work (global collaboration experience)
+- **On-site:** Available for critical implementations and training
+- **Flexible Scheduling:** Evenings and weekends for urgent projects
+- **Time Zones:** Experienced with global client coordination
 
 ---
 

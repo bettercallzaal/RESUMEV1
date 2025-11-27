@@ -29,8 +29,8 @@ This repository contains a complete professional portfolio organized into focuse
 Backend engineer who transitioned from industrial automation to Web3 ecosystem development. Combines reliability engineering principles with crypto-native innovation to build production systems serving 1,000+ users with zero security exploits.
 
 **Current:** Building automation at Jackson Laboratory + scaling ZAO ecosystem  
-**Available:** Full-time Web3 engineering roles starting January 2026  
-**Consulting:** Immediate availability for Web3 projects and technical advisory
+**Focus:** Web3 consulting and technical advisory services  
+**Available:** Immediate for consulting projects, contract work, and partnerships
 
 ## 🚀 **Key Highlights**
 
@@ -121,17 +121,17 @@ website/
 
 ## 💼 **Professional Focus**
 
-### **Current Availability**
-- **Consulting Projects:** Available immediately
-- **Full-time Roles:** January 2026 (flexible)
-- **Contract Work:** Evenings and weekends
-- **Technical Interviews:** Ready for live system demos
+### **Service Offerings**
+- **Web3 Development:** Smart contracts, DeFi protocols, multi-chain systems
+- **Community Building:** Technical infrastructure for Web3 communities
+- **Automation Systems:** Industrial and business process automation
+- **Technical Advisory:** Architecture review, security audits, optimization
 
-### **Target Roles**
-- **Web3 Engineering** - Full-stack development with multi-chain expertise
-- **Developer Relations** - Community building with technical credibility
-- **DevOps Engineering** - Production systems and automation expertise  
-- **Smart Contract Development** - Multi-chain coordination and tokenomics
+### **Current Availability**
+- **Consulting Projects:** Available immediately for new engagements
+- **Contract Work:** Flexible scheduling including evenings and weekends
+- **Technical Demonstrations:** Ready for live system walkthroughs
+- **Advisory Services:** Ongoing technical guidance and strategy
 
 ### **Key Strengths**
 - **Production Systems:** Live platforms serving 1,000+ users
@@ -232,10 +232,10 @@ Edit `website/index.html` to update:
 - 🌐 **Live Portfolio**: [your-vercel-url.vercel.app](https://your-vercel-url.vercel.app)
 
 ### **Current Status**
-- 🎯 **Actively Seeking**: Web3 engineering roles starting January 2026
+- 🎯 **Primary Focus**: Web3 consulting and technical advisory services
 - 🏢 **Current Role**: Building Automation Technician at Jackson Laboratory
-- ⚡ **Availability**: Ready for interviews and technical demonstrations
-- 🚀 **Portfolio**: All systems live and available for demo
+- ⚡ **Availability**: Ready for consulting projects and technical demonstrations
+- 🚀 **Portfolio**: All systems live and available for client demos
 
 ---
 
