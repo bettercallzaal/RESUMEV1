@@ -251,3 +251,5 @@ Edit `website/index.html` to update:
 ---
 
 *Interactive portfolio website deployed on Vercel - Ready to build the future of Web3!* 🚀
+
+<!-- Vercel deployment trigger -->
