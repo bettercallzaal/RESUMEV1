@@ -1,14 +1,15 @@
-# Zaal Panthaki - Web3 Engineering Consultant Website
+# Interactive Portfolio Website
+**Zaal Panthaki - Web3 Engineer**
 
-**Live Site:** [Coming Soon - Vercel Deployment]
+**Live Site:** [Deployed on Vercel]
 
 ## 🎯 **About This Website**
 
-Professional consultant's corner + resume website for Zaal Panthaki (BetterCallZaal), combining:
-- **Consultant positioning** - Available for Web3 projects and consulting
-- **Resume functionality** - Showcasing technical skills and achievements  
-- **Live demonstrations** - Working systems and smart contracts
-- **Trusted network** - Collaborators for comprehensive project delivery
+Interactive portfolio showcasing Web3 engineering expertise through live production systems:
+- **Brand Colors:** #141e27 (Dark Navy) + #e0ddaa (Light Cream/Gold)
+- **Interactive Navigation** - Full-screen menu with smooth transitions
+- **Career Timeline** - Interactive progression from 2017-2026
+- **Live System Integration** - Direct links to all production platforms
 
 ## 🚀 **Technical Stack**
 
