@@ -1,9 +1,14 @@
-// arunphilips.com + grandtimeline.org inspired JavaScript
+// Modern Professional Portfolio JavaScript
 document.addEventListener('DOMContentLoaded', function() {
     
     const navMenu = document.getElementById('navMenu');
     const mainContent = document.getElementById('mainContent');
     const backButton = document.getElementById('backButton');
+    
+    // Initialize modern features
+    initializeAnimations();
+    initializeIntersectionObserver();
+    initializePerformanceOptimizations();
     
     // Navigation system - arunphilips.com style
     function showSection(sectionId) {
@@ -226,25 +231,111 @@ document.addEventListener('DOMContentLoaded', function() {
         }
     });
     
-    // Console message for developers - arunphilips.com style
+    // Modern JavaScript Features
+    function initializeAnimations() {
+        // Add fade-in class to elements that should animate
+        document.querySelectorAll('.timeline-item, .work-item, .project-item, .contract-item').forEach(el => {
+            el.classList.add('fade-in');
+        });
+    }
+    
+    function initializeIntersectionObserver() {
+        // Animate elements when they come into view
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        });
+        
+        document.querySelectorAll('.fade-in').forEach(el => {
+            observer.observe(el);
+        });
+    }
+    
+    function initializePerformanceOptimizations() {
+        // Lazy load images when they're added
+        if ('loading' in HTMLImageElement.prototype) {
+            const images = document.querySelectorAll('img[data-src]');
+            images.forEach(img => {
+                img.src = img.dataset.src;
+            });
+        }
+        
+        // Preload critical resources
+        const criticalLinks = ['https://thezao.com', 'https://wavewarz.com'];
+        criticalLinks.forEach(url => {
+            const link = document.createElement('link');
+            link.rel = 'dns-prefetch';
+            link.href = url;
+            document.head.appendChild(link);
+        });
+    }
+    
+    // Enhanced copy to clipboard with modern feedback
+    window.copyToClipboard = function(element) {
+        const text = element.textContent;
+        
+        navigator.clipboard.writeText(text).then(() => {
+            // Modern feedback with CSS classes
+            element.classList.add('loading');
+            
+            setTimeout(() => {
+                element.classList.remove('loading');
+                element.textContent = '✓ Copied!';
+                element.style.background = 'rgba(16, 185, 129, 0.1)';
+                element.style.borderColor = 'var(--accent-green)';
+                element.style.color = 'var(--accent-green)';
+                
+                setTimeout(() => {
+                    element.textContent = text;
+                    element.style.background = '';
+                    element.style.borderColor = '';
+                    element.style.color = '';
+                }, 2000);
+            }, 300);
+            
+            // Track successful copy
+            trackEvent('contract_address_copied', { address: text });
+        }).catch(err => {
+            console.log('Could not copy text: ', err);
+            // Fallback for older browsers
+            const textArea = document.createElement('textarea');
+            textArea.value = text;
+            document.body.appendChild(textArea);
+            textArea.select();
+            document.execCommand('copy');
+            document.body.removeChild(textArea);
+            
+            element.textContent = '✓ Copied!';
+            setTimeout(() => {
+                element.textContent = text;
+            }, 2000);
+        });
+    };
+    
+    // Console message for developers
     console.log(`
-    🚀 ZAAL PANTHAKI - Web3 Engineer & Community Builder
+    ⚡ ZAAL PANTHAKI - Web3 Engineering Consultant
     
-    Interested in how this site was built? 
-    Inspired by arunphilips.com, terminally.online, kasra.codes, and grandtimeline.org
+    Professional portfolio built with modern web standards:
+    ✅ CSS Grid & Flexbox layouts
+    ✅ CSS Custom Properties (variables)
+    ✅ Intersection Observer API
+    ✅ Modern JavaScript (ES6+)
+    ✅ Performance optimizations
+    ✅ Accessibility features
     
-    This combines:
-    ✅ arunphilips.com navigation system
-    ✅ grandtimeline.org interactive timeline
-    ✅ terminally.online minimal content
-    ✅ kasra.codes personality
-    
-    Check out my work:
+    Available for consulting:
     🐙 GitHub: https://github.com/bettercallzaal
     💼 LinkedIn: https://linkedin.com/in/zaalp/
     📧 Email: zaalp99@gmail.com
-    🌐 Portfolio: All systems live and available for demo
+    🌐 Live Systems: thezao.com, wavewarz.com
     
-    Always happy to chat about Web3, automation, or engineering!
+    Ready to build the future of Web3! 🚀
     `);
 });
