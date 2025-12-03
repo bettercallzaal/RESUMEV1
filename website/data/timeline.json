@@ -1,0 +1,119 @@
+{
+  "sectionHeader": {
+    "title": "Timeline",
+    "subtitle": "The journey from engineering to creator economy architecture"
+  },
+  "events": [
+    {
+      "year": "2018-2022",
+      "title": "Rochester Institute of Technology",
+      "location": "Rochester, NY",
+      "type": "education",
+      "description": "Electrical Engineering degree. Five years learning to build systems that do not fail. Met Jango UU, which planted the seed for everything that came after.",
+      "highlights": [
+        "Electrical Engineering",
+        "Automation Systems",
+        "Met Jango UU"
+      ]
+    },
+    {
+      "year": "2022-2024",
+      "title": "PCC Structurals",
+      "location": "Portland, OR",
+      "type": "career",
+      "role": "Automation Engineer",
+      "description": "$2M+ projects, zero-downtime requirements, FANUC robotics. Nights and weekends spent in PDX blockchain meetups. The two worlds started merging.",
+      "highlights": [
+        "$2M+ Projects",
+        "PDX Blockchain Discovery",
+        "Web3 Exploration"
+      ]
+    },
+    {
+      "year": "2023",
+      "title": "ZAO Festivals Launch",
+      "type": "project",
+      "description": "Co-founded ZAO Festivals. Began coordinating 50+ communities and 100+ visual artists for decentralized event production.",
+      "highlights": [
+        "50+ Communities",
+        "100+ Artists",
+        "Decentralized Events"
+      ]
+    },
+    {
+      "year": "2023",
+      "title": "ZAO Fractal Governance",
+      "type": "project",
+      "description": "Launched weekly fractal democracy sessions. Soulbound $ZAO Respect tokens track contribution, not speculation.",
+      "highlights": [
+        "Weekly Sessions",
+        "Soulbound Tokens",
+        "Reputation-Based"
+      ]
+    },
+    {
+      "year": "2024",
+      "title": "ZAO-PALOOZA at NFT NYC",
+      "location": "New York, NY",
+      "type": "event",
+      "description": "Opening night of NFT NYC 2024. 12 artists, 6 new to Web3. Proved community-run events can compete with industry.",
+      "highlights": [
+        "NFT NYC Opening Night",
+        "12 Artists",
+        "Industry-Level Production"
+      ]
+    },
+    {
+      "year": "2024",
+      "title": "WaveWarZ Launch",
+      "type": "project",
+      "description": "Co-founded on-chain music battle platform on Solana. $50K+ trading volume, automated payouts, zero exploits.",
+      "highlights": [
+        "$50K+ Volume",
+        "Zero Exploits",
+        "Solana Native"
+      ]
+    },
+    {
+      "year": "2024",
+      "title": "Jackson Laboratory",
+      "location": "Maine",
+      "type": "career",
+      "role": "Building Automation Technician",
+      "description": "Building automation for biomedical research. Mission-critical systems that run 24/7. Maine becomes home base.",
+      "highlights": [
+        "Mission-Critical Systems",
+        "24/7 Operations",
+        "Maine Home Base"
+      ]
+    },
+    {
+      "year": "2024-2025",
+      "title": "Podcast NFTs",
+      "type": "project",
+      "description": "Let's Talk About Web3 with EZinCrypto and Ohnahji. 18+ episodes minted as NFTs on Base. 400+ subscribers, $8K+ revenue.",
+      "highlights": [
+        "18+ Episodes",
+        "400+ Subscribers",
+        "$8K+ Revenue"
+      ]
+    },
+    {
+      "year": "2025",
+      "title": "ZABAL Development",
+      "type": "current",
+      "description": "Building the unified coordination layer for creator economies. Weekly streams, public development, community-first approach.",
+      "highlights": [
+        "Multi-chain Architecture",
+        "Public Building",
+        "January 2026 Launch"
+      ]
+    }
+  ],
+  "milestones": {
+    "communities": "50+",
+    "volume": "$50K+",
+    "exploits": "0",
+    "governanceWeeks": "70+"
+  }
+}

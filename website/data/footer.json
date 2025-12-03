@@ -1,0 +1,47 @@
+{
+  "brand": {
+    "name": "ZAAL PANTHAKI",
+    "title": "Creator Economy Architect",
+    "tagline": "Building ZABAL from Maine"
+  },
+  "navigation": {
+    "title": "Navigate",
+    "links": [
+      { "text": "Home", "href": "#hero" },
+      { "text": "Watch The Stream", "href": "#streaming-hub" },
+      { "text": "Explore ZABAL", "href": "#zabal-overview" },
+      { "text": "Projects", "href": "#projects-gallery" },
+      { "text": "Founder", "href": "#founder-identity" },
+      { "text": "Community", "href": "#community" },
+      { "text": "Contact", "href": "#contact" }
+    ]
+  },
+  "social": {
+    "title": "Connect",
+    "links": [
+      { "icon": "📺", "name": "Twitch", "href": "https://twitch.tv/bettercallzaal" },
+      { "icon": "🟣", "name": "Farcaster", "href": "https://warpcast.com/bettercallzaal" },
+      { "icon": "💻", "name": "GitHub", "href": "https://github.com/bettercallzaal" },
+      { "icon": "✉️", "name": "Email", "href": "mailto:zaalp99@gmail.com" }
+    ]
+  },
+  "projects": {
+    "title": "Projects",
+    "links": [
+      { "text": "ZABAL", "href": "#zabal-overview" },
+      { "text": "ZAO Festivals", "href": "https://thezao.com", "external": true },
+      { "text": "WaveWarZ", "href": "https://wavewarz.com", "external": true },
+      { "text": "Podcast NFTs", "href": "https://pods.media/lets-talk-about-web3", "external": true }
+    ]
+  },
+  "copyright": {
+    "year": "2025",
+    "text": "Zaal Panthaki. Building the future of creator economies.",
+    "location": "Maine, USA"
+  },
+  "cta": {
+    "text": "Watch The Stream",
+    "href": "#streaming-hub",
+    "class": "btn btn-primary"
+  }
+}

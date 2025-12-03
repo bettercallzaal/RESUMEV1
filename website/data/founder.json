@@ -1,0 +1,132 @@
+{
+  "sectionHeader": {
+    "title": "Building Web3 from Maine",
+    "subtitle": "Industrial discipline meets decentralized innovation"
+  },
+  "journey": {
+    "title": "The Path Here",
+    "icon": "🗺️",
+    "steps": [
+      {
+        "id": "rochester",
+        "locationIcon": "🏫",
+        "locationName": "Rochester, NY",
+        "duration": "5 years (2018-2022)",
+        "company": "Rochester Institute of Technology",
+        "description": "Electrical Engineering. Five years learning to build systems that do not fail. Met Jango UU here, which planted the seed for everything that came after.",
+        "badges": [
+          { "text": "RIT Electrical Engineering", "class": "badge-secondary" },
+          { "text": "Automation Systems", "class": "badge-secondary" },
+          { "text": "Origin Vision", "class": "badge-secondary" }
+        ]
+      },
+      {
+        "id": "portland",
+        "locationIcon": "🌲",
+        "locationName": "Portland, OR",
+        "duration": "2 years (2022-2024)",
+        "company": "PCC Structurals",
+        "description": "Automation Engineer. $2M+ projects, zero-downtime requirements, FANUC robotics. Nights and weekends spent in PDX blockchain meetups. The two worlds started merging.",
+        "badges": [
+          { "text": "$2M+ Projects", "class": "badge-secondary" },
+          { "text": "PDX Blockchain", "class": "badge-secondary" },
+          { "text": "Web3 Discovery", "class": "badge-secondary" }
+        ]
+      },
+      {
+        "id": "maine",
+        "current": true,
+        "locationIcon": "🏔️",
+        "locationName": "Maine",
+        "duration": "Present (2024+)",
+        "company": "Jackson Laboratory",
+        "description": "Building automation for biomedical research. Mission-critical systems that run 24/7. Meanwhile, ZABAL takes shape. Maine is home now. Building local blockchain community from scratch.",
+        "badges": [
+          { "text": "ZABAL Development", "class": "badge-primary" },
+          { "text": "Local Communities", "class": "badge-primary" },
+          { "text": "Creator Economy", "class": "badge-primary" }
+        ]
+      }
+    ],
+    "territory": {
+      "title": "Operating Range",
+      "description": "Maine is home base. The work extends across the Northeast corridor:",
+      "hubs": [
+        { "icon": "🏔️", "name": "Maine", "role": "Home base, daily building" },
+        { "icon": "🏛️", "name": "Boston", "role": "DAO ties, Zoroastrian community" },
+        { "icon": "🗽", "name": "NYC", "role": "ZAO-PALOOZA, NFT NYC" }
+      ]
+    }
+  },
+  "foundation": {
+    "title": "Foundation & Philosophy",
+    "icon": "⚖️",
+    "cards": [
+      {
+        "id": "personal",
+        "icon": "🦅",
+        "title": "Leadership Foundation",
+        "items": [
+          { "label": "Eagle Scout", "text": "Learned to lead projects, coordinate people, and finish what you start. These habits stuck." },
+          { "label": "Former Zoroastrian Priest", "text": "Trained in ritual, community coordination, and cultural stewardship. Different context, same skills." }
+        ],
+        "connection": "Community comes before code"
+      },
+      {
+        "id": "technical",
+        "icon": "⚙️",
+        "title": "Industrial Discipline",
+        "items": [
+          { "label": "Automation Engineering", "text": "Systems that cannot fail. Zero-downtime requirements. Rigorous testing before deployment." },
+          { "label": "Corporate Track Record", "text": "GDIT, PCC Structurals, Jackson Laboratory. Scaling reliable systems under real constraints." }
+        ],
+        "connection": "Zero exploits, zero excuses"
+      },
+      {
+        "id": "cultural",
+        "icon": "🔥",
+        "title": "Zoroastrian Heritage",
+        "items": [
+          { "label": "ZAGBA Community", "text": "Active in Zoroastrian Association of Greater Boston Area. Cultural roots that ground the work." },
+          { "label": "Core Principle", "text": "\"Good thoughts, good words, good deeds.\" Applied to every system, every community, every decision." }
+        ],
+        "connection": "Build tools that help, not extract"
+      }
+    ]
+  },
+  "philosophy": {
+    "quote": "I spent years building systems that cannot fail. Now I build systems that help creators own their work. The discipline is the same. The mission is different.",
+    "attribution": "Zaal Panthaki, Creator Economy Architect",
+    "pillars": [
+      {
+        "icon": "🔧",
+        "title": "Zeal",
+        "description": "Relentless commitment to the work. Show up every week. Ship every month."
+      },
+      {
+        "icon": "🎯",
+        "title": "Alignment",
+        "description": "Everyone in the system should benefit. If the incentives are wrong, fix them."
+      },
+      {
+        "icon": "👑",
+        "title": "Ownership",
+        "description": "Creators own their content, their communities, and their upside. Non-negotiable."
+      }
+    ]
+  },
+  "mission": {
+    "title": "Current Mission",
+    "icon": "🚀",
+    "statement": "ZABAL launches January 2026. Between now and then: weekly streams, governance sessions, community building, and shipping code. The roadmap is public. The development is live. The door is open.",
+    "focusTitle": "What I Am Building Now:",
+    "focusItems": [
+      { "icon": "🛠️", "text": "ZABAL core infrastructure" },
+      { "icon": "🌐", "text": "Solana + Base + Optimism integration" },
+      { "icon": "👥", "text": "First 100 ZABAL creators" },
+      { "icon": "📺", "text": "Weekly streams, public building" },
+      { "icon": "🏔️", "text": "Maine blockchain community" },
+      { "icon": "🤝", "text": "Farcaster + Pods.Media integration" }
+    ]
+  }
+}

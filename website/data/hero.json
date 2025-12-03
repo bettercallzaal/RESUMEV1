@@ -1,0 +1,46 @@
+{
+  "name": "ZAAL PANTHAKI",
+  "title": "Creator Economy Architect",
+  "subtitle": {
+    "locationBadge": "Maine-based Web3 founder",
+    "highlight": "ZABAL",
+    "description": "the coordination layer for independent creators. Multi-chain tools. Tested governance. Real communities."
+  },
+  "metrics": [
+    { "number": "50+", "label": "Communities" },
+    { "number": "$50K+", "label": "On-chain Volume" },
+    { "number": "0", "label": "Exploits" },
+    { "number": "70+", "label": "Consecutive Weeks" }
+  ],
+  "ctas": [
+    {
+      "href": "#streaming-hub",
+      "class": "btn btn-primary stream-cta",
+      "icon": "🔴",
+      "text": "Watch The Stream",
+      "liveIndicator": true
+    },
+    {
+      "href": "#zabal-overview",
+      "class": "btn btn-secondary zabal-cta",
+      "icon": "🚀",
+      "text": "Explore ZABAL"
+    }
+  ],
+  "status": {
+    "text": "Building in public. Shipping weekly.",
+    "class": "building"
+  },
+  "chainBadges": {
+    "label": "Right chain for each job:",
+    "chains": [
+      { "name": "Solana", "icon": "◎", "purpose": "Speed", "class": "solana" },
+      { "name": "Base", "icon": "🔵", "purpose": "Interop", "class": "base" },
+      { "name": "Optimism", "icon": "🔴", "purpose": "Governance", "class": "optimism" }
+    ]
+  },
+  "scrollIndicator": {
+    "arrow": "↓",
+    "text": "See the work"
+  }
+}

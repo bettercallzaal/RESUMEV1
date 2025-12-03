@@ -1,0 +1,233 @@
+<!-- Streaming Hub Section - Primary Engagement Method -->
+<section id="streaming-hub" class="streaming-section animate-on-scroll">
+    <div class="section-container">
+        <div class="streaming-header">
+            <h2 class="section-title">Live Streaming Hub</h2>
+            <div class="streaming-tagline">
+                ZABAL development happens live. Ask questions. Shape the roadmap. Watch code ship.
+            </div>
+            <div class="live-status-main" id="mainLiveStatus">
+                <div class="status-indicator offline" id="streamStatus">
+                    <span class="status-dot"></span>
+                    <span class="status-text">Next stream: Wed 8PM EST</span>
+                    <span class="status-topic">Multi-chain Governance Deep Dive</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="streaming-content">
+            <!-- Main Stream Embed -->
+            <div class="stream-main">
+                <div class="stream-embed-container">
+                    <div class="stream-embed" id="primaryStreamEmbed">
+                        <!-- Dynamic content based on live status -->
+                        <div class="stream-placeholder" id="streamPlaceholder">
+                            <div class="placeholder-content">
+                                <div class="placeholder-visual">
+                                    <div class="placeholder-icon">📺</div>
+                                    <div class="placeholder-animation"></div>
+                                </div>
+                                <h3 class="placeholder-title">Next Stream Loading</h3>
+                                <p class="placeholder-subtitle">ZABAL development in public</p>
+                                <div class="placeholder-schedule">
+                                    <div class="next-stream">
+                                        <span class="schedule-label">Next Stream:</span>
+                                        <span class="schedule-time">Wednesday 8:00 PM EST</span>
+                                    </div>
+                                    <div class="stream-topic">
+                                        <span class="topic-label">Topic:</span>
+                                        <span class="topic-text">Multi-chain Governance Architecture</span>
+                                    </div>
+                                </div>
+                                <div class="placeholder-actions">
+                                    <button class="btn btn-primary notify-btn" onclick="setStreamReminder()">
+                                        Get Notified
+                                    </button>
+                                    <a href="https://twitch.tv/bettercallzaal" class="btn btn-secondary follow-btn" target="_blank">
+                                        Follow on Twitch
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Live embed (hidden by default, shown when live) - Lazy loaded -->
+                        <div class="stream-live-embed" id="liveEmbed" style="display: none;">
+                            <iframe
+                                id="twitchEmbed"
+                                src=""
+                                data-loaded="false"
+                                height="400"
+                                width="100%"
+                                frameborder="0"
+                                scrolling="no"
+                                allowfullscreen="true"
+                                loading="lazy"
+                                title="Twitch Stream - BetterCallZaal">
+                            </iframe>
+                        </div>
+                    </div>
+                    
+                    <!-- Stream Controls -->
+                    <div class="stream-controls">
+                        <div class="viewer-count" id="viewerCount" style="display: none;">
+                            <span class="viewer-icon">👥</span>
+                            <span class="viewer-number">0</span>
+                            <span class="viewer-label">watching</span>
+                        </div>
+                        <div class="stream-quality">
+                            <button class="btn btn-ghost quality-btn" onclick="toggleFullscreen()">⛶ Fullscreen</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Stream Sidebar -->
+            <div class="stream-sidebar">
+                <!-- Upcoming Schedule -->
+                <div class="sidebar-section schedule-section">
+                    <h3 class="sidebar-title">Upcoming Streams</h3>
+                    <div class="schedule-list">
+                        <div class="schedule-item featured card">
+                            <div class="schedule-header">
+                                <div class="schedule-day">Wednesday</div>
+                                <div class="schedule-time">8:00 PM EST</div>
+                            </div>
+                            <div class="schedule-content">
+                                <h4 class="schedule-topic">Multi-chain Governance Deep Dive</h4>
+                                <p class="schedule-description">
+                                    How ZABAL coordinates across chains. Solana for speed, Base for NFTs, 
+                                    Optimism for governance. Live architecture walkthrough.
+                                </p>
+                            </div>
+                            <div class="schedule-actions">
+                                <button class="btn btn-ghost reminder-btn">Set Reminder</button>
+                            </div>
+                        </div>
+                        
+                        <div class="schedule-item card">
+                            <div class="schedule-header">
+                                <div class="schedule-day">Friday</div>
+                                <div class="schedule-time">7:00 PM EST</div>
+                            </div>
+                            <div class="schedule-content">
+                                <h4 class="schedule-topic">ZABAL Development Session</h4>
+                                <p class="schedule-description">
+                                    Live coding session. Building creator onboarding flows. 
+                                    Feedback shapes what ships.
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <div class="schedule-item card">
+                            <div class="schedule-header">
+                                <div class="schedule-day">Sunday</div>
+                                <div class="schedule-time">6:00 PM EST</div>
+                            </div>
+                            <div class="schedule-content">
+                                <h4 class="schedule-topic">Creator Economy AMA</h4>
+                                <p class="schedule-description">
+                                    Open questions. Roadmap discussion. Bring your ideas.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Platform Links -->
+                <div class="sidebar-section platforms-section">
+                    <h3 class="sidebar-title">Watch Everywhere</h3>
+                    <div class="platform-links">
+                        <a href="https://twitch.tv/bettercallzaal" class="platform-link twitch card" target="_blank">
+                            <div class="platform-info">
+                                <span class="platform-icon">📺</span>
+                                <div class="platform-details">
+                                    <span class="platform-name">Twitch</span>
+                                    <span class="platform-desc">Live development streams</span>
+                                </div>
+                            </div>
+                            <span class="badge badge-live platform-status">LIVE</span>
+                        </a>
+                        
+                        <a href="https://youtube.com/@bettercallzaal" class="platform-link youtube card" target="_blank">
+                            <div class="platform-info">
+                                <span class="platform-icon">▶️</span>
+                                <div class="platform-details">
+                                    <span class="platform-name">YouTube</span>
+                                    <span class="platform-desc">Archives and tutorials</span>
+                                </div>
+                            </div>
+                        </a>
+                        
+                        <a href="https://warpcast.com/bettercallzaal" class="platform-link farcaster card" target="_blank">
+                            <div class="platform-info">
+                                <span class="platform-icon">🟣</span>
+                                <div class="platform-details">
+                                    <span class="platform-name">Farcaster</span>
+                                    <span class="platform-desc">Daily updates, Web3 native</span>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Recent Highlights -->
+                <div class="sidebar-section highlights-section">
+                    <h3 class="sidebar-title">Recent Highlights</h3>
+                    <div class="highlights-list">
+                        <div class="highlight-item card">
+                            <div class="highlight-thumbnail">
+                                <div class="thumbnail-placeholder">📹</div>
+                                <div class="highlight-duration">12:34</div>
+                            </div>
+                            <div class="highlight-content">
+                                <h4 class="highlight-title">ZABAL Architecture Reveal</h4>
+                                <p class="highlight-desc">Multi-chain coordination explained</p>
+                                <div class="highlight-stats">
+                                    <span class="highlight-views">1.2K views</span>
+                                    <span class="highlight-date">2 days ago</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="highlight-item card">
+                            <div class="highlight-thumbnail">
+                                <div class="thumbnail-placeholder">🎵</div>
+                                <div class="highlight-duration">8:45</div>
+                            </div>
+                            <div class="highlight-content">
+                                <h4 class="highlight-title">WaveWarZ Battle Breakdown</h4>
+                                <p class="highlight-desc">On-chain music battles analysis</p>
+                                <div class="highlight-stats">
+                                    <span class="highlight-views">856 views</span>
+                                    <span class="highlight-date">1 week ago</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Stream Chat Integration (when live) - Lazy loaded -->
+        <div class="stream-chat-section" id="streamChat" style="display: none;">
+            <div class="chat-header">
+                <h3 class="chat-title">Live Chat</h3>
+                <div class="chat-controls">
+                    <button class="btn btn-ghost chat-toggle">💬</button>
+                </div>
+            </div>
+            <div class="chat-embed">
+                <iframe
+                    id="twitchChat"
+                    src=""
+                    data-loaded="false"
+                    height="400"
+                    width="100%"
+                    frameborder="0"
+                    loading="lazy"
+                    title="Twitch Chat - BetterCallZaal">
+                </iframe>
+            </div>
+        </div>
+    </div>
+</section>

@@ -1,0 +1,847 @@
+/**
+ * ZABAL CMS Data Loader
+ * Fetches JSON content and renders sections dynamically
+ * Includes fallback handling and error recovery
+ */
+
+(function() {
+    'use strict';
+
+    // Determine base path - works for both root and subdirectory deployments
+    const getBasePath = () => {
+        // Get the current page's directory
+        const pathname = window.location.pathname;
+        const lastSlash = pathname.lastIndexOf('/');
+        const dir = pathname.substring(0, lastSlash + 1);
+        return dir;
+    };
+
+    // Configuration
+    const CONFIG = {
+        dataPath: getBasePath() + 'data/',
+        sections: ['hero', 'zabal', 'projects', 'founder', 'stream', 'community', 'footer', 'timeline'],
+        retryAttempts: 2,
+        retryDelay: 500,
+        debug: true // Enable debug logging
+    };
+
+    // Cache for loaded data
+    const dataCache = {};
+
+    // Track loading state
+    let sectionsLoaded = 0;
+    const totalSections = CONFIG.sections.length;
+
+    /**
+     * Debug logger
+     */
+    function debugLog(type, ...args) {
+        if (!CONFIG.debug) return;
+        const prefix = `[ZABAL CMS]`;
+        switch(type) {
+            case 'info': console.log(prefix, '📦', ...args); break;
+            case 'success': console.log(prefix, '✅', ...args); break;
+            case 'warn': console.warn(prefix, '⚠️', ...args); break;
+            case 'error': console.error(prefix, '❌', ...args); break;
+            case 'fetch': console.log(prefix, '🔄', ...args); break;
+        }
+    }
+
+    /**
+     * Fetch JSON data with retry logic
+     */
+    async function fetchJSON(filename, attempts = CONFIG.retryAttempts) {
+        const url = `${CONFIG.dataPath}${filename}.json`;
+        
+        debugLog('fetch', 'FETCHING:', url);
+        
+        try {
+            const response = await fetch(url);
+            debugLog('fetch', 'FETCH RESULT:', response.status, response.statusText, url);
+            
+            if (!response.ok) {
+                throw new Error(`HTTP ${response.status}: ${response.statusText}`);
+            }
+            const data = await response.json();
+            dataCache[filename] = data;
+            debugLog('success', `Loaded ${filename}.json successfully`);
+            return data;
+        } catch (error) {
+            debugLog('error', 'JSON LOAD ERROR:', filename, error.message);
+            
+            if (attempts > 0) {
+                debugLog('warn', `Retrying ${filename}.json (${attempts} attempts left)`);
+                await new Promise(resolve => setTimeout(resolve, CONFIG.retryDelay));
+                return fetchJSON(filename, attempts - 1);
+            }
+            debugLog('error', `Failed to load ${filename}.json after all retries:`, error.message);
+            return null;
+        }
+    }
+
+    /**
+     * Escape HTML to prevent XSS
+     */
+    function escapeHTML(str) {
+        if (typeof str !== 'string') return str;
+        const div = document.createElement('div');
+        div.textContent = str;
+        return div.innerHTML;
+    }
+
+    /**
+     * Render Hero Section
+     */
+    function renderHero(data, container) {
+        if (!data || !container) return false;
+
+        try {
+            // Update name and title
+            const nameEl = container.querySelector('.hero-name');
+            const titleEl = container.querySelector('.hero-title');
+            if (nameEl) nameEl.textContent = data.name;
+            if (titleEl) titleEl.textContent = data.title;
+
+            // Update subtitle
+            const subtitleEl = container.querySelector('.hero-subtitle');
+            if (subtitleEl && data.subtitle) {
+                subtitleEl.innerHTML = `
+                    <span class="location-badge">${escapeHTML(data.subtitle.locationBadge)}</span> building 
+                    <strong class="zabal-highlight">${escapeHTML(data.subtitle.highlight)}</strong> — ${escapeHTML(data.subtitle.description)}
+                `;
+            }
+
+            // Update metrics
+            const metricGrid = container.querySelector('.metric-grid');
+            if (metricGrid && data.metrics) {
+                metricGrid.innerHTML = data.metrics.map(m => `
+                    <div class="metric-item">
+                        <span class="metric-number">${escapeHTML(m.number)}</span>
+                        <span class="metric-label">${escapeHTML(m.label)}</span>
+                    </div>
+                `).join('');
+            }
+
+            // Update CTAs
+            const actionsEl = container.querySelector('.hero-actions');
+            if (actionsEl && data.ctas) {
+                actionsEl.innerHTML = data.ctas.map(cta => `
+                    <a href="${escapeHTML(cta.href)}" class="${escapeHTML(cta.class)}">
+                        <span class="cta-icon">${cta.icon}</span>
+                        <span class="cta-text">${escapeHTML(cta.text)}</span>
+                        ${cta.liveIndicator ? '<span class="live-indicator" id="heroLiveStatus">LIVE NOW</span>' : ''}
+                    </a>
+                `).join('');
+            }
+
+            // Update status
+            const statusText = container.querySelector('.status-text');
+            if (statusText && data.status) {
+                statusText.textContent = data.status.text;
+            }
+
+            // Update chain badges
+            const chainsLabel = container.querySelector('.chains-label');
+            const chainBadges = container.querySelector('.chain-badges');
+            if (chainsLabel && data.chainBadges) {
+                chainsLabel.textContent = data.chainBadges.label;
+            }
+            if (chainBadges && data.chainBadges?.chains) {
+                chainBadges.innerHTML = data.chainBadges.chains.map(chain => `
+                    <div class="chain-badge ${escapeHTML(chain.class)}">
+                        <span class="chain-icon">${chain.icon}</span>
+                        <span class="chain-name">${escapeHTML(chain.name)}</span>
+                        <span class="chain-purpose">${escapeHTML(chain.purpose)}</span>
+                    </div>
+                `).join('');
+            }
+
+            // Update scroll indicator
+            const scrollText = container.querySelector('.scroll-text');
+            if (scrollText && data.scrollIndicator) {
+                scrollText.textContent = data.scrollIndicator.text;
+            }
+
+            return true;
+        } catch (error) {
+            console.error('❌ Error rendering hero:', error);
+            return false;
+        }
+    }
+
+    /**
+     * Render ZABAL Section
+     */
+    function renderZabal(data, container) {
+        if (!data || !container) return false;
+
+        try {
+            // Section header
+            const sectionTitle = container.querySelector('.section-title');
+            const sectionSubtitle = container.querySelector('.section-subtitle');
+            const sectionTagline = container.querySelector('.section-tagline');
+            
+            if (sectionTitle) sectionTitle.textContent = data.sectionHeader.title;
+            if (sectionSubtitle) sectionSubtitle.textContent = data.sectionHeader.subtitle;
+            if (sectionTagline) sectionTagline.textContent = data.sectionHeader.tagline;
+
+            // Intro block
+            const introBlock = container.querySelector('.intro-block');
+            if (introBlock && data.intro) {
+                const blockTitle = introBlock.querySelector('.block-title');
+                const blockContent = introBlock.querySelector('.block-content');
+                if (blockTitle) blockTitle.textContent = data.intro.title;
+                if (blockContent) {
+                    blockContent.innerHTML = data.intro.paragraphs.map((p, i) => 
+                        `<p ${i === 0 ? 'class="lead-text"' : ''}>${escapeHTML(p)}</p>`
+                    ).join('');
+                }
+            }
+
+            // Evolution timeline
+            const evolutionSteps = container.querySelector('.evolution-steps');
+            if (evolutionSteps && data.evolution?.steps) {
+                evolutionSteps.innerHTML = data.evolution.steps.map((step, i) => `
+                    <div class="evolution-step ${step.status}">
+                        <div class="step-visual">
+                            <div class="step-icon ${step.status === 'current' ? 'zabal-icon' : ''}">${step.icon}</div>
+                            ${step.status !== 'current' ? '<div class="step-connector"></div>' : ''}
+                        </div>
+                        <div class="step-content">
+                            <h4 class="step-title">${escapeHTML(step.title)}</h4>
+                            <p class="step-description">${escapeHTML(step.description)}</p>
+                            <div class="step-learning">
+                                <strong>${step.vision ? 'Vision' : 'Insight'}:</strong> ${escapeHTML(step.vision || step.insight)}
+                            </div>
+                        </div>
+                    </div>
+                `).join('');
+            }
+
+            // Benefits grid
+            const benefitsGrid = container.querySelector('.benefits-grid');
+            if (benefitsGrid && data.benefits?.cards) {
+                benefitsGrid.innerHTML = data.benefits.cards.map(card => `
+                    <div class="benefit-card ${card.id} card">
+                        <div class="benefit-header">
+                            <div class="benefit-icon">${card.icon}</div>
+                            <h4 class="benefit-title">${escapeHTML(card.title)}</h4>
+                        </div>
+                        <p class="benefit-description">${escapeHTML(card.description)}</p>
+                        <div class="benefit-${card.badges[0]?.class?.includes('chain') ? 'chains' : 'features'}">
+                            ${card.badges.map(b => `<span class="badge ${escapeHTML(b.class)}">${escapeHTML(b.text)}</span>`).join('')}
+                        </div>
+                    </div>
+                `).join('');
+            }
+
+            // Roadmap
+            const roadmapTimeline = container.querySelector('.roadmap-timeline');
+            if (roadmapTimeline && data.roadmap?.phases) {
+                roadmapTimeline.innerHTML = data.roadmap.phases.map(phase => `
+                    <div class="roadmap-phase ${phase.phaseClass}">
+                        <div class="phase-header">
+                            <span class="phase-label">${escapeHTML(phase.label)}</span>
+                            <span class="phase-status badge ${escapeHTML(phase.statusClass)}">${escapeHTML(phase.status)}</span>
+                        </div>
+                        <div class="phase-content">
+                            <h4 class="phase-title">${escapeHTML(phase.title)}</h4>
+                            <ul class="phase-items">
+                                ${phase.items.map(item => `<li>${escapeHTML(item)}</li>`).join('')}
+                            </ul>
+                        </div>
+                    </div>
+                `).join('');
+            }
+
+            // CTA block
+            const ctaBlock = container.querySelector('.cta-block');
+            if (ctaBlock && data.cta) {
+                const ctaTitle = ctaBlock.querySelector('.cta-title');
+                const ctaDesc = ctaBlock.querySelector('.cta-description');
+                const ctaActions = ctaBlock.querySelector('.cta-actions');
+                
+                if (ctaTitle) ctaTitle.textContent = data.cta.title;
+                if (ctaDesc) ctaDesc.textContent = data.cta.description;
+                if (ctaActions) {
+                    ctaActions.innerHTML = data.cta.actions.map(a => 
+                        `<a href="${escapeHTML(a.href)}" class="${escapeHTML(a.class)}">${escapeHTML(a.text)}</a>`
+                    ).join('');
+                }
+            }
+
+            return true;
+        } catch (error) {
+            console.error('❌ Error rendering zabal:', error);
+            return false;
+        }
+    }
+
+    /**
+     * Render Projects Section
+     */
+    function renderProjects(data, container) {
+        if (!data || !container) return false;
+
+        try {
+            // Section header
+            const sectionTitle = container.querySelector('.section-title');
+            const sectionSubtitle = container.querySelector('.section-subtitle');
+            const sectionTagline = container.querySelector('.section-tagline');
+            
+            if (sectionTitle) sectionTitle.textContent = data.sectionHeader.title;
+            if (sectionSubtitle) sectionSubtitle.textContent = data.sectionHeader.subtitle;
+            if (sectionTagline) sectionTagline.textContent = data.sectionHeader.tagline;
+
+            // Projects grid
+            const projectsGrid = container.querySelector('.projects-grid');
+            if (projectsGrid && data.projectCards) {
+                projectsGrid.innerHTML = data.projectCards.map(project => {
+                    const statusClass = project.featured ? 'featured zabal-project' : 
+                                       project.status.class === 'badge-secondary' ? 'paused' : 'active';
+                    
+                    let metricsHTML = '';
+                    if (project.metrics) {
+                        metricsHTML = `
+                            <div class="project-metrics">
+                                ${project.metrics.map(m => `
+                                    <div class="metric-item">
+                                        <span class="metric-number">${escapeHTML(m.number)}</span>
+                                        <span class="metric-label">${escapeHTML(m.label)}</span>
+                                    </div>
+                                `).join('')}
+                            </div>
+                        `;
+                    }
+
+                    let learningsHTML = '';
+                    if (project.learnings) {
+                        learningsHTML = `
+                            <div class="project-learning">
+                                ${project.learnings.map(l => `
+                                    <div class="learning-item">
+                                        <strong>${escapeHTML(l.label)}:</strong> ${escapeHTML(l.text)}
+                                    </div>
+                                `).join('')}
+                            </div>
+                        `;
+                    }
+
+                    let techHTML = '';
+                    if (project.tech) {
+                        techHTML = `
+                            <div class="project-tech">
+                                ${project.tech.map(t => `<span class="badge ${escapeHTML(t.class)}">${escapeHTML(t.text)}</span>`).join('')}
+                            </div>
+                        `;
+                    }
+
+                    let featuresHTML = '';
+                    if (project.features) {
+                        featuresHTML = `
+                            <div class="project-features">
+                                ${project.features.map(f => `<span class="badge ${escapeHTML(f.class)}">${escapeHTML(f.text)}</span>`).join('')}
+                            </div>
+                        `;
+                    }
+
+                    return `
+                        <div class="project-card ${statusClass} ${project.id} card">
+                            <div class="project-header">
+                                <div class="project-status">
+                                    <span class="badge ${escapeHTML(project.status.class)}">${escapeHTML(project.status.text)}</span>
+                                </div>
+                                <div class="project-icon">${project.icon}</div>
+                            </div>
+                            <div class="project-content">
+                                <h3 class="project-title">${escapeHTML(project.title)}</h3>
+                                <p class="project-tagline">${escapeHTML(project.tagline)}</p>
+                                <p class="project-description">${escapeHTML(project.description)}</p>
+                                ${metricsHTML}
+                                ${learningsHTML}
+                                ${techHTML}
+                                ${featuresHTML}
+                            </div>
+                            <div class="project-actions">
+                                ${project.actions.map(a => `
+                                    <a href="${escapeHTML(a.href)}" class="${escapeHTML(a.class)}"${a.external ? ' target="_blank"' : ''}>${escapeHTML(a.text)}</a>
+                                `).join('')}
+                            </div>
+                        </div>
+                    `;
+                }).join('');
+            }
+
+            // Evolution text
+            const evolutionText = container.querySelector('.evolution-text');
+            if (evolutionText && data.evolution) {
+                const h3 = evolutionText.querySelector('h3');
+                const p = evolutionText.querySelector('p');
+                if (h3) h3.textContent = data.evolution.title;
+                if (p) p.textContent = data.evolution.description;
+            }
+
+            return true;
+        } catch (error) {
+            console.error('❌ Error rendering projects:', error);
+            return false;
+        }
+    }
+
+    /**
+     * Render Founder Section
+     */
+    function renderFounder(data, container) {
+        if (!data || !container) return false;
+
+        try {
+            // Section header
+            const sectionTitle = container.querySelector('.section-title');
+            const sectionSubtitle = container.querySelector('.section-subtitle');
+            if (sectionTitle) sectionTitle.textContent = data.sectionHeader.title;
+            if (sectionSubtitle) sectionSubtitle.textContent = data.sectionHeader.subtitle;
+
+            // Journey steps
+            const journeySteps = container.querySelector('.journey-steps');
+            if (journeySteps && data.journey?.steps) {
+                journeySteps.innerHTML = data.journey.steps.map((step, i) => `
+                    <div class="journey-step ${step.id} ${step.current ? 'current' : ''}">
+                        <div class="step-location">
+                            <div class="location-icon">${step.locationIcon}</div>
+                            <div class="location-details">
+                                <h4 class="location-name">${escapeHTML(step.locationName)}</h4>
+                                <span class="location-duration">${escapeHTML(step.duration)}</span>
+                            </div>
+                        </div>
+                        <div class="step-content">
+                            <p class="step-description">
+                                <strong>${escapeHTML(step.company)}</strong> - ${escapeHTML(step.description)}
+                            </p>
+                            <div class="step-achievements">
+                                ${step.badges.map(b => `<span class="badge ${escapeHTML(b.class)}">${escapeHTML(b.text)}</span>`).join('')}
+                            </div>
+                        </div>
+                    </div>
+                    ${i < data.journey.steps.length - 1 ? '<div class="journey-connector">→</div>' : ''}
+                `).join('');
+            }
+
+            // Territory hubs
+            const territoryHubs = container.querySelector('.territory-hubs');
+            if (territoryHubs && data.journey?.territory?.hubs) {
+                territoryHubs.innerHTML = data.journey.territory.hubs.map(hub => `
+                    <div class="hub-item">
+                        <span class="hub-icon">${hub.icon}</span>
+                        <span class="hub-name">${escapeHTML(hub.name)}</span>
+                        <span class="hub-role">${escapeHTML(hub.role)}</span>
+                    </div>
+                `).join('');
+            }
+
+            // Foundation cards
+            const foundationGrid = container.querySelector('.foundation-grid');
+            if (foundationGrid && data.foundation?.cards) {
+                foundationGrid.innerHTML = data.foundation.cards.map(card => `
+                    <div class="foundation-card ${card.id} card">
+                        <div class="foundation-header">
+                            <div class="foundation-icon">${card.icon}</div>
+                            <h4 class="foundation-title">${escapeHTML(card.title)}</h4>
+                        </div>
+                        <div class="foundation-content">
+                            ${card.items.map(item => `<p><strong>${escapeHTML(item.label)}</strong> - ${escapeHTML(item.text)}</p>`).join('')}
+                        </div>
+                        <div class="foundation-connection">
+                            <span class="connection-text">→ ${escapeHTML(card.connection)}</span>
+                        </div>
+                    </div>
+                `).join('');
+            }
+
+            // Philosophy quote
+            const philosophyQuote = container.querySelector('.philosophy-quote');
+            const philosophyAttribution = container.querySelector('.philosophy-attribution');
+            if (philosophyQuote && data.philosophy) {
+                philosophyQuote.textContent = data.philosophy.quote;
+            }
+            if (philosophyAttribution && data.philosophy) {
+                philosophyAttribution.textContent = `— ${data.philosophy.attribution}`;
+            }
+
+            // Philosophy pillars
+            const philosophyPillars = container.querySelector('.philosophy-pillars');
+            if (philosophyPillars && data.philosophy?.pillars) {
+                philosophyPillars.innerHTML = data.philosophy.pillars.map(pillar => `
+                    <div class="pillar-item">
+                        <div class="pillar-icon">${pillar.icon}</div>
+                        <h4 class="pillar-title">${escapeHTML(pillar.title)}</h4>
+                        <p class="pillar-description">${escapeHTML(pillar.description)}</p>
+                    </div>
+                `).join('');
+            }
+
+            // Mission
+            const missionStatement = container.querySelector('.mission-statement .lead-text');
+            if (missionStatement && data.mission) {
+                missionStatement.textContent = data.mission.statement;
+            }
+
+            const focusTitle = container.querySelector('.focus-title');
+            if (focusTitle && data.mission) {
+                focusTitle.textContent = data.mission.focusTitle;
+            }
+
+            const focusGrid = container.querySelector('.focus-grid');
+            if (focusGrid && data.mission?.focusItems) {
+                focusGrid.innerHTML = data.mission.focusItems.map(item => `
+                    <div class="focus-item">
+                        <span class="focus-icon">${item.icon}</span>
+                        <span class="focus-text">${escapeHTML(item.text)}</span>
+                    </div>
+                `).join('');
+            }
+
+            return true;
+        } catch (error) {
+            console.error('❌ Error rendering founder:', error);
+            return false;
+        }
+    }
+
+    /**
+     * Render Stream Section
+     */
+    function renderStream(data, container) {
+        if (!data || !container) return false;
+
+        try {
+            // Section header
+            const sectionTitle = container.querySelector('.section-title');
+            const streamingTagline = container.querySelector('.streaming-tagline');
+            if (sectionTitle) sectionTitle.textContent = data.sectionHeader.title;
+            if (streamingTagline) streamingTagline.textContent = data.sectionHeader.tagline;
+
+            // Placeholder content
+            const placeholderTitle = container.querySelector('.placeholder-title');
+            const placeholderSubtitle = container.querySelector('.placeholder-subtitle');
+            if (placeholderTitle && data.placeholder) {
+                placeholderTitle.textContent = data.placeholder.title;
+            }
+            if (placeholderSubtitle && data.placeholder) {
+                placeholderSubtitle.textContent = data.placeholder.subtitle;
+            }
+
+            // Schedule
+            const scheduleList = container.querySelector('.schedule-list');
+            if (scheduleList && data.schedule?.items) {
+                scheduleList.innerHTML = data.schedule.items.map(item => `
+                    <div class="schedule-item ${item.featured ? 'featured' : ''} card">
+                        <div class="schedule-header">
+                            <div class="schedule-day">${escapeHTML(item.day)}</div>
+                            <div class="schedule-time">${escapeHTML(item.time)}</div>
+                        </div>
+                        <div class="schedule-content">
+                            <h4 class="schedule-topic">${escapeHTML(item.topic)}</h4>
+                            <p class="schedule-description">${escapeHTML(item.description)}</p>
+                        </div>
+                        ${item.hasReminder ? '<div class="schedule-actions"><button class="btn btn-ghost reminder-btn">Set Reminder</button></div>' : ''}
+                    </div>
+                `).join('');
+            }
+
+            // Platforms
+            const platformLinks = container.querySelector('.platform-links');
+            if (platformLinks && data.platforms?.links) {
+                platformLinks.innerHTML = data.platforms.links.map(platform => `
+                    <a href="${escapeHTML(platform.href)}" class="platform-link ${platform.class} card" target="_blank">
+                        <div class="platform-info">
+                            <span class="platform-icon">${platform.icon}</span>
+                            <div class="platform-details">
+                                <span class="platform-name">${escapeHTML(platform.name)}</span>
+                                <span class="platform-desc">${escapeHTML(platform.description)}</span>
+                            </div>
+                        </div>
+                        ${platform.showLive ? '<span class="badge badge-live platform-status">LIVE</span>' : ''}
+                    </a>
+                `).join('');
+            }
+
+            // Highlights
+            const highlightsList = container.querySelector('.highlights-list');
+            if (highlightsList && data.highlights?.items) {
+                highlightsList.innerHTML = data.highlights.items.map(item => `
+                    <div class="highlight-item card">
+                        <div class="highlight-thumbnail">
+                            <div class="thumbnail-placeholder">${item.thumbnail}</div>
+                            <div class="highlight-duration">${escapeHTML(item.duration)}</div>
+                        </div>
+                        <div class="highlight-content">
+                            <h4 class="highlight-title">${escapeHTML(item.title)}</h4>
+                            <p class="highlight-desc">${escapeHTML(item.description)}</p>
+                            <div class="highlight-stats">
+                                <span class="highlight-views">${escapeHTML(item.views)}</span>
+                                <span class="highlight-date">${escapeHTML(item.date)}</span>
+                            </div>
+                        </div>
+                    </div>
+                `).join('');
+            }
+
+            return true;
+        } catch (error) {
+            console.error('❌ Error rendering stream:', error);
+            return false;
+        }
+    }
+
+    /**
+     * Render Community Section (in index-new.html)
+     */
+    function renderCommunity(data) {
+        if (!data) return false;
+
+        try {
+            // Community section
+            const communitySection = document.getElementById('community');
+            if (communitySection && data.items) {
+                const communityGrid = communitySection.querySelector('.community-grid');
+                if (communityGrid) {
+                    communityGrid.innerHTML = data.items.map(item => `
+                        <div class="community-item">
+                            <h3>${escapeHTML(item.title)}</h3>
+                            <p>${escapeHTML(item.description)}</p>
+                            <a href="${escapeHTML(item.href)}" class="community-link" target="_blank">${escapeHTML(item.linkText)}</a>
+                        </div>
+                    `).join('');
+                }
+            }
+
+            // Contact section
+            const contactSection = document.getElementById('contact');
+            if (contactSection && data.contact) {
+                const introHeading = contactSection.querySelector('.contact-intro h3');
+                const introDesc = contactSection.querySelector('.contact-intro .lead-text');
+                if (introHeading) introHeading.textContent = data.contact.intro.heading;
+                if (introDesc) introDesc.textContent = data.contact.intro.description;
+
+                const collabTypes = contactSection.querySelector('.collaboration-types');
+                if (collabTypes) {
+                    collabTypes.innerHTML = data.contact.collaborationTypes.map(type => `
+                        <div class="collab-item">
+                            <h4>${escapeHTML(type.title)}</h4>
+                            <p>${escapeHTML(type.description)}</p>
+                        </div>
+                    `).join('');
+                }
+
+                const primaryTitle = contactSection.querySelector('.contact-primary h4');
+                const primaryEmail = contactSection.querySelector('.contact-email');
+                const primaryNote = contactSection.querySelector('.contact-primary p:last-child');
+                if (primaryTitle) primaryTitle.textContent = data.contact.primary.title;
+                if (primaryEmail) {
+                    primaryEmail.textContent = data.contact.primary.email;
+                    primaryEmail.href = `mailto:${data.contact.primary.email}`;
+                }
+                if (primaryNote) primaryNote.textContent = data.contact.primary.note;
+
+                const socialGrid = contactSection.querySelector('.social-grid');
+                if (socialGrid) {
+                    socialGrid.innerHTML = data.contact.social.links.map(link => `
+                        <a href="${escapeHTML(link.href)}" class="social-item" target="_blank">
+                            <span class="social-icon">${link.icon}</span>
+                            <span class="social-name">${escapeHTML(link.name)}</span>
+                        </a>
+                    `).join('');
+                }
+            }
+
+            return true;
+        } catch (error) {
+            console.error('❌ Error rendering community:', error);
+            return false;
+        }
+    }
+
+    /**
+     * Section loaded callback
+     */
+    function onSectionLoaded(sectionName, success) {
+        sectionsLoaded++;
+        
+        if (success) {
+            console.log(`✅ ${sectionName} content loaded from JSON`);
+        } else {
+            console.warn(`⚠️ ${sectionName} using fallback HTML content`);
+        }
+
+        // Check if all sections are loaded
+        if (sectionsLoaded >= totalSections) {
+            // Dispatch contentLoaded event for animations
+            document.dispatchEvent(new Event('contentLoaded'));
+            console.log('🎉 All content loaded - contentLoaded event dispatched');
+            
+            // Performance mark
+            if (window.performance && window.performance.mark) {
+                performance.mark('zabal-content-loaded');
+            }
+        }
+    }
+
+    /**
+     * Initialize section rendering
+     */
+    async function initSection(sectionName, containerId, renderFn) {
+        const container = document.getElementById(containerId) || document.querySelector(`#${containerId}`);
+        
+        // For sections loaded via section-loader, wait for them
+        if (!container) {
+            // Will be handled after section-loader completes
+            return { sectionName, containerId, renderFn, pending: true };
+        }
+
+        const data = await fetchJSON(sectionName);
+        const success = data ? renderFn(data, container) : false;
+        onSectionLoaded(sectionName, success);
+        return { sectionName, success };
+    }
+
+    /**
+     * Main initialization
+     */
+    async function init() {
+        debugLog('info', 'ZABAL CMS Data Loader initializing...');
+        debugLog('info', 'Base path:', getBasePath());
+        debugLog('info', 'Data path:', CONFIG.dataPath);
+        debugLog('info', 'Window location:', window.location.href);
+
+        // Wait for DOM to be ready
+        if (document.readyState === 'loading') {
+            debugLog('info', 'Waiting for DOMContentLoaded...');
+            await new Promise(resolve => document.addEventListener('DOMContentLoaded', resolve));
+        }
+        debugLog('info', 'DOM ready, starting content load...');
+
+        // Load and render sections that exist in main HTML
+        const communityData = await fetchJSON('community');
+        if (communityData) {
+            renderCommunity(communityData);
+            onSectionLoaded('community', true);
+        } else {
+            onSectionLoaded('community', false);
+        }
+
+        // For dynamically loaded sections, we need to wait for section-loader
+        // Set up a MutationObserver to detect when sections are loaded
+        const observer = new MutationObserver(async (mutations) => {
+            for (const mutation of mutations) {
+                for (const node of mutation.addedNodes) {
+                    if (node.nodeType === Node.ELEMENT_NODE) {
+                        // Check for hero section
+                        if (node.id === 'hero' || node.querySelector?.('#hero')) {
+                            const heroContainer = node.id === 'hero' ? node : node.querySelector('#hero');
+                            const heroData = await fetchJSON('hero');
+                            const success = heroData ? renderHero(heroData, heroContainer) : false;
+                            onSectionLoaded('hero', success);
+                        }
+
+                        // Check for zabal section
+                        if (node.id === 'zabal-overview' || node.querySelector?.('#zabal-overview')) {
+                            const zabalContainer = node.id === 'zabal-overview' ? node : node.querySelector('#zabal-overview');
+                            const zabalData = await fetchJSON('zabal');
+                            const success = zabalData ? renderZabal(zabalData, zabalContainer) : false;
+                            onSectionLoaded('zabal', success);
+                        }
+
+                        // Check for projects section
+                        if (node.id === 'projects-gallery' || node.querySelector?.('#projects-gallery')) {
+                            const projectsContainer = node.id === 'projects-gallery' ? node : node.querySelector('#projects-gallery');
+                            const projectsData = await fetchJSON('projects');
+                            const success = projectsData ? renderProjects(projectsData, projectsContainer) : false;
+                            onSectionLoaded('projects', success);
+                        }
+
+                        // Check for founder section
+                        if (node.id === 'founder-identity' || node.querySelector?.('#founder-identity')) {
+                            const founderContainer = node.id === 'founder-identity' ? node : node.querySelector('#founder-identity');
+                            const founderData = await fetchJSON('founder');
+                            const success = founderData ? renderFounder(founderData, founderContainer) : false;
+                            onSectionLoaded('founder', success);
+                        }
+
+                        // Check for streaming section
+                        if (node.id === 'streaming-hub' || node.querySelector?.('#streaming-hub')) {
+                            const streamContainer = node.id === 'streaming-hub' ? node : node.querySelector('#streaming-hub');
+                            const streamData = await fetchJSON('stream');
+                            const success = streamData ? renderStream(streamData, streamContainer) : false;
+                            onSectionLoaded('stream', success);
+                        }
+                    }
+                }
+            }
+        });
+
+        // Start observing
+        observer.observe(document.body, { childList: true, subtree: true });
+
+        // Also check for sections that might already be loaded
+        setTimeout(async () => {
+            const heroContainer = document.getElementById('hero');
+            if (heroContainer && !dataCache.hero) {
+                const heroData = await fetchJSON('hero');
+                const success = heroData ? renderHero(heroData, heroContainer) : false;
+                onSectionLoaded('hero', success);
+            }
+
+            const zabalContainer = document.getElementById('zabal-overview');
+            if (zabalContainer && !dataCache.zabal) {
+                const zabalData = await fetchJSON('zabal');
+                const success = zabalData ? renderZabal(zabalData, zabalContainer) : false;
+                onSectionLoaded('zabal', success);
+            }
+
+            const projectsContainer = document.getElementById('projects-gallery');
+            if (projectsContainer && !dataCache.projects) {
+                const projectsData = await fetchJSON('projects');
+                const success = projectsData ? renderProjects(projectsData, projectsContainer) : false;
+                onSectionLoaded('projects', success);
+            }
+
+            const founderContainer = document.getElementById('founder-identity');
+            if (founderContainer && !dataCache.founder) {
+                const founderData = await fetchJSON('founder');
+                const success = founderData ? renderFounder(founderData, founderContainer) : false;
+                onSectionLoaded('founder', success);
+            }
+
+            const streamContainer = document.getElementById('streaming-hub');
+            if (streamContainer && !dataCache.stream) {
+                const streamData = await fetchJSON('stream');
+                const success = streamData ? renderStream(streamData, streamContainer) : false;
+                onSectionLoaded('stream', success);
+            }
+        }, 500);
+
+        // Footer and timeline are handled separately or not dynamically loaded
+        onSectionLoaded('footer', true);
+        onSectionLoaded('timeline', true);
+    }
+
+    // Export for external use
+    window.ZabalCMS = {
+        init,
+        fetchJSON,
+        renderHero,
+        renderZabal,
+        renderProjects,
+        renderFounder,
+        renderStream,
+        renderCommunity,
+        getCache: () => dataCache,
+        getConfig: () => CONFIG,
+        getBasePath,
+        debugLog
+    };
+
+    // Auto-initialize
+    init();
+
+})();

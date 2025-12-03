@@ -1,0 +1,70 @@
+{
+  "sectionHeader": {
+    "title": "join the community"
+  },
+  "items": [
+    {
+      "id": "stream",
+      "title": "Watch The Stream",
+      "description": "Weekly development streams. ZABAL built in public.",
+      "linkText": "twitch.tv/bettercallzaal",
+      "href": "https://twitch.tv/bettercallzaal"
+    },
+    {
+      "id": "farcaster",
+      "title": "Follow on Farcaster",
+      "description": "Daily updates. Web3 native. Where the conversation happens.",
+      "linkText": "@bettercallzaal",
+      "href": "https://warpcast.com/bettercallzaal"
+    },
+    {
+      "id": "newsletter",
+      "title": "Read the Newsletter",
+      "description": "400+ subscribers. Stored permanently on Arweave.",
+      "linkText": "Subscribe",
+      "href": "https://paragraph.com/@thezao"
+    },
+    {
+      "id": "podcast",
+      "title": "Collect the Podcast",
+      "description": "Let's Talk About Web3. 18+ episodes minted as NFTs on Base.",
+      "linkText": "Collect Episodes",
+      "href": "https://pods.media/lets-talk-about-web3"
+    }
+  ],
+  "contact": {
+    "title": "start a conversation",
+    "intro": {
+      "heading": "Building Something for Creators?",
+      "description": "If you are launching a creator platform, need governance architecture, or want to coordinate a community, let's talk. No pitch decks required."
+    },
+    "collaborationTypes": [
+      {
+        "title": "Platform Founders",
+        "description": "Building on Base or Solana? Need token design, governance, or activation strategy? I have done this before."
+      },
+      {
+        "title": "Technical Builds",
+        "description": "Multi-chain coordination. Fractal governance. Creator monetization. Working code, not whitepapers."
+      },
+      {
+        "title": "Creator Communities",
+        "description": "Need sustainable governance? Ownership models? Event coordination? These are solved problems."
+      }
+    ],
+    "primary": {
+      "title": "Reach Out",
+      "email": "zaalp99@gmail.com",
+      "note": "Value-based partnerships. 3-6 month engagements. Longer projects welcome."
+    },
+    "social": {
+      "title": "Connect & Follow",
+      "links": [
+        { "icon": "📺", "name": "Twitch", "href": "https://twitch.tv/bettercallzaal" },
+        { "icon": "🟣", "name": "Farcaster", "href": "https://warpcast.com/bettercallzaal" },
+        { "icon": "🐦", "name": "X (Twitter)", "href": "https://twitter.com/bettercallzaal" },
+        { "icon": "💻", "name": "GitHub", "href": "https://github.com/bettercallzaal" }
+      ]
+    }
+  }
+}

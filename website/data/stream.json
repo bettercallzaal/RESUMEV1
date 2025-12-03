@@ -1,0 +1,103 @@
+{
+  "sectionHeader": {
+    "title": "Live Streaming Hub",
+    "tagline": "ZABAL development happens live. Ask questions. Shape the roadmap. Watch code ship."
+  },
+  "status": {
+    "offline": {
+      "text": "Next stream: Wed 8PM EST",
+      "topic": "Multi-chain Governance Deep Dive"
+    }
+  },
+  "placeholder": {
+    "icon": "📺",
+    "title": "Next Stream Loading",
+    "subtitle": "ZABAL development in public",
+    "nextStream": {
+      "label": "Next Stream:",
+      "time": "Wednesday 8:00 PM EST"
+    },
+    "topic": {
+      "label": "Topic:",
+      "text": "Multi-chain Governance Architecture"
+    },
+    "actions": [
+      { "type": "button", "class": "btn btn-primary notify-btn", "text": "Get Notified", "onclick": "setStreamReminder()" },
+      { "type": "link", "href": "https://twitch.tv/bettercallzaal", "class": "btn btn-secondary follow-btn", "text": "Follow on Twitch", "external": true }
+    ]
+  },
+  "schedule": {
+    "title": "Upcoming Streams",
+    "items": [
+      {
+        "day": "Wednesday",
+        "time": "8:00 PM EST",
+        "topic": "Multi-chain Governance Deep Dive",
+        "description": "How ZABAL coordinates across chains. Solana for speed, Base for NFTs, Optimism for governance. Live architecture walkthrough.",
+        "featured": true,
+        "hasReminder": true
+      },
+      {
+        "day": "Friday",
+        "time": "7:00 PM EST",
+        "topic": "ZABAL Development Session",
+        "description": "Live coding session. Building creator onboarding flows. Feedback shapes what ships."
+      },
+      {
+        "day": "Sunday",
+        "time": "6:00 PM EST",
+        "topic": "Creator Economy AMA",
+        "description": "Open questions. Roadmap discussion. Bring your ideas."
+      }
+    ]
+  },
+  "platforms": {
+    "title": "Watch Everywhere",
+    "links": [
+      {
+        "name": "Twitch",
+        "icon": "📺",
+        "description": "Live development streams",
+        "href": "https://twitch.tv/bettercallzaal",
+        "class": "twitch",
+        "showLive": true
+      },
+      {
+        "name": "YouTube",
+        "icon": "▶️",
+        "description": "Archives and tutorials",
+        "href": "https://youtube.com/@bettercallzaal",
+        "class": "youtube"
+      },
+      {
+        "name": "Farcaster",
+        "icon": "🟣",
+        "description": "Daily updates, Web3 native",
+        "href": "https://warpcast.com/bettercallzaal",
+        "class": "farcaster"
+      }
+    ]
+  },
+  "highlights": {
+    "title": "Recent Highlights",
+    "items": [
+      {
+        "thumbnail": "📹",
+        "duration": "12:34",
+        "title": "ZABAL Architecture Reveal",
+        "description": "Multi-chain coordination explained",
+        "views": "1.2K views",
+        "date": "2 days ago"
+      },
+      {
+        "thumbnail": "🎵",
+        "duration": "8:45",
+        "title": "WaveWarZ Battle Breakdown",
+        "description": "On-chain music battles analysis",
+        "views": "856 views",
+        "date": "1 week ago"
+      }
+    ]
+  },
+  "twitchChannel": "bettercallzaal"
+}

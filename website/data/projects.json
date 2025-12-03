@@ -1,0 +1,135 @@
+{
+  "sectionHeader": {
+    "title": "Zaal's Projects",
+    "subtitle": "Five years of building in public",
+    "tagline": "Every project taught something. ZABAL is where it all comes together."
+  },
+  "projectCards": [
+    {
+      "id": "zabal",
+      "featured": true,
+      "status": { "text": "Coming 2026", "class": "badge-primary" },
+      "icon": "🌟",
+      "title": "ZABAL",
+      "tagline": "The Coordination Layer",
+      "description": "Everything I have built leads here. ZABAL is the unified infrastructure for launching creator economies: multi-chain tools, tested governance, and activation playbooks that actually work.",
+      "features": [
+        { "text": "Multi-chain", "class": "badge-chain solana" },
+        { "text": "0→1 Bootstrapping", "class": "badge-secondary" },
+        { "text": "Creator Tools", "class": "badge-secondary" }
+      ],
+      "actions": [
+        { "href": "#zabal-overview", "class": "btn btn-primary", "text": "Explore ZABAL" },
+        { "href": "#streaming-hub", "class": "btn btn-ghost", "text": "Watch The Build" }
+      ]
+    },
+    {
+      "id": "zao-festivals",
+      "status": { "text": "Active", "class": "badge-primary" },
+      "icon": "🎪",
+      "title": "ZAO Festivals",
+      "tagline": "50+ Communities • 100+ Artists",
+      "description": "Decentralized event production at scale. ZAO-PALOOZA opened NFT NYC 2024 with 12 artists (6 new to Web3). ZAO-CHELLA brought the same energy to Art Basel. Proof that community-run events can compete with industry.",
+      "metrics": [
+        { "number": "50+", "label": "Communities" },
+        { "number": "100+", "label": "Artists" },
+        { "number": "2", "label": "Major Events" }
+      ],
+      "actions": [
+        { "href": "https://thezao.com", "class": "btn btn-secondary", "text": "Visit The ZAO", "external": true },
+        { "href": "#founder-identity", "class": "btn btn-ghost", "text": "Read The Story" }
+      ]
+    },
+    {
+      "id": "wavewarz",
+      "status": { "text": "Live Platform", "class": "badge-primary" },
+      "icon": "⚔️",
+      "title": "WaveWarZ",
+      "tagline": "On-chain Music Battles",
+      "description": "Fans predict which artist wins. Winners split the pot. Artists earn from engagement, not just streams. Built on Solana for speed. Every payout automated. Every battle livestreamed.",
+      "metrics": [
+        { "number": "$50K+", "label": "Volume" },
+        { "number": "0", "label": "Exploits" },
+        { "number": "20+", "label": "Battles" }
+      ],
+      "tech": [
+        { "text": "Solana", "class": "badge-chain solana" },
+        { "text": "Real-time", "class": "badge-secondary" },
+        { "text": "Automated", "class": "badge-secondary" }
+      ],
+      "actions": [
+        { "href": "https://wavewarz.com", "class": "btn btn-secondary", "text": "Enter The Arena", "external": true },
+        { "href": "#contracts", "class": "btn btn-ghost", "text": "Verify On-Chain" }
+      ]
+    },
+    {
+      "id": "fractal",
+      "status": { "text": "70+ Weeks", "class": "badge-primary" },
+      "icon": "🏛️",
+      "title": "ZAO Fractal Governance",
+      "tagline": "Reputation-Based Governance",
+      "description": "70+ consecutive weeks of fractal democracy. Soulbound $ZAO Respect tokens track who shows up and contributes. No token speculation. No whale dominance. Just earned reputation.",
+      "metrics": [
+        { "number": "70+", "label": "Weeks" },
+        { "number": "1000+", "label": "Participants" },
+        { "number": "77+", "label": "Sessions" }
+      ],
+      "tech": [
+        { "text": "Optimism", "class": "badge-chain optimism" },
+        { "text": "Soulbound", "class": "badge-secondary" },
+        { "text": "Weekly", "class": "badge-secondary" }
+      ],
+      "actions": [
+        { "href": "https://optimismfractal.com", "class": "btn btn-secondary", "text": "Join a Session", "external": true },
+        { "href": "#founder-identity", "class": "btn btn-ghost", "text": "Learn The Model" }
+      ]
+    },
+    {
+      "id": "student-loanz",
+      "status": { "text": "Innovation Pause", "class": "badge-secondary" },
+      "icon": "💰",
+      "title": "Student $LOANZ",
+      "tagline": "Experimental Finance",
+      "description": "An attempt to bring student debt coordination on-chain. Launched on Base, built community, hit regulatory complexity. Currently paused while focusing on ZABAL. The learnings live on.",
+      "learnings": [
+        { "label": "Learned", "text": "Some problems need policy change before tech solutions" },
+        { "label": "Insight", "text": "Community coordination outlasts token mechanics" }
+      ],
+      "tech": [
+        { "text": "Base", "class": "badge-chain base" },
+        { "text": "Experimental", "class": "badge-secondary" },
+        { "text": "Research", "class": "badge-secondary" }
+      ],
+      "actions": [
+        { "href": "https://studentloanz.xyz", "class": "btn btn-ghost", "text": "View Archive", "external": true },
+        { "href": "#zabal-overview", "class": "btn btn-ghost", "text": "See What's Next" }
+      ]
+    },
+    {
+      "id": "podcast",
+      "status": { "text": "18+ Episodes", "class": "badge-primary" },
+      "icon": "🎙️",
+      "title": "Podcast NFTs",
+      "tagline": "Let's Talk About Web3",
+      "description": "Weekly conversations with EZinCrypto and Ohnahji about onchain culture, creator tools, and the future of ownership. Every episode minted as an NFT on Base. Permanent, collectible, monetized.",
+      "metrics": [
+        { "number": "18+", "label": "Episodes" },
+        { "number": "400+", "label": "Subscribers" },
+        { "number": "$8K+", "label": "Revenue" }
+      ],
+      "tech": [
+        { "text": "Base NFTs", "class": "badge-chain base" },
+        { "text": "Weekly", "class": "badge-secondary" },
+        { "text": "Permanent", "class": "badge-secondary" }
+      ],
+      "actions": [
+        { "href": "https://pods.media/lets-talk-about-web3", "class": "btn btn-secondary", "text": "Collect Episodes", "external": true },
+        { "href": "#streaming-hub", "class": "btn btn-ghost", "text": "Watch Live" }
+      ]
+    }
+  ],
+  "evolution": {
+    "title": "The Pattern Becomes Clear",
+    "description": "Events, monetization, governance, media. Each piece works. ZABAL connects them."
+  }
+}
