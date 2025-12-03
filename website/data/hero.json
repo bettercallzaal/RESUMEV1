@@ -4,13 +4,13 @@
   "subtitle": {
     "locationBadge": "Maine-based Web3 founder",
     "highlight": "ZABAL",
-    "description": "the coordination layer for independent creators. Multi-chain tools. Tested governance. Real communities."
+    "description": "— the coordination layer for independent creators. Multi-chain tools. Tested governance. Real communities."
   },
   "metrics": [
     { "number": "50+", "label": "Communities" },
     { "number": "$50K+", "label": "On-chain Volume" },
     { "number": "0", "label": "Exploits" },
-    { "number": "70+", "label": "Consecutive Weeks" }
+    { "number": "70+", "label": "Weeks of Governance" }
   ],
   "ctas": [
     {
@@ -28,7 +28,7 @@
     }
   ],
   "status": {
-    "text": "Building in public. Shipping weekly.",
+    "text": "Shipping weekly. Building in public.",
     "class": "building"
   },
   "chainBadges": {

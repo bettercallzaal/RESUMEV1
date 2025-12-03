@@ -2,7 +2,7 @@
   "sectionHeader": {
     "title": "Zaal's Projects",
     "subtitle": "Five years of building in public",
-    "tagline": "Every project taught something. ZABAL is where it all comes together."
+    "tagline": "Each project taught something. ZABAL connects them all."
   },
   "projectCards": [
     {
@@ -12,7 +12,7 @@
       "icon": "🌟",
       "title": "ZABAL",
       "tagline": "The Coordination Layer",
-      "description": "Everything I have built leads here. ZABAL is the unified infrastructure for launching creator economies: multi-chain tools, tested governance, and activation playbooks that actually work.",
+      "description": "Everything I've built leads here. Multi-chain tools, tested governance, and activation playbooks that actually work. Unified infrastructure for launching creator economies.",
       "features": [
         { "text": "Multi-chain", "class": "badge-chain solana" },
         { "text": "0→1 Bootstrapping", "class": "badge-secondary" },
@@ -29,7 +29,7 @@
       "icon": "🎪",
       "title": "ZAO Festivals",
       "tagline": "50+ Communities • 100+ Artists",
-      "description": "Decentralized event production at scale. ZAO-PALOOZA opened NFT NYC 2024 with 12 artists (6 new to Web3). ZAO-CHELLA brought the same energy to Art Basel. Proof that community-run events can compete with industry.",
+      "description": "Decentralized event production at scale. ZAO-PALOOZA opened NFT NYC 2024 with 12 artists. ZAO-CHELLA brought the same energy to Art Basel. Community-run events that compete with industry.",
       "metrics": [
         { "number": "50+", "label": "Communities" },
         { "number": "100+", "label": "Artists" },
@@ -46,7 +46,7 @@
       "icon": "⚔️",
       "title": "WaveWarZ",
       "tagline": "On-chain Music Battles",
-      "description": "Fans predict which artist wins. Winners split the pot. Artists earn from engagement, not just streams. Built on Solana for speed. Every payout automated. Every battle livestreamed.",
+      "description": "Fans predict which artist wins. Winners split the pot. Artists earn from engagement. Built on Solana. Every payout automated. Every battle livestreamed.",
       "metrics": [
         { "number": "$50K+", "label": "Volume" },
         { "number": "0", "label": "Exploits" },
@@ -68,7 +68,7 @@
       "icon": "🏛️",
       "title": "ZAO Fractal Governance",
       "tagline": "Reputation-Based Governance",
-      "description": "70+ consecutive weeks of fractal democracy. Soulbound $ZAO Respect tokens track who shows up and contributes. No token speculation. No whale dominance. Just earned reputation.",
+      "description": "70+ consecutive weeks of fractal democracy. Soulbound $ZAO Respect tokens track who shows up. No speculation. No whale dominance. Earned reputation only.",
       "metrics": [
         { "number": "70+", "label": "Weeks" },
         { "number": "1000+", "label": "Participants" },
@@ -86,11 +86,11 @@
     },
     {
       "id": "student-loanz",
-      "status": { "text": "Innovation Pause", "class": "badge-secondary" },
+      "status": { "text": "Paused", "class": "badge-secondary" },
       "icon": "💰",
       "title": "Student $LOANZ",
       "tagline": "Experimental Finance",
-      "description": "An attempt to bring student debt coordination on-chain. Launched on Base, built community, hit regulatory complexity. Currently paused while focusing on ZABAL. The learnings live on.",
+      "description": "Student debt coordination on-chain. Launched on Base, built community, hit regulatory walls. Paused to focus on ZABAL. The learnings live on.",
       "learnings": [
         { "label": "Learned", "text": "Some problems need policy change before tech solutions" },
         { "label": "Insight", "text": "Community coordination outlasts token mechanics" }
@@ -111,7 +111,7 @@
       "icon": "🎙️",
       "title": "Podcast NFTs",
       "tagline": "Let's Talk About Web3",
-      "description": "Weekly conversations with EZinCrypto and Ohnahji about onchain culture, creator tools, and the future of ownership. Every episode minted as an NFT on Base. Permanent, collectible, monetized.",
+      "description": "Weekly conversations with EZinCrypto and Ohnahji about onchain culture and creator tools. Every episode minted as an NFT on Base. Permanent. Collectible. Monetized.",
       "metrics": [
         { "number": "18+", "label": "Episodes" },
         { "number": "400+", "label": "Subscribers" },

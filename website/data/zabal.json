@@ -8,8 +8,8 @@
     "title": "What is ZABAL?",
     "icon": "🚀",
     "paragraphs": [
-      "ZABAL is the answer to a question I kept asking: why do creators still struggle to own their communities, monetize authentically, and govern their ecosystems? After years of building ZAO Festivals, WaveWarZ, Fractal Governance, and Student $LOANZ, the patterns became clear. Each project solved one piece. ZABAL unifies them all.",
-      "This is not another platform extracting from creators. ZABAL is a coordination layer that gives independent artists, musicians, and builders the infrastructure to launch sustainable economies on their own terms. Multi-chain by design. Community-governed by default. Built on the principle that creators should own what they create."
+      "After years of building ZAO Festivals, WaveWarZ, Fractal Governance, and Student $LOANZ, the pattern became clear. Each project solved one piece of the creator economy puzzle. ZABAL unifies them all.",
+      "ZABAL is a coordination layer that gives independent creators the infrastructure to launch sustainable economies on their own terms. Multi-chain by design. Community-governed by default. Creators own what they create."
     ]
   },
   "evolution": {
@@ -21,7 +21,7 @@
         "icon": "🎪",
         "title": "ZAO Festivals",
         "status": "completed",
-        "description": "Brought together 50+ communities and 100+ visual artists for ZAO-PALOOZA at NFT NYC and ZAO-CHELLA at Art Basel. Proved that decentralized event production could rival traditional industry standards.",
+        "description": "50+ communities. 100+ visual artists. ZAO-PALOOZA opened NFT NYC. ZAO-CHELLA brought the same energy to Art Basel. Decentralized event production that rivals traditional industry.",
         "insight": "Multi-org coordination requires shared incentives, not just shared calendars"
       },
       {
@@ -29,15 +29,15 @@
         "icon": "⚔️",
         "title": "WaveWarZ",
         "status": "completed",
-        "description": "Created the first on-chain music battle platform where fans vote with real stakes. $50K+ in trading volume, automated payouts, zero exploits. Artists earned from engagement, not just streams.",
-        "insight": "Creators thrive when fans have skin in the game, not just attention"
+        "description": "On-chain music battles where fans vote with real stakes. $50K+ volume, automated payouts, zero exploits. Artists earn from engagement, not just streams.",
+        "insight": "Creators thrive when fans have skin in the game"
       },
       {
         "id": "fractal",
         "icon": "🏛️",
         "title": "ZAO Fractal Governance",
         "status": "completed",
-        "description": "Ran 70+ consecutive weeks of fractal democracy sessions. Soulbound $ZAO Respect tokens track contribution, not speculation. The community decides resource allocation through consensus, not plutocracy.",
+        "description": "70+ consecutive weeks of fractal democracy. Soulbound $ZAO Respect tokens track contribution, not speculation. Reputation is earned, not bought.",
         "insight": "Governance works when reputation is earned, not bought"
       },
       {
@@ -45,7 +45,7 @@
         "icon": "🌟",
         "title": "ZABAL (2026)",
         "status": "current",
-        "description": "The synthesis. Events, monetization, governance, and community tools unified into one coordination layer. Launching January 2026 as the transition from \"Year of the ZAO\" to \"Year of the ZABAL.\"",
+        "description": "The synthesis. Events, monetization, governance, and community tools unified into one coordination layer. Launching January 2026.",
         "vision": "Any creator can launch a sustainable economy in weeks, not years"
       }
     ]
@@ -58,7 +58,7 @@
         "id": "multi-chain",
         "icon": "🛠️",
         "title": "Multi-Chain Creator Tools",
-        "description": "Use Solana when you need speed for real-time interactions. Base when you want NFT interoperability and Coinbase distribution. Optimism when governance and public goods matter. Pick the right tool for each job.",
+        "description": "Solana for speed. Base for NFT interop and Coinbase distribution. Optimism for governance and public goods. Pick the right tool for each job.",
         "badges": [
           { "text": "Solana: Speed", "class": "badge-chain solana" },
           { "text": "Base: Interop", "class": "badge-chain base" },
@@ -68,19 +68,19 @@
       {
         "id": "bootstrapping",
         "icon": "🏗️",
-        "title": "0→1 Platform Bootstrapping",
-        "description": "Skip the cold-start problem. ZABAL provides tested playbooks for community activation: how to design incentives that align interests, build cultural flywheels that compound, and create governance that people actually participate in.",
+        "title": "0→1 Bootstrapping",
+        "description": "Skip the cold-start problem. Tested playbooks for community activation, incentive design, and governance that people actually participate in.",
         "badges": [
           { "text": "Community Activation", "class": "badge-secondary" },
           { "text": "Incentive Design", "class": "badge-secondary" },
-          { "text": "Cultural Flywheels", "class": "badge-secondary" }
+          { "text": "Governance Playbooks", "class": "badge-secondary" }
         ]
       },
       {
         "id": "proven-systems",
         "icon": "🎯",
         "title": "Battle-Tested Infrastructure",
-        "description": "Every system in ZABAL has been stress-tested in production. Zero security incidents across all deployments. Real money moved ($50K+ volume). Real communities coordinated (50+ orgs). This is not a whitepaper—it is working code.",
+        "description": "Every system has been stress-tested in production. Zero security incidents. $50K+ volume moved. 50+ orgs coordinated. Working code, not whitepapers.",
         "badges": [
           { "text": "0 Exploits", "class": "badge-primary" },
           { "text": "$50K+ Volume", "class": "badge-primary" },
@@ -91,7 +91,7 @@
         "id": "momentum-engines",
         "icon": "🌊",
         "title": "Momentum Engines",
-        "description": "Recurring touchpoints that build real relationships: weekly streams, governance sessions, community calls, and IRL events. The infrastructure to turn passive followers into active participants who show up consistently.",
+        "description": "Weekly streams, governance sessions, community calls, IRL events. Infrastructure to turn passive followers into active participants who show up.",
         "badges": [
           { "text": "Live Streaming", "class": "badge-secondary" },
           { "text": "Event Production", "class": "badge-secondary" },
@@ -111,10 +111,10 @@
         "phaseClass": "current",
         "title": "Foundation",
         "items": [
-          "Weekly development streams established",
-          "Core architecture documentation",
-          "First 50 community members onboarded",
-          "Farcaster channel active"
+          "Weekly development streams",
+          "Core architecture docs",
+          "First 50 community members",
+          "Farcaster channel live"
         ]
       },
       {
@@ -124,10 +124,10 @@
         "phaseClass": "upcoming",
         "title": "Infrastructure",
         "items": [
-          "Multi-chain coordination layer MVP",
+          "Multi-chain coordination MVP",
           "Creator onboarding tools beta",
-          "Governance framework documentation",
-          "Pods.Media integration for podcast NFTs"
+          "Governance framework docs",
+          "Pods.Media podcast NFT integration"
         ]
       },
       {
@@ -137,10 +137,10 @@
         "phaseClass": "upcoming",
         "title": "Expansion",
         "items": [
-          "First 100 ZABAL creators activated",
-          "Event coordination tools launch",
+          "First 100 ZABAL creators",
+          "Event coordination tools",
           "Fractal governance as a service",
-          "Maine blockchain community events"
+          "Maine blockchain events"
         ]
       },
       {
@@ -150,9 +150,9 @@
         "phaseClass": "future",
         "title": "ZABAL Public Launch",
         "items": [
-          "Full platform available to creators",
+          "Full platform live",
           "Year of the ZABAL begins",
-          "Multi-chain creator economy live",
+          "Multi-chain creator economy",
           "Community-governed roadmap"
         ]
       }
@@ -160,7 +160,7 @@
   },
   "cta": {
     "title": "Building in Public",
-    "description": "ZABAL development happens live on stream. Watch the architecture take shape, ask questions, and shape the roadmap. This is not a closed-door project.",
+    "description": "ZABAL development happens live on stream. Watch the architecture take shape. Ask questions. Shape the roadmap.",
     "actions": [
       { "href": "#streaming-hub", "class": "btn btn-primary", "text": "Watch The Stream" },
       { "href": "#contact", "class": "btn btn-secondary", "text": "Start a Conversation" }

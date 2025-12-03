@@ -1,7 +1,7 @@
 {
   "sectionHeader": {
     "title": "Timeline",
-    "subtitle": "The journey from engineering to creator economy architecture"
+    "subtitle": "From engineering to creator economy architecture"
   },
   "events": [
     {
@@ -9,7 +9,7 @@
       "title": "Rochester Institute of Technology",
       "location": "Rochester, NY",
       "type": "education",
-      "description": "Electrical Engineering degree. Five years learning to build systems that do not fail. Met Jango UU, which planted the seed for everything that came after.",
+      "description": "Electrical Engineering. Built systems that don't fail. Met Jango UU—planted the seed for Web3.",
       "highlights": [
         "Electrical Engineering",
         "Automation Systems",
@@ -22,7 +22,7 @@
       "location": "Portland, OR",
       "type": "career",
       "role": "Automation Engineer",
-      "description": "$2M+ projects, zero-downtime requirements, FANUC robotics. Nights and weekends spent in PDX blockchain meetups. The two worlds started merging.",
+      "description": "$2M+ projects, zero-downtime requirements. Nights and weekends in PDX blockchain meetups.",
       "highlights": [
         "$2M+ Projects",
         "PDX Blockchain Discovery",
@@ -33,7 +33,7 @@
       "year": "2023",
       "title": "ZAO Festivals Launch",
       "type": "project",
-      "description": "Co-founded ZAO Festivals. Began coordinating 50+ communities and 100+ visual artists for decentralized event production.",
+      "description": "Co-founded ZAO Festivals. 50+ communities, 100+ artists, decentralized event production.",
       "highlights": [
         "50+ Communities",
         "100+ Artists",
@@ -44,7 +44,7 @@
       "year": "2023",
       "title": "ZAO Fractal Governance",
       "type": "project",
-      "description": "Launched weekly fractal democracy sessions. Soulbound $ZAO Respect tokens track contribution, not speculation.",
+      "description": "Launched weekly fractal democracy sessions. Soulbound $ZAO Respect tokens track contribution.",
       "highlights": [
         "Weekly Sessions",
         "Soulbound Tokens",
@@ -56,7 +56,7 @@
       "title": "ZAO-PALOOZA at NFT NYC",
       "location": "New York, NY",
       "type": "event",
-      "description": "Opening night of NFT NYC 2024. 12 artists, 6 new to Web3. Proved community-run events can compete with industry.",
+      "description": "Opening night of NFT NYC 2024. 12 artists, 6 new to Web3. Community-run, industry-level.",
       "highlights": [
         "NFT NYC Opening Night",
         "12 Artists",
@@ -67,7 +67,7 @@
       "year": "2024",
       "title": "WaveWarZ Launch",
       "type": "project",
-      "description": "Co-founded on-chain music battle platform on Solana. $50K+ trading volume, automated payouts, zero exploits.",
+      "description": "On-chain music battles on Solana. $50K+ volume, automated payouts, zero exploits.",
       "highlights": [
         "$50K+ Volume",
         "Zero Exploits",
@@ -80,7 +80,7 @@
       "location": "Maine",
       "type": "career",
       "role": "Building Automation Technician",
-      "description": "Building automation for biomedical research. Mission-critical systems that run 24/7. Maine becomes home base.",
+      "description": "Automation for biomedical research. Mission-critical, 24/7 systems. Maine becomes home.",
       "highlights": [
         "Mission-Critical Systems",
         "24/7 Operations",
@@ -91,7 +91,7 @@
       "year": "2024-2025",
       "title": "Podcast NFTs",
       "type": "project",
-      "description": "Let's Talk About Web3 with EZinCrypto and Ohnahji. 18+ episodes minted as NFTs on Base. 400+ subscribers, $8K+ revenue.",
+      "description": "Let's Talk About Web3 with EZinCrypto and Ohnahji. 18+ episodes minted on Base. 400+ subscribers.",
       "highlights": [
         "18+ Episodes",
         "400+ Subscribers",
@@ -102,7 +102,7 @@
       "year": "2025",
       "title": "ZABAL Development",
       "type": "current",
-      "description": "Building the unified coordination layer for creator economies. Weekly streams, public development, community-first approach.",
+      "description": "Building the unified coordination layer. Weekly streams, public development, January 2026 launch.",
       "highlights": [
         "Multi-chain Architecture",
         "Public Building",

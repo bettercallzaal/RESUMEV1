@@ -11,9 +11,9 @@
         "id": "rochester",
         "locationIcon": "🏫",
         "locationName": "Rochester, NY",
-        "duration": "5 years (2018-2022)",
+        "duration": "2018-2022",
         "company": "Rochester Institute of Technology",
-        "description": "Electrical Engineering. Five years learning to build systems that do not fail. Met Jango UU here, which planted the seed for everything that came after.",
+        "description": "Electrical Engineering. Five years learning to build systems that don't fail. Met Jango UU here—planted the seed for everything after.",
         "badges": [
           { "text": "RIT Electrical Engineering", "class": "badge-secondary" },
           { "text": "Automation Systems", "class": "badge-secondary" },
@@ -24,9 +24,9 @@
         "id": "portland",
         "locationIcon": "🌲",
         "locationName": "Portland, OR",
-        "duration": "2 years (2022-2024)",
+        "duration": "2022-2024",
         "company": "PCC Structurals",
-        "description": "Automation Engineer. $2M+ projects, zero-downtime requirements, FANUC robotics. Nights and weekends spent in PDX blockchain meetups. The two worlds started merging.",
+        "description": "Automation Engineer. $2M+ projects, zero-downtime requirements, FANUC robotics. Nights and weekends in PDX blockchain meetups. Two worlds started merging.",
         "badges": [
           { "text": "$2M+ Projects", "class": "badge-secondary" },
           { "text": "PDX Blockchain", "class": "badge-secondary" },
@@ -38,9 +38,9 @@
         "current": true,
         "locationIcon": "🏔️",
         "locationName": "Maine",
-        "duration": "Present (2024+)",
+        "duration": "2024+",
         "company": "Jackson Laboratory",
-        "description": "Building automation for biomedical research. Mission-critical systems that run 24/7. Meanwhile, ZABAL takes shape. Maine is home now. Building local blockchain community from scratch.",
+        "description": "Building automation for biomedical research. Mission-critical systems, 24/7 uptime. Meanwhile, ZABAL takes shape. Maine is home now.",
         "badges": [
           { "text": "ZABAL Development", "class": "badge-primary" },
           { "text": "Local Communities", "class": "badge-primary" },
@@ -50,7 +50,7 @@
     ],
     "territory": {
       "title": "Operating Range",
-      "description": "Maine is home base. The work extends across the Northeast corridor:",
+      "description": "Maine is home base. The work extends across the Northeast:",
       "hubs": [
         { "icon": "🏔️", "name": "Maine", "role": "Home base, daily building" },
         { "icon": "🏛️", "name": "Boston", "role": "DAO ties, Zoroastrian community" },
@@ -67,7 +67,7 @@
         "icon": "🦅",
         "title": "Leadership Foundation",
         "items": [
-          { "label": "Eagle Scout", "text": "Learned to lead projects, coordinate people, and finish what you start. These habits stuck." },
+          { "label": "Eagle Scout", "text": "Learned to lead projects, coordinate people, and finish what you start." },
           { "label": "Former Zoroastrian Priest", "text": "Trained in ritual, community coordination, and cultural stewardship. Different context, same skills." }
         ],
         "connection": "Community comes before code"
@@ -95,31 +95,31 @@
     ]
   },
   "philosophy": {
-    "quote": "I spent years building systems that cannot fail. Now I build systems that help creators own their work. The discipline is the same. The mission is different.",
-    "attribution": "Zaal Panthaki, Creator Economy Architect",
+    "quote": "I spent years building systems that cannot fail. Now I build systems that help creators own their work. Same discipline. Different mission.",
+    "attribution": "Zaal Panthaki",
     "pillars": [
       {
         "icon": "🔧",
         "title": "Zeal",
-        "description": "Relentless commitment to the work. Show up every week. Ship every month."
+        "description": "Relentless commitment. Show up every week. Ship every month."
       },
       {
         "icon": "🎯",
         "title": "Alignment",
-        "description": "Everyone in the system should benefit. If the incentives are wrong, fix them."
+        "description": "Everyone in the system should benefit. If incentives are wrong, fix them."
       },
       {
         "icon": "👑",
         "title": "Ownership",
-        "description": "Creators own their content, their communities, and their upside. Non-negotiable."
+        "description": "Creators own their content, communities, and upside. Non-negotiable."
       }
     ]
   },
   "mission": {
     "title": "Current Mission",
     "icon": "🚀",
-    "statement": "ZABAL launches January 2026. Between now and then: weekly streams, governance sessions, community building, and shipping code. The roadmap is public. The development is live. The door is open.",
-    "focusTitle": "What I Am Building Now:",
+    "statement": "ZABAL launches January 2026. Until then: weekly streams, governance sessions, community building, and shipping code. Roadmap is public. Development is live. Door is open.",
+    "focusTitle": "What I'm Building Now:",
     "focusItems": [
       { "icon": "🛠️", "text": "ZABAL core infrastructure" },
       { "icon": "🌐", "text": "Solana + Base + Optimism integration" },

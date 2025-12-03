@@ -1,6 +1,6 @@
 {
   "sectionHeader": {
-    "title": "join the community"
+    "title": "Join the Community"
   },
   "items": [
     {
@@ -13,7 +13,7 @@
     {
       "id": "farcaster",
       "title": "Follow on Farcaster",
-      "description": "Daily updates. Web3 native. Where the conversation happens.",
+      "description": "Daily updates. Web3 native. Where the real conversation happens.",
       "linkText": "@bettercallzaal",
       "href": "https://warpcast.com/bettercallzaal"
     },
@@ -33,15 +33,15 @@
     }
   ],
   "contact": {
-    "title": "start a conversation",
+    "title": "Start a Conversation",
     "intro": {
       "heading": "Building Something for Creators?",
-      "description": "If you are launching a creator platform, need governance architecture, or want to coordinate a community, let's talk. No pitch decks required."
+      "description": "Launching a creator platform? Need governance architecture? Want to coordinate a community? Let's talk. No pitch decks required."
     },
     "collaborationTypes": [
       {
         "title": "Platform Founders",
-        "description": "Building on Base or Solana? Need token design, governance, or activation strategy? I have done this before."
+        "description": "Building on Base or Solana? Need token design, governance, or community activation? I've done this before."
       },
       {
         "title": "Technical Builds",
@@ -49,13 +49,13 @@
       },
       {
         "title": "Creator Communities",
-        "description": "Need sustainable governance? Ownership models? Event coordination? These are solved problems."
+        "description": "Need sustainable governance? Ownership models? Event coordination? Solved problems."
       }
     ],
     "primary": {
       "title": "Reach Out",
       "email": "zaalp99@gmail.com",
-      "note": "Value-based partnerships. 3-6 month engagements. Longer projects welcome."
+      "note": "3-6 month engagements. Longer projects welcome."
     },
     "social": {
       "title": "Connect & Follow",

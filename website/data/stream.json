@@ -12,7 +12,7 @@
   "placeholder": {
     "icon": "📺",
     "title": "Next Stream Loading",
-    "subtitle": "ZABAL development in public",
+    "subtitle": "Building ZABAL in public",
     "nextStream": {
       "label": "Next Stream:",
       "time": "Wednesday 8:00 PM EST"
@@ -33,7 +33,7 @@
         "day": "Wednesday",
         "time": "8:00 PM EST",
         "topic": "Multi-chain Governance Deep Dive",
-        "description": "How ZABAL coordinates across chains. Solana for speed, Base for NFTs, Optimism for governance. Live architecture walkthrough.",
+        "description": "How ZABAL coordinates across Solana, Base, and Optimism. Live architecture walkthrough.",
         "featured": true,
         "hasReminder": true
       },
@@ -41,13 +41,13 @@
         "day": "Friday",
         "time": "7:00 PM EST",
         "topic": "ZABAL Development Session",
-        "description": "Live coding session. Building creator onboarding flows. Feedback shapes what ships."
+        "description": "Live coding. Building creator onboarding flows. Your feedback shapes what ships."
       },
       {
         "day": "Sunday",
         "time": "6:00 PM EST",
         "topic": "Creator Economy AMA",
-        "description": "Open questions. Roadmap discussion. Bring your ideas."
+        "description": "Open questions. Roadmap discussion. Bring your toughest questions."
       }
     ]
   },
