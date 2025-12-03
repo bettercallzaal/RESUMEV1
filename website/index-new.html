@@ -44,21 +44,21 @@
     </style>
     
     <!-- Modular CSS Imports - Non-blocking -->
-    <link rel="stylesheet" href="assets/css/variables.css" media="print" onload="this.media='all'">
-    <link rel="stylesheet" href="assets/css/base.css" media="print" onload="this.media='all'">
-    <link rel="stylesheet" href="assets/css/components.css" media="print" onload="this.media='all'">
-    <link rel="stylesheet" href="assets/css/sections.css" media="print" onload="this.media='all'">
-    <link rel="stylesheet" href="assets/css/navigation.css" media="print" onload="this.media='all'">
-    <link rel="stylesheet" href="assets/css/responsive.css" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="/assets/css/variables.css" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="/assets/css/base.css" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="/assets/css/components.css" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="/assets/css/sections.css" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="/assets/css/navigation.css" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="/assets/css/responsive.css" media="print" onload="this.media='all'">
     
     <!-- Fallback for no-JS -->
     <noscript>
-        <link rel="stylesheet" href="assets/css/variables.css">
-        <link rel="stylesheet" href="assets/css/base.css">
-        <link rel="stylesheet" href="assets/css/components.css">
-        <link rel="stylesheet" href="assets/css/sections.css">
-        <link rel="stylesheet" href="assets/css/navigation.css">
-        <link rel="stylesheet" href="assets/css/responsive.css">
+        <link rel="stylesheet" href="/assets/css/variables.css">
+        <link rel="stylesheet" href="/assets/css/base.css">
+        <link rel="stylesheet" href="/assets/css/components.css">
+        <link rel="stylesheet" href="/assets/css/sections.css">
+        <link rel="stylesheet" href="/assets/css/navigation.css">
+        <link rel="stylesheet" href="/assets/css/responsive.css">
     </noscript>
     
     <!-- Performance Optimizations -->
@@ -68,14 +68,14 @@
     <link rel="preconnect" href="https://player.twitch.tv" crossorigin>
     
     <!-- Preload critical assets -->
-    <link rel="preload" href="assets/js/main.js" as="script">
-    <link rel="preload" href="assets/js/navigation.js" as="script">
-    <link rel="preload" href="assets/js/data-loader.js" as="script">
+    <link rel="preload" href="/assets/js/main.js" as="script">
+    <link rel="preload" href="/assets/js/navigation.js" as="script">
+    <link rel="preload" href="/assets/js/data-loader.js" as="script">
     
     <!-- Preload JSON data for faster CMS rendering -->
-    <link rel="preload" href="data/hero.json" as="fetch" crossorigin>
-    <link rel="preload" href="data/zabal.json" as="fetch" crossorigin>
-    <link rel="preload" href="data/projects.json" as="fetch" crossorigin>
+    <link rel="preload" href="/data/hero.json" as="fetch" crossorigin>
+    <link rel="preload" href="/data/zabal.json" as="fetch" crossorigin>
+    <link rel="preload" href="/data/projects.json" as="fetch" crossorigin>
     
     <!-- Structured Data for SEO -->
     <script type="application/ld+json">
@@ -381,16 +381,30 @@
         
         // Load HTML sections dynamically with performance tracking
         async function loadSection(containerId, sectionFile) {
-            try {
-                const response = await fetch(`sections/${sectionFile}`);
-                const html = await response.text();
-                const container = document.getElementById(containerId);
-                if (container) {
-                    container.innerHTML = html;
+            const paths = [
+                `/sections/${sectionFile}`,
+                `sections/${sectionFile}`,
+                `./sections/${sectionFile}`
+            ];
+            
+            for (const path of paths) {
+                try {
+                    console.log(`[Section Loader] Trying: ${path}`);
+                    const response = await fetch(path);
+                    if (response.ok) {
+                        const html = await response.text();
+                        const container = document.getElementById(containerId);
+                        if (container) {
+                            container.innerHTML = html;
+                            console.log(`[Section Loader] ✅ Loaded ${sectionFile} from ${path}`);
+                        }
+                        return;
+                    }
+                } catch (error) {
+                    console.warn(`[Section Loader] Failed ${path}:`, error.message);
                 }
-            } catch (error) {
-                console.error(`Failed to load section ${sectionFile}:`, error);
             }
+            console.error(`[Section Loader] ❌ Failed to load ${sectionFile} from all paths`);
         }
         
         // Load all sections when DOM is ready
@@ -440,12 +454,12 @@
     </script>
     
     <!-- Modular JavaScript Imports - Deferred for performance -->
-    <script src="assets/js/utils.js" defer></script>
-    <script src="assets/js/main.js" defer></script>
-    <script src="assets/js/navigation.js" defer></script>
-    <script src="assets/js/animations.js" defer></script>
-    <script src="assets/js/streaming.js" defer></script>
-    <script src="assets/js/data-loader.js" defer></script>
+    <script src="/assets/js/utils.js" defer></script>
+    <script src="/assets/js/main.js" defer></script>
+    <script src="/assets/js/navigation.js" defer></script>
+    <script src="/assets/js/animations.js" defer></script>
+    <script src="/assets/js/streaming.js" defer></script>
+    <script src="/assets/js/data-loader.js" defer></script>
     
     <!-- Analytics (placeholder for Google Analytics 4) - Async loading -->
     <!-- 

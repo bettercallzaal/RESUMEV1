@@ -9,16 +9,55 @@
 
     // Determine base path - works for both root and subdirectory deployments
     const getBasePath = () => {
-        // Get the current page's directory
+        // Try multiple strategies to find the correct base path
         const pathname = window.location.pathname;
+        
+        // Strategy 1: If we're at root or an HTML file at root
+        if (pathname === '/' || pathname === '/index.html' || pathname === '/index-new.html') {
+            return '/';
+        }
+        
+        // Strategy 2: Get directory from pathname
         const lastSlash = pathname.lastIndexOf('/');
         const dir = pathname.substring(0, lastSlash + 1);
-        return dir;
+        
+        // Strategy 3: Check if we're in a subdirectory (e.g., /website/)
+        if (dir.includes('/website/')) {
+            return dir;
+        }
+        
+        return dir || '/';
     };
 
-    // Configuration
+    // Test multiple fetch paths and use the one that works
+    const testFetchPaths = async () => {
+        const testPaths = [
+            '/data/',           // Absolute from root
+            './data/',          // Relative to current
+            'data/',            // Relative without dot
+            getBasePath() + 'data/'  // Computed base path
+        ];
+        
+        for (const path of testPaths) {
+            try {
+                const response = await fetch(path + 'hero.json', { method: 'HEAD' });
+                if (response.ok) {
+                    console.log('[ZABAL CMS] ✅ Working data path found:', path);
+                    return path;
+                }
+            } catch (e) {
+                // Continue to next path
+            }
+        }
+        
+        // Default fallback
+        console.warn('[ZABAL CMS] ⚠️ No working path found, using default /data/');
+        return '/data/';
+    };
+
+    // Configuration - dataPath will be set after testing
     const CONFIG = {
-        dataPath: getBasePath() + 'data/',
+        dataPath: '/data/', // Default, will be updated
         sections: ['hero', 'zabal', 'projects', 'founder', 'stream', 'community', 'footer', 'timeline'],
         retryAttempts: 2,
         retryDelay: 500,
@@ -709,16 +748,21 @@
      */
     async function init() {
         debugLog('info', 'ZABAL CMS Data Loader initializing...');
-        debugLog('info', 'Base path:', getBasePath());
-        debugLog('info', 'Data path:', CONFIG.dataPath);
         debugLog('info', 'Window location:', window.location.href);
+        debugLog('info', 'Pathname:', window.location.pathname);
 
         // Wait for DOM to be ready
         if (document.readyState === 'loading') {
             debugLog('info', 'Waiting for DOMContentLoaded...');
             await new Promise(resolve => document.addEventListener('DOMContentLoaded', resolve));
         }
-        debugLog('info', 'DOM ready, starting content load...');
+        debugLog('info', 'DOM ready, testing fetch paths...');
+
+        // Test and set the correct data path
+        CONFIG.dataPath = await testFetchPaths();
+        debugLog('info', 'Using data path:', CONFIG.dataPath);
+
+        debugLog('info', 'Starting content load...');
 
         // Load and render sections that exist in main HTML
         const communityData = await fetchJSON('community');
