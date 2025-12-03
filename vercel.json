@@ -40,12 +40,6 @@
       ]
     }
   ],
-  "rewrites": [
-    {
-      "source": "/",
-      "destination": "/index-new.html"
-    }
-  ],
   "cleanUrls": true,
   "trailingSlash": false
 }
