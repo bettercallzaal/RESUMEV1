@@ -32,20 +32,25 @@
     // Test multiple fetch paths and use the one that works
     const testFetchPaths = async () => {
         const testPaths = [
-            '/data/',           // Absolute from root
+            '/data/',           // Absolute from root (preferred for Vercel)
             './data/',          // Relative to current
             'data/',            // Relative without dot
             getBasePath() + 'data/'  // Computed base path
         ];
         
+        console.log('[ZABAL CMS] 🔍 Testing fetch paths...');
+        
         for (const path of testPaths) {
             try {
+                console.log('[ZABAL CMS] 🔄 Testing path:', path + 'hero.json');
                 const response = await fetch(path + 'hero.json', { method: 'HEAD' });
+                console.log('[ZABAL CMS] 📡 Response:', response.status, response.statusText, 'for', path);
                 if (response.ok) {
                     console.log('[ZABAL CMS] ✅ Working data path found:', path);
                     return path;
                 }
             } catch (e) {
+                console.log('[ZABAL CMS] ⚠️ Path failed:', path, e.message);
                 // Continue to next path
             }
         }
