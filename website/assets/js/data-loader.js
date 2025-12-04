@@ -111,21 +111,42 @@
     /**
      * Fetch JSON data with retry logic
      */
+    // Track JSON versions for change detection
+    const jsonVersions = {};
+    
     async function fetchJSON(filename, attempts = CONFIG.retryAttempts) {
         const url = `${CONFIG.dataPath}${filename}.json`;
+        const fetchStart = performance.now();
         
         debugLog('fetch', 'FETCHING:', url);
         
         try {
-            const response = await fetch(url);
+            // Force fresh fetch - no caching for frequent updates
+            const response = await fetch(url, {
+                cache: 'no-store',
+                headers: {
+                    'Cache-Control': 'no-cache',
+                    'Pragma': 'no-cache'
+                }
+            });
             debugLog('fetch', 'FETCH RESULT:', response.status, response.statusText, url);
             
             if (!response.ok) {
                 throw new Error(`HTTP ${response.status}: ${response.statusText}`);
             }
             const data = await response.json();
+            const fetchEnd = performance.now();
+            
+            // Track version changes
+            const dataHash = JSON.stringify(data).length; // Simple hash
+            const prevHash = jsonVersions[filename];
+            if (prevHash && prevHash !== dataHash) {
+                debugLog('info', `JSON CHANGED: ${filename} (prev: ${prevHash}, new: ${dataHash})`);
+            }
+            jsonVersions[filename] = dataHash;
+            
             dataCache[filename] = data;
-            debugLog('success', `Loaded ${filename}.json successfully`);
+            debugLog('success', `LOADED: ${filename} in ${(fetchEnd - fetchStart).toFixed(2)}ms`);
             return data;
         } catch (error) {
             debugLog('error', 'JSON LOAD ERROR:', filename, error.message);
@@ -747,6 +768,77 @@
     }
 
     /**
+     * Render Timeline Section
+     */
+    function renderTimeline(data, container) {
+        if (!data || !container) return false;
+        const startTime = performance.now();
+        debugLog('render', 'RENDER START: timeline section');
+
+        try {
+            // Section header
+            const sectionTitle = container.querySelector('.section-title');
+            const sectionSubtitle = container.querySelector('.section-subtitle');
+            if (sectionTitle) sectionTitle.textContent = data.sectionHeader?.title || 'The Journey';
+            if (sectionSubtitle) sectionSubtitle.textContent = data.sectionHeader?.subtitle || '';
+
+            // Timeline events
+            const timelineEvents = container.querySelector('#timelineEvents');
+            if (timelineEvents && data.events) {
+                const eventIcons = {
+                    education: '🎓',
+                    career: '💼',
+                    project: '🚀',
+                    event: '🎉',
+                    current: '⚡'
+                };
+
+                timelineEvents.innerHTML = data.events.map((event, index) => `
+                    <article class="timeline-event" role="listitem">
+                        <div class="event-content">
+                            <span class="event-year">${escapeHTML(event.year)}</span>
+                            <h3 class="event-title">${escapeHTML(event.title)}</h3>
+                            ${event.location ? `<p class="event-location">📍 ${escapeHTML(event.location)}</p>` : ''}
+                            ${event.role ? `<p class="event-role">${escapeHTML(event.role)}</p>` : ''}
+                            <p class="event-description">${escapeHTML(event.description)}</p>
+                            ${event.highlights ? `
+                                <div class="event-highlights" role="list" aria-label="Highlights">
+                                    ${event.highlights.map(h => `<span class="event-highlight" role="listitem">${escapeHTML(h)}</span>`).join('')}
+                                </div>
+                            ` : ''}
+                        </div>
+                        <div class="event-marker ${event.type}" aria-hidden="true">
+                            ${eventIcons[event.type] || '📌'}
+                        </div>
+                        <div class="event-details"></div>
+                    </article>
+                `).join('');
+            }
+
+            // Milestones
+            const milestones = container.querySelector('#timelineMilestones');
+            if (milestones && data.milestones) {
+                const communityEl = milestones.querySelector('[data-milestone="communities"]');
+                const volumeEl = milestones.querySelector('[data-milestone="volume"]');
+                const exploitsEl = milestones.querySelector('[data-milestone="exploits"]');
+                const governanceEl = milestones.querySelector('[data-milestone="governance"]');
+                
+                if (communityEl) communityEl.textContent = data.milestones.communities;
+                if (volumeEl) volumeEl.textContent = data.milestones.volume;
+                if (exploitsEl) exploitsEl.textContent = data.milestones.exploits;
+                if (governanceEl) governanceEl.textContent = data.milestones.governanceWeeks;
+            }
+
+            debugLog('timing', `RENDER COMPLETE: timeline section (${(performance.now() - startTime).toFixed(2)}ms)`);
+            return true;
+        } catch (error) {
+            debugLog('error', 'RENDER FAILED: timeline section', error.message);
+            console.error('❌ Error rendering timeline:', error);
+            return false;
+        }
+    }
+
+    /**
      * Section loaded callback
      */
     function onSectionLoaded(sectionName, success) {
@@ -874,6 +966,14 @@
                             const streamData = await fetchJSON('stream');
                             const success = streamData ? renderStream(streamData, streamContainer) : false;
                             onSectionLoaded('stream', success);
+                        }
+
+                        // Check for timeline section
+                        if (node.id === 'timeline' || node.querySelector?.('#timeline')) {
+                            const timelineContainer = node.id === 'timeline' ? node : node.querySelector('#timeline');
+                            const timelineData = await fetchJSON('timeline');
+                            const success = timelineData ? renderTimeline(timelineData, timelineContainer) : false;
+                            onSectionLoaded('timeline', success);
                         }
                     }
                 }

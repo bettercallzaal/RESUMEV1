@@ -5,22 +5,22 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <!-- SEO Meta Tags - Updated for Creator Economy Architect -->
-    <title>Zaal Panthaki - Creator Economy Architect | ZABAL Ecosystem</title>
-    <meta name="description" content="Maine-based Web3 founder building ZABAL - the ultimate creator economy platform. Multi-chain tools, governance frameworks, and community activation for independent creators.">
-    <meta name="keywords" content="creator economy architect, Web3 founder, ZABAL, multi-chain governance, Maine Web3, creator tools, blockchain developer, fractal democracy">
+    <title>Zaal Panthaki - Web3 Founder & Builder | ZABAL Ecosystem</title>
+    <meta name="description" content="Maine-based Web3 Founder & Builder shipping ZABAL - the coordination layer for independent creators. Multi-chain tools, governance frameworks, and community activation.">
+    <meta name="keywords" content="Web3 founder, Web3 builder, ZABAL, multi-chain governance, Maine Web3, creator tools, blockchain developer, fractal democracy">
     <meta name="author" content="Zaal Panthaki">
     
     <!-- Open Graph / Social Media -->
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Zaal Panthaki - Creator Economy Architect | ZABAL Ecosystem">
-    <meta property="og:description" content="Maine-based Web3 founder building the ultimate creator economy platform. 70+ weeks of governance, 50+ communities, zero exploits.">
+    <meta property="og:title" content="Zaal Panthaki - Web3 Founder & Builder | ZABAL Ecosystem">
+    <meta property="og:description" content="Maine-based Web3 Founder & Builder. Shipping daily at the ZABAL. 70+ weeks of governance, 50+ communities, zero exploits.">
     <meta property="og:url" content="https://zaalpanthaki.com">
     <meta property="og:image" content="https://zaalpanthaki.com/assets/images/zabal-og-image.jpg">
     
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Zaal Panthaki - Creator Economy Architect">
-    <meta name="twitter:description" content="Building ZABAL - the ultimate creator economy platform from Maine. Multi-chain tools for independent creators.">
+    <meta name="twitter:title" content="Zaal Panthaki - Web3 Founder & Builder">
+    <meta name="twitter:description" content="Shipping daily at the ZABAL. Multi-chain tools for independent creators. Maine-based Web3 Founder & Builder.">
     <meta name="twitter:image" content="https://zaalpanthaki.com/assets/images/zabal-twitter-card.jpg">
     <meta name="twitter:creator" content="@bettercallzaal">
     
@@ -84,8 +84,8 @@
         "@type": "Person",
         "name": "Zaal Panthaki",
         "alternateName": "BetterCallZaal",
-        "jobTitle": "Creator Economy Architect",
-        "description": "Maine-based Web3 founder building ZABAL ecosystem for independent creators",
+        "jobTitle": "Web3 Founder & Builder",
+        "description": "Maine-based Web3 Founder & Builder shipping daily at the ZABAL",
         "url": "https://zaalpanthaki.com",
         "sameAs": [
             "https://twitter.com/bettercallzaal",
@@ -118,7 +118,7 @@
     <nav class="nav-menu" id="navMenu">
         <div class="nav-header">
             <h1 class="gradient-text">ZAAL PANTHAKI</h1>
-            <h3>Creator Economy Architect</h3>
+            <h3>Web3 Founder & Builder</h3>
             <p class="tagline">Building ZABAL | Multi-chain Creator Tools | Maine-based</p>
             <div class="status-indicator building">
                 <span class="status-dot pulsing"></span>
@@ -129,10 +129,11 @@
         <div class="nav-sections">
             <ul class="nav-list">
                 <li><a href="#hero" class="nav-link">home</a></li>
-                <li><a href="#streaming-hub" class="nav-link">watch the stream</a></li>
                 <li><a href="#zabal-overview" class="nav-link">explore zabal</a></li>
+                <li><a href="#timeline" class="nav-link">the journey</a></li>
                 <li><a href="#projects-gallery" class="nav-link">projects</a></li>
                 <li><a href="#founder-identity" class="nav-link">founder</a></li>
+                <li><a href="#streaming-hub" class="nav-link">watch the stream</a></li>
                 <li><a href="#community" class="nav-link">join the community</a></li>
                 <li><a href="#contact" class="nav-link">start a conversation</a></li>
             </ul>
@@ -154,24 +155,43 @@
         <div class="back-button" id="backButton">
             <span>← Back</span>
         </div>
+        
+        <!-- What's New Changelog Button -->
+        <button class="whats-new-btn" id="whatsNewBtn" aria-label="View recent updates">
+            <span class="whats-new-icon">✨</span>
+            <span class="whats-new-text">What's New</span>
+        </button>
+        
+        <!-- Changelog Modal -->
+        <div class="changelog-modal" id="changelogModal" role="dialog" aria-labelledby="changelogTitle" aria-hidden="true">
+            <div class="changelog-content">
+                <header class="changelog-header">
+                    <h3 id="changelogTitle">What's New</h3>
+                    <button class="changelog-close" id="changelogClose" aria-label="Close changelog">×</button>
+                </header>
+                <div class="changelog-body" id="changelogBody">
+                    <div class="changelog-loading">Loading updates...</div>
+                </div>
+            </div>
+        </div>
 
         <!-- Load Hero Section -->
         <div id="hero-container"></div>
         
-        <!-- Load Streaming Hub -->
-        <div id="streaming-hub-container"></div>
-        
-        <!-- Load ZABAL Overview -->
+        <!-- Load ZABAL Overview - Primary content -->
         <div id="zabal-overview-container"></div>
+        
+        <!-- Load Timeline - THE SPINE (Main Feature) -->
+        <div id="timeline-container"></div>
         
         <!-- Load Projects Gallery -->
         <div id="projects-gallery-container"></div>
         
-        <!-- Load Timeline (Enhanced) -->
-        <div id="timeline-container"></div>
-        
         <!-- Load Founder Identity -->
         <div id="founder-identity-container"></div>
+        
+        <!-- Load Streaming Hub -->
+        <div id="streaming-hub-container"></div>
         
         <!-- Load Work Experience (Existing) -->
         <section id="work" class="content-section">
@@ -414,12 +434,13 @@
             // Load critical sections first (hero), then others
             await loadSection('hero-container', 'hero-zabal.html');
             
-            // Load remaining sections in parallel
+            // Load remaining sections in parallel - new order with timeline as main feature
             await Promise.all([
-                loadSection('streaming-hub-container', 'streaming-hub.html'),
                 loadSection('zabal-overview-container', 'zabal-overview.html'),
+                loadSection('timeline-container', 'timeline.html'),
                 loadSection('projects-gallery-container', 'projects-gallery.html'),
-                loadSection('founder-identity-container', 'founder-identity.html')
+                loadSection('founder-identity-container', 'founder-identity.html'),
+                loadSection('streaming-hub-container', 'streaming-hub.html')
             ]);
             
             console.log('✅ All sections loaded successfully');
@@ -447,10 +468,76 @@
             if (window.trackEvent) {
                 window.trackEvent('zabal_site_loaded', {
                     timestamp: new Date().toISOString(),
-                    sections_loaded: 5
+                    sections_loaded: 6
                 });
             }
+            
+            // Initialize What's New changelog
+            initChangelog();
         });
+        
+        // Changelog functionality
+        function initChangelog() {
+            const btn = document.getElementById('whatsNewBtn');
+            const modal = document.getElementById('changelogModal');
+            const closeBtn = document.getElementById('changelogClose');
+            const body = document.getElementById('changelogBody');
+            
+            if (!btn || !modal) return;
+            
+            btn.addEventListener('click', async () => {
+                modal.classList.add('active');
+                modal.setAttribute('aria-hidden', 'false');
+                await loadChangelogData(body);
+            });
+            
+            closeBtn?.addEventListener('click', () => {
+                modal.classList.remove('active');
+                modal.setAttribute('aria-hidden', 'true');
+            });
+            
+            modal.addEventListener('click', (e) => {
+                if (e.target === modal) {
+                    modal.classList.remove('active');
+                    modal.setAttribute('aria-hidden', 'true');
+                }
+            });
+        }
+        
+        async function loadChangelogData(container) {
+            const jsonFiles = ['hero', 'zabal', 'projects', 'founder', 'timeline', 'stream', 'community', 'footer'];
+            const updates = [];
+            
+            for (const file of jsonFiles) {
+                try {
+                    const response = await fetch(`/data/${file}.json`, { cache: 'no-store' });
+                    if (response.ok) {
+                        const lastModified = response.headers.get('last-modified') || 'Recently';
+                        const data = await response.json();
+                        updates.push({
+                            file: file,
+                            lastModified: lastModified,
+                            size: JSON.stringify(data).length
+                        });
+                    }
+                } catch (e) {
+                    console.warn(`Could not load ${file}.json for changelog`);
+                }
+            }
+            
+            container.innerHTML = `
+                <p class="changelog-intro">Content last updated:</p>
+                <ul class="changelog-list">
+                    ${updates.map(u => `
+                        <li class="changelog-item">
+                            <span class="changelog-file">${u.file}.json</span>
+                            <span class="changelog-date">${u.lastModified}</span>
+                        </li>
+                    `).join('')}
+                </ul>
+                <p class="changelog-note">Version: ${new Date().toISOString().split('T')[0]}</p>
+            `;
+        }
     </script>
     
     <!-- Modular JavaScript Imports - Deferred for performance -->

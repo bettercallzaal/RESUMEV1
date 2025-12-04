@@ -688,6 +688,62 @@
     .benefit-card:hover {
         transform: none;
     }
+    
+    /* Timeline Mobile - Single column */
+    .timeline-event {
+        display: flex;
+        flex-direction: column;
+        gap: var(--space-3);
+    }
+    
+    .timeline-event .event-content,
+    .timeline-event:nth-child(odd) .event-content,
+    .timeline-event:nth-child(even) .event-content {
+        grid-column: auto;
+        text-align: left;
+        order: 2;
+    }
+    
+    .timeline-event .event-marker,
+    .timeline-event:nth-child(odd) .event-marker,
+    .timeline-event:nth-child(even) .event-marker {
+        grid-column: auto;
+        order: 1;
+        width: 40px;
+        height: 40px;
+        font-size: var(--text-lg);
+    }
+    
+    .timeline-event .event-details,
+    .timeline-event:nth-child(odd) .event-details,
+    .timeline-event:nth-child(even) .event-details {
+        display: none;
+    }
+    
+    .timeline-event .event-highlights,
+    .timeline-event:nth-child(even) .event-highlights {
+        justify-content: flex-start;
+    }
+    
+    .timeline-connector {
+        left: 20px;
+        transform: none;
+    }
+    
+    .milestone-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: var(--space-4);
+    }
+    
+    .milestone-number {
+        font-size: var(--text-2xl);
+    }
+    
+    /* What's New button mobile */
+    .whats-new-btn {
+        font-size: var(--text-xs);
+        padding: var(--space-1) var(--space-2);
+    }
 }
 
 /* ============================================
