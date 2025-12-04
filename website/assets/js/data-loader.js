@@ -2,6 +2,19 @@
  * ZABAL CMS Data Loader
  * Fetches JSON content and renders sections dynamically
  * Includes fallback handling and error recovery
+ * 
+ * JSON FILE MAPPING:
+ * - hero.json       → #hero section (name, title, subtitle, metrics, ctas, chainBadges)
+ * - zabal.json      → #zabal-overview section (intro, evolution, benefits, roadmap, cta)
+ * - projects.json   → #projects-gallery section (projectCards with metrics/tech/actions)
+ * - founder.json    → #founder-identity section (journey, foundation, philosophy, mission)
+ * - timeline.json   → Timeline events (education, career, projects) - not currently rendered
+ * - stream.json     → #streaming-hub section (schedule, platforms, highlights)
+ * - community.json  → #community + #contact sections (items, contact info)
+ * - footer.json     → Footer content (brand, navigation, social, copyright)
+ * 
+ * DEBUG: Set CONFIG.debug = true to enable verbose logging
+ * PERFORMANCE: Uses MutationObserver to detect dynamically loaded sections
  */
 
 (function() {
@@ -82,12 +95,16 @@
     function debugLog(type, ...args) {
         if (!CONFIG.debug) return;
         const prefix = `[ZABAL CMS]`;
+        const timestamp = new Date().toISOString().split('T')[1].split('.')[0];
         switch(type) {
-            case 'info': console.log(prefix, '📦', ...args); break;
-            case 'success': console.log(prefix, '✅', ...args); break;
-            case 'warn': console.warn(prefix, '⚠️', ...args); break;
-            case 'error': console.error(prefix, '❌', ...args); break;
-            case 'fetch': console.log(prefix, '🔄', ...args); break;
+            case 'info': console.log(`${prefix} [${timestamp}] 📦`, ...args); break;
+            case 'success': console.log(`${prefix} [${timestamp}] ✅`, ...args); break;
+            case 'warn': console.warn(`${prefix} [${timestamp}] ⚠️`, ...args); break;
+            case 'error': console.error(`${prefix} [${timestamp}] ❌`, ...args); break;
+            case 'fetch': console.log(`${prefix} [${timestamp}] 🔄`, ...args); break;
+            case 'render': console.log(`${prefix} [${timestamp}] 🎨`, ...args); break;
+            case 'section': console.log(`${prefix} [${timestamp}] 📄`, ...args); break;
+            case 'timing': console.log(`${prefix} [${timestamp}] ⏱️`, ...args); break;
         }
     }
 
@@ -138,6 +155,8 @@
      */
     function renderHero(data, container) {
         if (!data || !container) return false;
+        const startTime = performance.now();
+        debugLog('render', 'RENDER START: hero section');
 
         try {
             // Update name and title
@@ -206,8 +225,10 @@
                 scrollText.textContent = data.scrollIndicator.text;
             }
 
+            debugLog('timing', `RENDER COMPLETE: hero section (${(performance.now() - startTime).toFixed(2)}ms)`);
             return true;
         } catch (error) {
+            debugLog('error', 'RENDER FAILED: hero section', error.message);
             console.error('❌ Error rendering hero:', error);
             return false;
         }
@@ -218,6 +239,8 @@
      */
     function renderZabal(data, container) {
         if (!data || !container) return false;
+        const startTime = performance.now();
+        debugLog('render', 'RENDER START: zabal section');
 
         try {
             // Section header
@@ -314,8 +337,10 @@
                 }
             }
 
+            debugLog('timing', `RENDER COMPLETE: zabal section (${(performance.now() - startTime).toFixed(2)}ms)`);
             return true;
         } catch (error) {
+            debugLog('error', 'RENDER FAILED: zabal section', error.message);
             console.error('❌ Error rendering zabal:', error);
             return false;
         }
@@ -326,6 +351,8 @@
      */
     function renderProjects(data, container) {
         if (!data || !container) return false;
+        const startTime = performance.now();
+        debugLog('render', 'RENDER START: projects section');
 
         try {
             // Section header
@@ -425,8 +452,10 @@
                 if (p) p.textContent = data.evolution.description;
             }
 
+            debugLog('timing', `RENDER COMPLETE: projects section (${(performance.now() - startTime).toFixed(2)}ms)`);
             return true;
         } catch (error) {
+            debugLog('error', 'RENDER FAILED: projects section', error.message);
             console.error('❌ Error rendering projects:', error);
             return false;
         }
@@ -437,6 +466,8 @@
      */
     function renderFounder(data, container) {
         if (!data || !container) return false;
+        const startTime = performance.now();
+        debugLog('render', 'RENDER START: founder section');
 
         try {
             // Section header
@@ -544,8 +575,10 @@
                 `).join('');
             }
 
+            debugLog('timing', `RENDER COMPLETE: founder section (${(performance.now() - startTime).toFixed(2)}ms)`);
             return true;
         } catch (error) {
+            debugLog('error', 'RENDER FAILED: founder section', error.message);
             console.error('❌ Error rendering founder:', error);
             return false;
         }
@@ -556,6 +589,8 @@
      */
     function renderStream(data, container) {
         if (!data || !container) return false;
+        const startTime = performance.now();
+        debugLog('render', 'RENDER START: stream section');
 
         try {
             // Section header
@@ -630,8 +665,10 @@
                 `).join('');
             }
 
+            debugLog('timing', `RENDER COMPLETE: stream section (${(performance.now() - startTime).toFixed(2)}ms)`);
             return true;
         } catch (error) {
+            debugLog('error', 'RENDER FAILED: stream section', error.message);
             console.error('❌ Error rendering stream:', error);
             return false;
         }
@@ -642,6 +679,8 @@
      */
     function renderCommunity(data) {
         if (!data) return false;
+        const startTime = performance.now();
+        debugLog('render', 'RENDER START: community section');
 
         try {
             // Community section
@@ -698,8 +737,10 @@
                 }
             }
 
+            debugLog('timing', `RENDER COMPLETE: community section (${(performance.now() - startTime).toFixed(2)}ms)`);
             return true;
         } catch (error) {
+            debugLog('error', 'RENDER FAILED: community section', error.message);
             console.error('❌ Error rendering community:', error);
             return false;
         }
@@ -712,16 +753,22 @@
         sectionsLoaded++;
         
         if (success) {
-            console.log(`✅ ${sectionName} content loaded from JSON`);
+            debugLog('section', `SECTION LOADED: ${sectionName} (${sectionsLoaded}/${totalSections})`);
         } else {
-            console.warn(`⚠️ ${sectionName} using fallback HTML content`);
+            debugLog('warn', `SECTION FALLBACK: ${sectionName} using static HTML`);
         }
 
         // Check if all sections are loaded
         if (sectionsLoaded >= totalSections) {
             // Dispatch contentLoaded event for animations
             document.dispatchEvent(new Event('contentLoaded'));
-            console.log('🎉 All content loaded - contentLoaded event dispatched');
+            debugLog('success', `ALL SECTIONS LOADED (${sectionsLoaded}/${totalSections}) - contentLoaded event dispatched`);
+            
+            // Expose debug info globally
+            window.__Z_CMS_LOADED = true;
+            window.__Z_SECTIONS_LOADED = sectionsLoaded;
+            window.__Z_CMS_BASEPATH = CONFIG.dataPath;
+            window.__Z_ERRORS = [];
             
             // Performance mark
             if (window.performance && window.performance.mark) {
@@ -752,9 +799,14 @@
      * Main initialization
      */
     async function init() {
+        const initStartTime = performance.now();
+        debugLog('info', '========================================');
         debugLog('info', 'ZABAL CMS Data Loader initializing...');
+        debugLog('info', '========================================');
         debugLog('info', 'Window location:', window.location.href);
         debugLog('info', 'Pathname:', window.location.pathname);
+        debugLog('info', 'Protocol:', window.location.protocol);
+        debugLog('info', 'Host:', window.location.host);
 
         // Wait for DOM to be ready
         if (document.readyState === 'loading') {

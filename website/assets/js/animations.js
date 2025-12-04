@@ -1,23 +1,50 @@
 // ZABAL Animations Module - IntersectionObserver Reveals & Micro-interactions
+// 
+// FEATURES:
+// - IntersectionObserver-based reveal animations (one-time, no double-trigger)
+// - Card hover effects with 3D tilt (disabled on touch devices)
+// - Button ripple effects
+// - Hero entrance animations
+// - Reduced motion support
+//
 const ZabalAnimations = {
     // Configuration
     config: {
         revealThreshold: 0.1,
         revealRootMargin: '0px 0px -50px 0px',
         staggerDelay: 100,
-        reducedMotion: false
+        reducedMotion: false,
+        isTouchDevice: false,
+        initialized: false,
+        observedElements: new WeakSet() // Track observed elements to prevent double-observation
     },
     
     // Initialize all animations
     init() {
+        // Prevent double initialization
+        if (this.config.initialized) {
+            console.log('✨ ZABAL Animations already initialized, skipping');
+            return;
+        }
+        
         console.log('✨ Initializing ZABAL Animations');
         
         // Check for reduced motion preference
         this.config.reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
         
+        // Check for touch device
+        this.config.isTouchDevice = ('ontouchstart' in window) || 
+            (navigator.maxTouchPoints > 0) || 
+            window.matchMedia('(hover: none)').matches;
+        
+        if (this.config.isTouchDevice) {
+            console.log('📱 Touch device detected - disabling 3D tilt effects');
+        }
+        
         if (this.config.reducedMotion) {
             console.log('⚡ Reduced motion detected - using minimal animations');
             this.applyReducedMotionStyles();
+            this.config.initialized = true;
             return;
         }
         
@@ -34,6 +61,8 @@ const ZabalAnimations = {
         window.addEventListener('zabal:section-change', () => {
             this.refreshAnimations();
         });
+        
+        this.config.initialized = true;
     },
     
     // Apply styles for reduced motion users
@@ -80,10 +109,17 @@ const ZabalAnimations = {
         });
         
         revealElements.forEach(el => {
-            // Add initial hidden state
-            if (!el.classList.contains('revealed')) {
-                el.classList.add('reveal-hidden');
+            // Skip if already observed or revealed
+            if (this.config.observedElements.has(el) || el.classList.contains('revealed')) {
+                return;
             }
+            
+            // Add initial hidden state
+            el.classList.add('reveal-hidden');
+            
+            // Track this element
+            this.config.observedElements.add(el);
+            
             observer.observe(el);
         });
         
@@ -155,9 +191,19 @@ const ZabalAnimations = {
     
     // Card Hover Effects
     initCardHoverEffects() {
+        // Skip 3D tilt on touch devices
+        if (this.config.isTouchDevice) {
+            console.log('📱 Skipping 3D card effects on touch device');
+            return;
+        }
+        
         const cards = document.querySelectorAll('.card, .project-card, .benefit-card, .foundation-card');
         
         cards.forEach(card => {
+            // Skip if already has event listeners
+            if (card.dataset.hoverInit) return;
+            card.dataset.hoverInit = 'true';
+            
             // Mouse move effect for subtle 3D tilt
             card.addEventListener('mousemove', (e) => {
                 if (this.config.reducedMotion) return;
@@ -169,20 +215,20 @@ const ZabalAnimations = {
                 const centerX = rect.width / 2;
                 const centerY = rect.height / 2;
                 
-                const rotateX = (y - centerY) / 20;
-                const rotateY = (centerX - x) / 20;
+                const rotateX = (y - centerY) / 25; // Reduced intensity
+                const rotateY = (centerX - x) / 25;
                 
-                card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateY(-5px)`;
+                card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateY(-3px)`;
             });
             
             // Reset on mouse leave
             card.addEventListener('mouseleave', () => {
-                card.style.transform = 'perspective(1000px) rotateX(0) rotateY(0) translateY(0)';
+                card.style.transform = '';
             });
             
             // Add glow effect on hover
             card.addEventListener('mouseenter', () => {
-                card.style.boxShadow = '0 20px 40px rgba(16, 185, 129, 0.15)';
+                card.style.boxShadow = '0 15px 35px rgba(16, 185, 129, 0.12)';
             });
             
             card.addEventListener('mouseleave', () => {
@@ -196,6 +242,10 @@ const ZabalAnimations = {
         const buttons = document.querySelectorAll('.btn, .btn-primary, .btn-secondary, .btn-ghost');
         
         buttons.forEach(btn => {
+            // Skip if already has event listeners
+            if (btn.dataset.btnInit) return;
+            btn.dataset.btnInit = 'true';
+            
             // Ripple effect on click
             btn.addEventListener('click', (e) => {
                 if (this.config.reducedMotion) return;
@@ -228,20 +278,22 @@ const ZabalAnimations = {
                 setTimeout(() => ripple.remove(), 600);
             });
             
-            // Magnetic hover effect
-            btn.addEventListener('mousemove', (e) => {
-                if (this.config.reducedMotion) return;
+            // Magnetic hover effect (skip on touch devices)
+            if (!this.config.isTouchDevice) {
+                btn.addEventListener('mousemove', (e) => {
+                    if (this.config.reducedMotion) return;
+                    
+                    const rect = btn.getBoundingClientRect();
+                    const x = e.clientX - rect.left - rect.width / 2;
+                    const y = e.clientY - rect.top - rect.height / 2;
+                    
+                    btn.style.transform = `translate(${x * 0.08}px, ${y * 0.08}px)`;
+                });
                 
-                const rect = btn.getBoundingClientRect();
-                const x = e.clientX - rect.left - rect.width / 2;
-                const y = e.clientY - rect.top - rect.height / 2;
-                
-                btn.style.transform = `translate(${x * 0.1}px, ${y * 0.1}px)`;
-            });
-            
-            btn.addEventListener('mouseleave', () => {
-                btn.style.transform = '';
-            });
+                btn.addEventListener('mouseleave', () => {
+                    btn.style.transform = '';
+                });
+            }
         });
     },
     
@@ -346,12 +398,18 @@ const ZabalAnimations = {
     
     // Refresh animations (called after section changes)
     refreshAnimations() {
-        console.log('🔄 Refreshing animations');
+        console.log('🔄 Refreshing animations for new content');
         
         // Re-initialize reveal animations for newly loaded content
         setTimeout(() => {
             this.initRevealAnimations();
-        }, 100);
+            // Also re-init card and button effects for dynamically loaded content
+            if (!this.config.isTouchDevice) {
+                this.initCardHoverEffects();
+            }
+            this.initButtonEffects();
+            this.initTimelineAnimations();
+        }, 150);
     },
     
     // Utility: Add CSS for animations
@@ -496,11 +554,10 @@ document.addEventListener('DOMContentLoaded', () => {
 // Re-initialize animations when CMS content is loaded
 document.addEventListener('contentLoaded', () => {
     console.log('📦 CMS content loaded - refreshing animations');
+    // Use refresh which handles all re-initialization properly
     ZabalAnimations.refreshAnimations();
+    // Hero animations need special handling for entrance effects
     ZabalAnimations.initHeroAnimations();
-    ZabalAnimations.initCardHoverEffects();
-    ZabalAnimations.initButtonEffects();
-    ZabalAnimations.initTimelineAnimations();
 });
 
 // Make available globally

@@ -1,4 +1,13 @@
-/* ZABAL Section Styles - Page Layout and Section-Specific Styling */
+/* ZABAL Section Styles - Page Layout and Section-Specific Styling
+ * 
+ * SECTION MAPPING:
+ * - .zabal-hero          → Hero section with name, title, metrics, CTAs
+ * - .streaming-section   → Live streaming hub with Twitch embed
+ * - .zabal-section       → ZABAL overview with evolution timeline
+ * - .projects-section    → Projects gallery grid
+ * - .founder-section     → Founder identity and journey
+ * - .content-section     → Generic content sections (work, contracts, community, contact)
+ */
 
 /* Section Base Styles */
 .content-section {
@@ -92,9 +101,12 @@
 
 .hero-subtitle {
     font-size: var(--text-lg);
-    line-height: 1.7;
+    line-height: 1.6;
     color: var(--cream-400);
-    margin-bottom: var(--space-8);
+    margin-bottom: var(--space-6);
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
 }
 
 .location-badge {
@@ -109,9 +121,9 @@
 
 .hero-actions {
     display: flex;
-    gap: var(--space-6);
+    gap: var(--space-4);
     justify-content: center;
-    margin: var(--space-12) 0 var(--space-8);
+    margin: var(--space-8) 0 var(--space-6);
     flex-wrap: wrap;
 }
 
@@ -130,7 +142,7 @@
 }
 
 .hero-chains {
-    margin-top: var(--space-8);
+    margin-top: var(--space-6);
 }
 
 .chains-label {
@@ -617,6 +629,9 @@
     position: relative;
     padding: var(--space-6);
     transition: all var(--transition-base);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
 }
 
 .project-card.featured {
@@ -701,6 +716,8 @@
     display: flex;
     gap: var(--space-3);
     flex-wrap: wrap;
+    margin-top: auto;
+    padding-top: var(--space-4);
 }
 
 /* Projects Evolution Arrow */
@@ -875,6 +892,15 @@
     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
     gap: var(--space-6);
     margin: var(--space-8) 0;
+}
+
+.foundation-card {
+    display: flex;
+    flex-direction: column;
+}
+
+.foundation-connection {
+    margin-top: auto;
 }
 
 .foundation-card {
@@ -1103,6 +1129,72 @@
     .roadmap-phase.future {
         grid-column: auto;
     }
+}
+
+/* ============================================
+   ADDITIONAL UI POLISH
+   ============================================ */
+
+/* Consistent section spacing */
+.section-header {
+    margin-bottom: var(--space-12);
+}
+
+/* Better visual hierarchy for section titles */
+.section-title {
+    position: relative;
+    display: inline-block;
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    bottom: -8px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60px;
+    height: 3px;
+    background: linear-gradient(90deg, var(--zabal-primary), var(--zabal-secondary));
+    border-radius: 2px;
+}
+
+/* Improved card content spacing */
+.project-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.project-description {
+    flex: 1;
+}
+
+/* Better badge alignment */
+.project-tech,
+.project-features {
+    margin-top: auto;
+}
+
+/* Smoother transitions for all interactive elements */
+.project-card,
+.benefit-card,
+.foundation-card,
+.schedule-item,
+.platform-link {
+    will-change: transform;
+}
+
+/* Prevent layout shift during animations */
+.evolution-step,
+.journey-step {
+    contain: layout;
+}
+
+/* Better focus states for accessibility */
+.project-card:focus-within,
+.benefit-card:focus-within {
+    outline: 2px solid var(--zabal-primary);
+    outline-offset: 4px;
 }
 
 /* Note: Responsive overrides are now in responsive.css */
