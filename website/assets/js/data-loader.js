@@ -800,77 +800,111 @@
                 `).join('');
             }
 
-            // Timeline events - grouped by year
+            // Timeline events - grouped by era
             const timelineEvents = container.querySelector('#timelineEvents');
             if (timelineEvents && data.events) {
-                // Group events by year for year markers
-                const eventsByYear = {};
+                const eras = data.eras || [];
+                
+                // Group events by era
+                const eventsByEra = {};
                 data.events.forEach(event => {
-                    const year = event.year.split('-')[0]; // Get first year for ranges
-                    if (!eventsByYear[year]) eventsByYear[year] = [];
-                    eventsByYear[year].push(event);
+                    const eraId = event.era || 'other';
+                    if (!eventsByEra[eraId]) eventsByEra[eraId] = [];
+                    eventsByEra[eraId].push(event);
                 });
 
                 let html = '';
-                let currentYear = null;
+                let globalIndex = 0;
                 
-                data.events.forEach((event, index) => {
-                    const year = event.year.split('-')[0];
-                    const category = categories[event.category] || { label: 'Event', color: '#10b981', icon: '📌' };
-                    const isLeft = index % 2 === 0;
+                // Render by era
+                eras.forEach(era => {
+                    const eraEvents = eventsByEra[era.id] || [];
+                    if (eraEvents.length === 0) return;
                     
-                    // Add year marker if new year
-                    if (year !== currentYear) {
-                        currentYear = year;
-                        html += `
-                            <div class="year-marker" data-year-marker="${year}" id="year-${year}">
-                                <span class="year-marker-text">${year}</span>
-                            </div>
-                        `;
-                    }
-                    
+                    // Era header
                     html += `
-                        <article class="timeline-card ${isLeft ? 'left' : 'right'} ${event.isCurrent ? 'current' : ''}" 
-                                 role="listitem"
-                                 data-event-id="${event.id}"
-                                 data-category="${event.category}"
-                                 tabindex="0"
-                                 aria-label="${escapeHTML(event.title)} - ${event.year}">
-                            
-                            <!-- Card Content -->
-                            <div class="card-content">
-                                <div class="card-header">
-                                    <span class="card-category" style="--cat-color: ${category.color}">
-                                        ${category.icon} ${escapeHTML(category.label)}
-                                    </span>
-                                    <span class="card-date">${escapeHTML(event.year)}</span>
+                        <div class="era-marker" id="era-${era.id}" data-era="${era.id}">
+                            <div class="era-header">
+                                <h2 class="era-title">${escapeHTML(era.title)}</h2>
+                                <span class="era-years">${escapeHTML(era.years)}</span>
+                            </div>
+                            <p class="era-description">${escapeHTML(era.description)}</p>
+                        </div>
+                    `;
+                    
+                    let currentYear = null;
+                    
+                    eraEvents.forEach((event) => {
+                        const year = event.year.split('-')[0];
+                        const category = categories[event.category] || { label: 'Event', color: '#10b981', icon: '📌' };
+                        const isLeft = globalIndex % 2 === 0;
+                        
+                        // Add year marker if new year within era
+                        if (year !== currentYear) {
+                            currentYear = year;
+                            html += `
+                                <div class="year-marker" data-year-marker="${year}" id="year-${year}">
+                                    <span class="year-marker-text">${year}</span>
+                                </div>
+                            `;
+                        }
+                        
+                        html += `
+                            <article class="timeline-card ${isLeft ? 'left' : 'right'} ${event.isCurrent ? 'current' : ''}" 
+                                     role="listitem"
+                                     data-event-id="${event.id}"
+                                     data-category="${event.category}"
+                                     data-era="${event.era || ''}"
+                                     tabindex="0"
+                                     aria-label="${escapeHTML(event.title)} - ${event.year}">
+                                
+                                <!-- Card Content -->
+                                <div class="card-content">
+                                    <div class="card-header">
+                                        <span class="card-category" style="--cat-color: ${category.color}">
+                                            ${category.icon} ${escapeHTML(category.label)}
+                                        </span>
+                                        <span class="card-date">${escapeHTML(event.year)}</span>
+                                    </div>
+                                    
+                                    <h3 class="card-title">${escapeHTML(event.title)}</h3>
+                                    ${event.location ? `<p class="card-location">📍 ${escapeHTML(event.location)}</p>` : ''}
+                                    
+                                    <p class="card-summary">${escapeHTML(event.summary || event.description)}</p>
+                                    
+                                    ${event.highlights?.length ? `
+                                        <div class="card-tags">
+                                            ${event.highlights.slice(0, 3).map(h => 
+                                                `<span class="card-tag">${escapeHTML(h)}</span>`
+                                            ).join('')}
+                                        </div>
+                                    ` : ''}
+                                    
+                                    <button class="card-expand" aria-label="View details for ${escapeHTML(event.title)}">
+                                        Read more →
+                                    </button>
                                 </div>
                                 
-                                <h3 class="card-title">${escapeHTML(event.title)}</h3>
-                                ${event.location ? `<p class="card-location">📍 ${escapeHTML(event.location)}</p>` : ''}
-                                
-                                <p class="card-summary">${escapeHTML(event.summary || event.description)}</p>
-                                
-                                ${event.highlights?.length ? `
-                                    <div class="card-tags">
-                                        ${event.highlights.slice(0, 3).map(h => 
-                                            `<span class="card-tag">${escapeHTML(h)}</span>`
-                                        ).join('')}
-                                    </div>
-                                ` : ''}
-                                
-                                <button class="card-expand" aria-label="View details for ${escapeHTML(event.title)}">
-                                    Read more →
-                                </button>
-                            </div>
-                            
-                            <!-- Connector to spine -->
-                            <div class="card-connector" aria-hidden="true">
-                                <div class="connector-dot" style="background: ${category.color}"></div>
-                            </div>
-                        </article>
-                    `;
+                                <!-- Connector to spine -->
+                                <div class="card-connector" aria-hidden="true">
+                                    <div class="connector-dot" style="background: ${category.color}"></div>
+                                </div>
+                            </article>
+                        `;
+                        
+                        globalIndex++;
+                    });
                 });
+                
+                // Add community contribution CTA if enabled
+                if (data.communityContribution?.enabled) {
+                    html += `
+                        <div class="timeline-cta">
+                            <p class="cta-text">${escapeHTML(data.communityContribution.cta)}</p>
+                            <span class="cta-badge">$ZAO holders can contribute</span>
+                        </div>
+                    `;
+                }
                 
                 timelineEvents.innerHTML = html;
                 

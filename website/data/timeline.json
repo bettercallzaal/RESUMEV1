@@ -1,139 +1,276 @@
 {
   "sectionHeader": {
     "title": "The Journey",
-    "subtitle": "A living history of building for creators",
-    "description": "From engineering foundations to Web3 architecture—every milestone, every pivot, every lesson learned."
+    "subtitle": "A living record of building, shipping, and coordinating",
+    "description": "From early leadership to Web3 governance—every milestone, every pivot, every lesson learned. This timeline is community-maintained."
   },
   "categories": {
-    "governance": { "label": "Governance / ZABAL", "color": "#10b981", "icon": "🏛️" },
-    "music": { "label": "Music / Festivals", "color": "#ec4899", "icon": "🎵" },
-    "productions": { "label": "Productions / Events", "color": "#f59e0b", "icon": "🎪" },
+    "governance": { "label": "Governance", "color": "#10b981", "icon": "🏛️" },
+    "productions": { "label": "Productions", "color": "#f59e0b", "icon": "🎪" },
     "tech": { "label": "Tech / Products", "color": "#4f9cf9", "icon": "💻" },
-    "career": { "label": "Jobs / Career", "color": "#8b5cf6", "icon": "💼" },
-    "partnerships": { "label": "Partnerships", "color": "#06b6d4", "icon": "🤝" },
+    "career": { "label": "Career", "color": "#8b5cf6", "icon": "💼" },
+    "community": { "label": "Community", "color": "#ec4899", "icon": "👥" },
+    "learning": { "label": "Learning", "color": "#06b6d4", "icon": "📚" },
     "milestones": { "label": "Milestones", "color": "#ef4444", "icon": "🏆" }
   },
+  "eras": [
+    {
+      "id": "zabal-synthesis",
+      "title": "ZABAL Synthesis",
+      "years": "2025–Present",
+      "description": "Everything converges. ZABAL becomes explicit."
+    },
+    {
+      "id": "live-governance",
+      "title": "Live Governance & Community Building",
+      "years": "2023–2024",
+      "description": "Proof-of-work era. Coordination, consistency, public participation."
+    },
+    {
+      "id": "web3-awakening",
+      "title": "Web3 Awakening & Experimentation",
+      "years": "2022",
+      "description": "Blockchain interest becomes action. Learning through doing."
+    },
+    {
+      "id": "early-leadership",
+      "title": "Early Leadership & Coordination",
+      "years": "2017–2021",
+      "description": "People, logistics, responsibility. The foundation before Web3."
+    }
+  ],
   "events": [
     {
       "id": "zabal-2025",
       "slug": "zabal-development",
+      "era": "zabal-synthesis",
       "year": "2025",
       "date": "2025-01-01",
       "title": "ZABAL Development",
       "category": "governance",
-      "summary": "Building the unified coordination layer. Weekly streams, public development, January 2026 launch.",
-      "fullDescription": "ZABAL represents the culmination of years of experimentation in creator coordination. It's not just another platform—it's the infrastructure layer that connects everything: governance, monetization, community ownership, and cross-chain interoperability.\n\nBuilt in public through weekly Twitch streams, ZABAL is being developed with radical transparency. Every design decision, every technical challenge, every pivot is documented and shared with the community.\n\nThe January 2026 launch will mark the transition from 'Year of the ZAO' to 'Year of the ZABAL'—a unified ecosystem where creators own their tools, their communities, and their futures.",
+      "summary": "Unified coordination layer for creators. Weekly streams, public development, January 2026 launch.",
+      "fullDescription": "ZABAL is the infrastructure layer connecting governance, monetization, and community ownership across chains. Zaal builds it in public through weekly Twitch streams—every design decision, technical challenge, and pivot documented for the community.\n\nThe January 2026 launch marks the transition from experimentation to production. Years of governance research, event production, and community building converge into a single system.\n\nThis is the synthesis: tools that creators own, communities that govern themselves, and coordination that scales.",
       "highlights": ["Multi-chain Architecture", "Public Building", "January 2026 Launch"],
       "relatedLinks": [
-        { "label": "Watch Development Streams", "url": "https://twitch.tv/bettercallzaal" },
-        { "label": "Follow Updates", "url": "https://warpcast.com/bettercallzaal" }
+        { "label": "Development Streams", "url": "https://twitch.tv/bettercallzaal" },
+        { "label": "Updates on Farcaster", "url": "https://warpcast.com/bettercallzaal" }
       ],
-      "isCurrent": true
+      "isCurrent": true,
+      "mediaNeeded": false
     },
     {
       "id": "podcast-nfts",
       "slug": "podcast-nfts",
+      "era": "zabal-synthesis",
       "year": "2024-2025",
       "date": "2024-06-01",
-      "title": "Podcast NFTs",
+      "title": "Podcast NFTs: Let's Talk About Web3",
       "category": "tech",
-      "summary": "Let's Talk About Web3 with EZinCrypto and Ohnahji. 18+ episodes minted on Base. 400+ subscribers.",
-      "fullDescription": "Let's Talk About Web3 started as a simple idea: have real conversations about what's actually working in the space. No hype, no shilling—just builders talking to builders.\n\nPartnering with EZinCrypto and Ohnahji, we created a podcast that's fully on-chain. Every episode is minted as an NFT on Base, creating permanent, collectible content that listeners can own.\n\nWith 400+ subscribers and $8K+ in revenue, it proved that podcast monetization can work without traditional advertising. Collectors support the content directly, and creators maintain full ownership.",
+      "summary": "On-chain podcast with EZinCrypto and Ohnahji. 18+ episodes on Base, 400+ subscribers, $8K+ revenue.",
+      "fullDescription": "Zaal co-hosts Let's Talk About Web3 with EZinCrypto and Ohnahji—a podcast where builders discuss what's actually working, without hype or shilling.\n\nEvery episode is minted as an NFT on Base. Collectors support the content directly, creators maintain full ownership. No ads, no sponsors, no middlemen.\n\nWith 400+ subscribers and $8K+ in revenue, the show proved that podcast monetization works on-chain. The model informs how ZABAL approaches creator monetization.",
       "highlights": ["18+ Episodes", "400+ Subscribers", "$8K+ Revenue"],
       "relatedLinks": [
         { "label": "Collect Episodes", "url": "https://pods.media/lets-talk-about-web3" },
         { "label": "Newsletter", "url": "https://paragraph.com/@thezao" }
-      ]
+      ],
+      "mediaNeeded": false
+    },
+    {
+      "id": "zao-chella",
+      "slug": "zao-chella-art-basel",
+      "era": "live-governance",
+      "year": "2024",
+      "date": "2024-12-01",
+      "title": "ZAO-CHELLA at Miami Art Basel",
+      "location": "Miami, FL",
+      "category": "productions",
+      "summary": "Community-produced showcase during Art Basel Miami. Multiple artists, cross-community coordination.",
+      "fullDescription": "ZAO-CHELLA brought the ZAO community to Miami Art Basel—one of the world's largest art events. The production was entirely community-coordinated, with artists and organizers from multiple Web3 communities collaborating.\n\nThe event demonstrated that decentralized event production scales beyond local meetups. Coordination happened through governance calls, artists were selected by community vote, and logistics were managed transparently.\n\nArt Basel attracts global attention. ZAO-CHELLA showed that community-run events belong on that stage.",
+      "highlights": ["Art Basel Miami", "Cross-Community", "Decentralized Production"],
+      "relatedLinks": [],
+      "mediaNeeded": true
     },
     {
       "id": "jackson-lab",
       "slug": "jackson-laboratory",
+      "era": "live-governance",
       "year": "2024",
       "date": "2024-03-01",
       "title": "Jackson Laboratory",
       "location": "Maine",
       "category": "career",
-      "summary": "Automation for biomedical research. Mission-critical, 24/7 systems. Maine becomes home.",
-      "fullDescription": "Jackson Laboratory is one of the world's leading biomedical research institutions. As Building Automation Technician, I manage the systems that keep critical research running 24/7.\n\nThis role brings together everything I learned in industrial automation—HVAC optimization, fire safety coordination, scientific equipment integration—but applies it to work that directly impacts human health.\n\nMaine has become home. The slower pace, the natural beauty, and the tight-knit community provide the perfect environment for deep work on ZABAL while maintaining a sustainable career.",
+      "summary": "Building automation for biomedical research. Mission-critical systems, 24/7 operations.",
+      "fullDescription": "Jackson Laboratory is a leading biomedical research institution. Zaal manages building automation systems that keep critical research running around the clock—HVAC, fire safety, scientific equipment integration.\n\nThe role applies industrial automation experience to work that directly impacts human health. Zero-downtime thinking, learned in aerospace manufacturing, translates directly.\n\nMaine provides the environment for deep work: slower pace, tight-knit community, space to build ZABAL sustainably alongside a stable career.",
       "highlights": ["Mission-Critical Systems", "24/7 Operations", "Maine Home Base"],
       "relatedLinks": []
     },
     {
-      "id": "wavewarz",
-      "slug": "wavewarz-launch",
-      "year": "2024",
-      "date": "2024-02-01",
-      "title": "WaveWarZ Launch",
-      "category": "tech",
-      "summary": "On-chain music battles on Solana. $50K+ volume, automated payouts, zero exploits.",
-      "fullDescription": "WaveWarZ brought competitive music battles fully on-chain. Artists submit tracks, communities vote, and winners receive automated payouts—all transparent, all verifiable, all trustless.\n\nBuilt on Solana for speed and low fees, WaveWarZ processed over $50K in trading volume with zero security incidents. The smart contract handles everything: entry fees, voting mechanics, prize distribution.\n\nMore importantly, it proved that music competition can be fair. No backroom deals, no favoritism—just the community deciding who wins.",
-      "highlights": ["$50K+ Volume", "Zero Exploits", "Solana Native"],
-      "relatedLinks": [
-        { "label": "Contract", "url": "https://solscan.io/account/9TUfEHvk5fN5vogtQyrefgNqzKy2Bqb4nWVhSFUg2fYo" }
-      ]
-    },
-    {
       "id": "zao-palooza",
       "slug": "zao-palooza-nft-nyc",
+      "era": "live-governance",
       "year": "2024",
       "date": "2024-04-01",
       "title": "ZAO-PALOOZA at NFT NYC",
       "location": "New York, NY",
       "category": "productions",
-      "summary": "Opening night of NFT NYC 2024. 12 artists, 6 new to Web3. Community-run, industry-level.",
-      "fullDescription": "ZAO-PALOOZA was the opening night event of NFT NYC 2024—and it was entirely community-produced. No corporate sponsors, no VC backing. Just the ZAO community coming together to create something special.\n\n12 artists performed, 6 of whom were experiencing Web3 for the first time. We onboarded them, helped them mint their first NFTs, and gave them a platform to reach a new audience.\n\nThe production quality matched industry standards, but the vibe was different. It felt like a community celebration, not a corporate showcase. That's the ZAO difference.",
-      "highlights": ["NFT NYC Opening Night", "12 Artists", "Industry-Level Production"],
-      "relatedLinks": []
+      "summary": "Opening night of NFT NYC 2024. 12 artists performed, 6 onboarded to Web3 for the first time.",
+      "fullDescription": "ZAO-PALOOZA opened NFT NYC 2024—entirely community-produced. No corporate sponsors, no VC backing. The ZAO community coordinated artists, venue, production, and promotion through governance.\n\nTwelve artists performed. Six experienced Web3 for the first time: Zaal helped them mint their first NFTs and introduced them to on-chain music. Production quality matched industry standards.\n\nThe event felt different from corporate showcases. It was a community celebration, not a marketing activation. That distinction matters.",
+      "highlights": ["NFT NYC Opening Night", "12 Artists", "6 Web3 Onboards"],
+      "relatedLinks": [],
+      "mediaNeeded": true
+    },
+    {
+      "id": "wavewarz",
+      "slug": "wavewarz-launch",
+      "era": "live-governance",
+      "year": "2024",
+      "date": "2024-02-01",
+      "title": "WaveWarZ Launch",
+      "category": "tech",
+      "summary": "On-chain music battles on Solana. $50K+ volume, automated payouts, zero security incidents.",
+      "fullDescription": "WaveWarZ brought competitive music battles fully on-chain. Artists submit tracks, communities vote, winners receive automated payouts—transparent, verifiable, trustless.\n\nBuilt on Solana for speed and low fees, the platform processed $50K+ in volume with zero exploits. The smart contract handles entry fees, voting mechanics, and prize distribution without intermediaries.\n\nWaveWarZ proved that music competition can be fair. No backroom deals, no favoritism—just community decisions, recorded on-chain.",
+      "highlights": ["$50K+ Volume", "Zero Exploits", "Automated Payouts"],
+      "relatedLinks": [
+        { "label": "Contract on Solscan", "url": "https://solscan.io/account/9TUfEHvk5fN5vogtQyrefgNqzKy2Bqb4nWVhSFUg2fYo" }
+      ],
+      "mediaNeeded": true
+    },
+    {
+      "id": "twitter-spaces",
+      "slug": "twitter-farcaster-spaces",
+      "era": "live-governance",
+      "year": "2023-2024",
+      "date": "2023-06-01",
+      "title": "Twitter & Farcaster Spaces",
+      "category": "community",
+      "summary": "Regular governance calls, AMAs, and community discussions across Twitter and Farcaster.",
+      "fullDescription": "Zaal hosted regular Spaces across Twitter and Farcaster—governance calls, AMAs, and open discussions about Web3 coordination. These sessions became the public layer of ZAO governance.\n\nTopics ranged from fractal democracy mechanics to artist onboarding to cross-community collaboration. The format was conversational, not performative. Builders talking to builders.\n\nSpaces created accountability. Decisions made in governance were explained publicly. Questions from the community shaped priorities.",
+      "highlights": ["Governance Calls", "AMAs", "Cross-Platform"],
+      "relatedLinks": [
+        { "label": "Farcaster", "url": "https://warpcast.com/bettercallzaal" }
+      ]
     },
     {
       "id": "zao-governance",
       "slug": "zao-fractal-governance",
+      "era": "live-governance",
       "year": "2023",
       "date": "2023-06-01",
       "title": "ZAO Fractal Governance",
       "category": "governance",
-      "summary": "Launched weekly fractal democracy sessions. Soulbound $ZAO Respect tokens track contribution.",
-      "fullDescription": "Fractal governance is democracy that scales. Instead of one massive vote, small groups have focused discussions, then representatives carry insights upward. It's how you get quality decisions without sacrificing participation.\n\nThe ZAO implemented this through weekly sessions—70+ weeks and counting. Participants earn soulbound $ZAO Respect tokens based on peer evaluation, creating a reputation system that can't be bought or transferred.\n\nThis isn't theoretical. It's been running for over a year, coordinating real resources, making real decisions. The governance works.",
+      "summary": "Weekly fractal democracy sessions. 70+ weeks running. Soulbound $ZAO Respect tokens track contribution.",
+      "fullDescription": "Fractal governance is democracy that scales. Small groups have focused discussions, then representatives carry insights upward. Quality decisions without sacrificing participation.\n\nThe ZAO implemented this through weekly sessions—70+ weeks and counting. Participants earn soulbound $ZAO Respect tokens based on peer evaluation. The reputation system can't be bought or transferred.\n\nThis isn't theoretical. It's been running for over a year, coordinating real resources, making real decisions. The governance works.",
       "highlights": ["70+ Weekly Sessions", "Soulbound Tokens", "Reputation-Based"],
       "relatedLinks": [
         { "label": "$ZAO Contract", "url": "https://optimistic.etherscan.io/address/0x34cE89baA7E4a4B00E17F7E4C0cb97105C216957" }
       ]
     },
     {
-      "id": "zao-festivals",
-      "slug": "zao-festivals-launch",
+      "id": "eth-pdx-transition",
+      "slug": "eth-pdx-transition",
+      "era": "live-governance",
       "year": "2023",
-      "date": "2023-01-01",
-      "title": "ZAO Festivals Launch",
-      "category": "music",
-      "summary": "Co-founded ZAO Festivals. 50+ communities, 100+ artists, decentralized event production.",
-      "fullDescription": "ZAO Festivals started with a simple question: what if event production was owned by the community that creates it?\n\nWe built a network of 50+ communities and 100+ artists, all coordinating through shared governance. Events aren't produced by a central company—they emerge from community collaboration.\n\nThe model works because everyone has skin in the game. Artists, venues, promoters, and attendees all participate in governance. Decisions are made by the people affected by them.",
-      "highlights": ["50+ Communities", "100+ Artists", "Decentralized Events"],
+      "date": "2023-05-01",
+      "title": "ETH PDX Transitions to Inactive",
+      "location": "Portland, OR",
+      "category": "community",
+      "summary": "Portland's Ethereum community group wound down. Zaal shifted focus to remote-first coordination.",
+      "fullDescription": "ETH PDX was Portland's local Ethereum community. Zaal participated actively—meetups, hackathons, governance discussions. The group provided early Web3 education and connections.\n\nBy May 2023, activity declined. Members moved, priorities shifted, the bear market reduced momentum. Rather than force continuation, the community acknowledged the transition honestly.\n\nThe lesson: local communities have lifecycles. Remote-first coordination, like the ZAO, can sustain through market cycles because geography doesn't constrain participation.",
+      "highlights": ["Local Community", "Honest Transition", "Remote-First Lesson"],
+      "relatedLinks": []
+    },
+    {
+      "id": "zao-formation",
+      "slug": "zao-formation",
+      "era": "web3-awakening",
+      "year": "2022",
+      "date": "2022-12-01",
+      "title": "ZAO Formation Begins",
+      "category": "governance",
+      "summary": "Early ZAO formation with Candy, who named the community. Experimentation in decentralized coordination.",
+      "fullDescription": "The ZAO started as conversations between Zaal and Candy about what decentralized coordination could look like for creators. Candy named it—ZAO, a play on DAO with personality.\n\nEarly experiments were informal: group chats, shared docs, small governance tests. No tokens yet, no formal structure. Just people figuring out how to make decisions together.\n\nThis period was about learning what worked. Most experiments failed. The ones that survived became the foundation for fractal governance.",
+      "highlights": ["Named by Candy", "Early Experiments", "Pre-Token"],
+      "relatedLinks": []
+    },
+    {
+      "id": "web3-academy-end",
+      "slug": "web3-academy-dao-ends",
+      "era": "web3-awakening",
+      "year": "2022",
+      "date": "2022-12-01",
+      "title": "Web3 Academy DAO Ends",
+      "category": "learning",
+      "summary": "The DAO wound down after a year of operation. Zaal took lessons about sustainability and governance.",
+      "fullDescription": "Web3 Academy DAO ran for about a year—educational content, community calls, governance experiments. Zaal participated as a learner and contributor.\n\nThe DAO ended in December 2022. Reasons were typical: contributor burnout, unclear value capture, bear market pressure. It wasn't a failure so much as a completed experiment.\n\nThe experience shaped Zaal's approach to governance: sustainability matters more than growth, clear value flows prevent burnout, and honest endings are better than zombie projects.",
+      "highlights": ["Completed Experiment", "Sustainability Lessons", "Honest Ending"],
+      "relatedLinks": []
+    },
+    {
+      "id": "web3-academy-start",
+      "slug": "web3-academy-start",
+      "era": "web3-awakening",
+      "year": "2022",
+      "date": "2022-01-01",
+      "title": "Web3 Academy: Learning Phase",
+      "category": "learning",
+      "summary": "Joined Web3 Academy as a participant. First structured Web3 education beyond self-study.",
+      "fullDescription": "Web3 Academy provided Zaal's first structured Web3 education. Before this, learning was scattered—YouTube videos, Discord lurking, failed transactions on testnets.\n\nThe program covered fundamentals: wallet security, DeFi mechanics, DAO participation, NFT minting. More importantly, it introduced a cohort of builders at similar stages.\n\nThis was the transition from passive interest to active participation. By the end, Zaal was contributing to governance discussions, not just observing them.",
+      "highlights": ["Structured Learning", "Cohort Community", "Active Participation"],
       "relatedLinks": []
     },
     {
       "id": "pcc-structurals",
       "slug": "pcc-structurals",
+      "era": "web3-awakening",
       "year": "2022-2024",
       "date": "2022-06-01",
       "title": "PCC Structurals",
       "location": "Portland, OR",
       "category": "career",
-      "summary": "$2M+ projects, zero-downtime requirements. Nights and weekends in PDX blockchain meetups.",
-      "fullDescription": "PCC Structurals manufactures precision aerospace components. As Automation Engineer, I led $2M+ projects integrating robotics, PLCs, and quality systems.\n\nThe work demanded zero-downtime thinking. When you're making parts for aircraft, failure isn't an option. This mindset—build systems that don't fail—carried directly into smart contract development.\n\nPortland's blockchain community was thriving. Nights and weekends, I was at meetups, hackathons, learning Solidity, experimenting with DAOs. The day job funded the Web3 education.",
-      "highlights": ["$2M+ Projects", "PDX Blockchain Discovery", "Web3 Exploration"],
+      "summary": "Automation Engineer for aerospace manufacturing. $2M+ projects, zero-downtime requirements.",
+      "fullDescription": "PCC Structurals manufactures precision aerospace components. Zaal led $2M+ automation projects integrating robotics, PLCs, and quality systems.\n\nThe work demanded zero-downtime thinking. Aircraft parts require perfection—failure isn't an option. This mindset transferred directly to smart contract development: build systems that don't fail.\n\nPortland's blockchain community was active. Nights and weekends meant meetups, hackathons, Solidity tutorials. The day job funded the Web3 education.",
+      "highlights": ["$2M+ Projects", "Zero-Downtime Mindset", "PDX Blockchain Scene"],
+      "relatedLinks": []
+    },
+    {
+      "id": "theta-chi",
+      "slug": "theta-chi-leadership",
+      "era": "early-leadership",
+      "year": "2020-2022",
+      "date": "2020-09-01",
+      "title": "Theta Chi Fraternity Leadership",
+      "location": "Rochester, NY",
+      "category": "community",
+      "summary": "Held leadership and coordination roles. Managed events, budgets, and member relations.",
+      "fullDescription": "Zaal held leadership positions in Theta Chi at RIT—roles involving event coordination, budget management, and member relations. The fraternity operated like a small organization with real stakes.\n\nCoordinating 50+ members taught practical governance: how to run meetings that don't waste time, how to allocate limited resources fairly, how to handle conflict without destroying relationships.\n\nThese weren't blockchain skills, but they were coordination skills. The patterns repeat at every scale.",
+      "highlights": ["Event Coordination", "Budget Management", "Member Relations"],
+      "relatedLinks": []
+    },
+    {
+      "id": "rit-flag-football",
+      "slug": "rit-flag-football",
+      "era": "early-leadership",
+      "year": "2017-2022",
+      "date": "2017-09-01",
+      "title": "RIT Flag Football: Events Coordinator",
+      "location": "Rochester, NY",
+      "category": "community",
+      "summary": "Executive board member. Organized tournaments, managed logistics, built team culture.",
+      "fullDescription": "Zaal served on the executive board of RIT's flag football club, handling event coordination across multiple seasons. The role involved tournament organization, equipment logistics, and team scheduling.\n\nThe club competed regionally, which meant coordinating travel, managing budgets, and representing RIT at external events. Small-scale, but real responsibility.\n\nThis was early practice in community coordination: getting people aligned, handling logistics, creating experiences that people remember.",
+      "highlights": ["Executive Board", "Tournament Organization", "Regional Competition"],
       "relatedLinks": []
     },
     {
       "id": "rit",
       "slug": "rochester-institute-technology",
+      "era": "early-leadership",
       "year": "2018-2022",
       "date": "2018-08-01",
       "title": "Rochester Institute of Technology",
       "location": "Rochester, NY",
       "category": "career",
-      "summary": "Electrical Engineering. Built systems that don't fail. Met Jango UU—planted the seed for Web3.",
-      "fullDescription": "RIT's Electrical Engineering program taught me to think in systems. Not just individual components, but how everything connects, how failures cascade, how to build resilience.\n\nThe technical foundation—circuits, control systems, signal processing—translates directly to understanding blockchain architecture. Both domains reward careful thinking about edge cases and failure modes.\n\nMost importantly, RIT is where I met Jango UU. A chance conversation about Ethereum planted the seed that would eventually grow into everything I'm building now.",
+      "summary": "Electrical Engineering degree. Systems thinking foundation. Met Jango UU—first exposure to Ethereum.",
+      "fullDescription": "RIT's Electrical Engineering program taught Zaal to think in systems. Not individual components, but how everything connects—how failures cascade, how to build resilience, how to debug complex interactions.\n\nThe technical foundation—circuits, control systems, signal processing—translates directly to blockchain architecture. Both domains reward careful thinking about edge cases and failure modes.\n\nMost importantly, RIT is where Zaal met Jango UU. A conversation about Ethereum planted the seed for everything that followed.",
       "highlights": ["Electrical Engineering", "Systems Thinking", "Met Jango UU"],
       "relatedLinks": []
     }
@@ -144,5 +281,15 @@
     "exploits": "0",
     "governanceWeeks": "70+"
   },
-  "yearMarkers": ["2025", "2024", "2023", "2022", "2018"]
+  "yearMarkers": ["2025", "2024", "2023", "2022", "2020", "2018", "2017"],
+  "communityContribution": {
+    "enabled": true,
+    "cta": "Missing something? The community is invited to help fill in the gaps.",
+    "rules": {
+      "access": "token-gated",
+      "tokenRequired": "$ZAO",
+      "curation": "manual",
+      "creditContributors": true
+    }
+  }
 }

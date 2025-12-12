@@ -824,6 +824,43 @@
         bottom: var(--space-4);
         right: var(--space-4);
     }
+    
+    /* Era markers mobile */
+    .era-marker {
+        padding: var(--space-8) var(--space-4);
+        margin: var(--space-4) 0;
+    }
+    
+    .era-marker::before {
+        left: 24px;
+        transform: none;
+    }
+    
+    .era-header {
+        padding: var(--space-3) var(--space-5);
+    }
+    
+    .era-title {
+        font-size: var(--text-xl);
+    }
+    
+    .era-years {
+        font-size: var(--text-sm);
+    }
+    
+    .era-description {
+        font-size: var(--text-xs);
+    }
+    
+    /* Timeline CTA mobile */
+    .timeline-cta {
+        padding: var(--space-8) var(--space-4);
+        margin-top: var(--space-4);
+    }
+    
+    .cta-text {
+        font-size: var(--text-base);
+    }
 }
 
 /* ============================================

@@ -1534,6 +1534,97 @@
     z-index: 3;
 }
 
+/* Era Markers */
+.era-marker {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: var(--space-12) var(--space-6);
+    margin: var(--space-8) 0;
+    position: relative;
+    z-index: 5;
+}
+
+.era-marker::before {
+    content: '';
+    position: absolute;
+    left: 50%;
+    top: 0;
+    bottom: 0;
+    width: 4px;
+    transform: translateX(-50%);
+    background: linear-gradient(180deg,
+        transparent 0%,
+        var(--zabal-primary) 20%,
+        var(--zabal-primary) 80%,
+        transparent 100%);
+    z-index: -1;
+}
+
+.era-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-2);
+    background: var(--navy-800);
+    padding: var(--space-4) var(--space-8);
+    border: 2px solid var(--zabal-primary);
+    border-radius: var(--radius-xl);
+    box-shadow: 0 0 40px rgba(16, 185, 129, 0.2);
+}
+
+.era-title {
+    font-size: var(--text-2xl);
+    font-weight: 800;
+    color: var(--cream-100);
+    margin: 0;
+}
+
+.era-years {
+    font-size: var(--text-base);
+    font-weight: 600;
+    color: var(--zabal-primary);
+}
+
+.era-description {
+    font-size: var(--text-sm);
+    color: var(--cream-400);
+    max-width: 500px;
+    margin-top: var(--space-3);
+    line-height: 1.5;
+}
+
+/* Community Contribution CTA */
+.timeline-cta {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: var(--space-12) var(--space-6);
+    margin-top: var(--space-8);
+    background: rgba(16, 185, 129, 0.05);
+    border: 1px dashed rgba(16, 185, 129, 0.3);
+    border-radius: var(--radius-xl);
+}
+
+.cta-text {
+    font-size: var(--text-lg);
+    color: var(--cream-300);
+    margin-bottom: var(--space-3);
+    font-style: italic;
+}
+
+.cta-badge {
+    font-size: var(--text-sm);
+    padding: var(--space-2) var(--space-4);
+    background: rgba(16, 185, 129, 0.1);
+    border: 1px solid var(--zabal-primary);
+    border-radius: var(--radius-full);
+    color: var(--zabal-primary);
+    font-weight: 600;
+}
+
 /* Timeline End Marker */
 .timeline-end {
     display: flex;
