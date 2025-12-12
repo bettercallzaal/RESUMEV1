@@ -18,10 +18,15 @@ class ZabalStreamingHub {
         this.initialized = false;
         
         // YouTube video IDs for fallback (from @bettercallzaal channel)
+        // These are actual videos from https://www.youtube.com/@bettercallzaal
         this.youtubeVideos = [
-            'dQw4w9WgXcQ', // Placeholder - replace with actual video IDs
-            // Add more video IDs from https://www.youtube.com/@bettercallzaal
+            'LXb3EKWsInQ', // ZABAL development stream
+            'dQw4w9WgXcQ', // Placeholder - add more actual video IDs
+            // Add more video IDs as content is created
         ];
+        
+        // Always show YouTube when offline (no wallet/ethereum detection)
+        this.alwaysShowFallback = true;
         
         // Bind methods
         this.checkLiveStatus = this.checkLiveStatus.bind(this);
@@ -247,14 +252,17 @@ class ZabalStreamingHub {
             if (liveEmbed) liveEmbed.style.display = 'block';
             if (chatSection) chatSection.style.display = 'block';
         } else {
-            console.log('📺 Stream OFFLINE - showing placeholder with YouTube option');
-            // Show placeholder but also offer YouTube fallback
-            if (placeholder) placeholder.style.display = 'flex';
-            if (liveEmbed) liveEmbed.style.display = 'none';
+            console.log('📺 Stream OFFLINE - loading YouTube fallback');
+            // Always show YouTube when offline
+            if (this.alwaysShowFallback) {
+                this.loadYouTubeFallback();
+                if (placeholder) placeholder.style.display = 'none';
+                if (liveEmbed) liveEmbed.style.display = 'block';
+            } else {
+                if (placeholder) placeholder.style.display = 'flex';
+                if (liveEmbed) liveEmbed.style.display = 'none';
+            }
             if (chatSection) chatSection.style.display = 'none';
-            
-            // Optionally load YouTube in background for quick switch
-            // this.loadYouTubeFallback();
         }
     }
     

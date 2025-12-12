@@ -3,6 +3,12 @@
   "outputDirectory": "website",
   "installCommand": "echo 'No dependencies to install'",
   "framework": null,
+  "rewrites": [
+    {
+      "source": "/timeline/:slug",
+      "destination": "/timeline/index.html"
+    }
+  ],
   "headers": [
     {
       "source": "/data/(.*)",
@@ -17,7 +23,7 @@
         },
         {
           "key": "Cache-Control",
-          "value": "public, max-age=3600"
+          "value": "no-cache, no-store, must-revalidate"
         }
       ]
     },

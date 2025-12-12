@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Timeline Event | Zaal Panthaki - Web3 Founder & Builder</title>
+    <meta name="description" content="Detailed view of a timeline event from Zaal Panthaki's journey building for creators.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="/assets/css/variables.css">
+    <link rel="stylesheet" href="/assets/css/base.css">
+    <link rel="stylesheet" href="/assets/css/components.css">
+    <link rel="stylesheet" href="/assets/css/sections.css">
+    <link rel="stylesheet" href="/assets/css/responsive.css">
+    
+    <style>
+        .event-page {
+            min-height: 100vh;
+            padding: var(--space-8) var(--space-6);
+            background: linear-gradient(180deg, var(--navy-900), var(--navy-800));
+        }
+        
+        .event-page-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: var(--space-2);
+            color: var(--zabal-primary);
+            text-decoration: none;
+            font-weight: 600;
+            margin-bottom: var(--space-8);
+            transition: color var(--transition-fast);
+        }
+        
+        .back-link:hover {
+            color: var(--cream-100);
+        }
+        
+        .event-page-header {
+            margin-bottom: var(--space-8);
+        }
+        
+        .event-page-category {
+            display: inline-flex;
+            align-items: center;
+            gap: var(--space-2);
+            padding: var(--space-2) var(--space-4);
+            background: rgba(16, 185, 129, 0.1);
+            border: 1px solid var(--zabal-primary);
+            border-radius: var(--radius-full);
+            font-size: var(--text-sm);
+            font-weight: 600;
+            color: var(--zabal-primary);
+            margin-bottom: var(--space-4);
+        }
+        
+        .event-page-title {
+            font-size: clamp(2rem, 5vw, 3rem);
+            font-weight: 900;
+            color: var(--cream-100);
+            margin-bottom: var(--space-2);
+            line-height: 1.2;
+        }
+        
+        .event-page-meta {
+            display: flex;
+            gap: var(--space-4);
+            flex-wrap: wrap;
+            color: var(--cream-400);
+            font-size: var(--text-base);
+        }
+        
+        .event-page-body {
+            margin-bottom: var(--space-8);
+        }
+        
+        .event-page-body p {
+            font-size: var(--text-lg);
+            color: var(--cream-300);
+            line-height: 1.8;
+            margin-bottom: var(--space-6);
+        }
+        
+        .event-page-highlights {
+            display: flex;
+            flex-wrap: wrap;
+            gap: var(--space-3);
+            margin-bottom: var(--space-8);
+        }
+        
+        .event-page-highlight {
+            padding: var(--space-2) var(--space-4);
+            background: rgba(16, 185, 129, 0.1);
+            border: 1px solid rgba(16, 185, 129, 0.3);
+            border-radius: var(--radius-lg);
+            font-size: var(--text-base);
+            font-weight: 600;
+            color: var(--zabal-primary);
+        }
+        
+        .event-page-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: var(--space-4);
+        }
+        
+        .event-page-link {
+            padding: var(--space-3) var(--space-6);
+            background: rgba(79, 156, 249, 0.1);
+            border: 1px solid rgba(79, 156, 249, 0.3);
+            border-radius: var(--radius-lg);
+            font-size: var(--text-base);
+            font-weight: 600;
+            color: #4f9cf9;
+            text-decoration: none;
+            transition: all var(--transition-fast);
+        }
+        
+        .event-page-link:hover {
+            background: rgba(79, 156, 249, 0.2);
+            transform: translateY(-2px);
+        }
+        
+        .loading-message {
+            text-align: center;
+            padding: var(--space-16);
+            color: var(--cream-400);
+        }
+        
+        .error-message {
+            text-align: center;
+            padding: var(--space-16);
+            color: var(--cream-400);
+        }
+        
+        .error-message h2 {
+            color: var(--cream-100);
+            margin-bottom: var(--space-4);
+        }
+    </style>
+</head>
+<body>
+    <main class="event-page">
+        <div class="event-page-content" id="eventPageContent">
+            <div class="loading-message">
+                <span class="loading-spinner"></span>
+                <p>Loading event details...</p>
+            </div>
+        </div>
+    </main>
+    
+    <script>
+        // Get slug from URL
+        const path = window.location.pathname;
+        const slug = path.split('/timeline/')[1]?.replace(/\/$/, '') || null;
+        
+        async function loadEventData() {
+            const container = document.getElementById('eventPageContent');
+            
+            if (!slug) {
+                container.innerHTML = `
+                    <a href="/" class="back-link">← Back to Timeline</a>
+                    <div class="error-message">
+                        <h2>Event Not Found</h2>
+                        <p>No event slug provided. <a href="/">Return to the timeline</a>.</p>
+                    </div>
+                `;
+                return;
+            }
+            
+            try {
+                const response = await fetch('/data/timeline.json', { cache: 'no-store' });
+                const data = await response.json();
+                
+                const event = data.events.find(e => e.slug === slug);
+                const categories = data.categories || {};
+                
+                if (!event) {
+                    container.innerHTML = `
+                        <a href="/" class="back-link">← Back to Timeline</a>
+                        <div class="error-message">
+                            <h2>Event Not Found</h2>
+                            <p>Could not find event "${slug}". <a href="/">Return to the timeline</a>.</p>
+                        </div>
+                    `;
+                    return;
+                }
+                
+                const category = categories[event.category] || { label: 'Event', icon: '📌' };
+                
+                // Update page title
+                document.title = `${event.title} | Zaal Panthaki - Web3 Founder & Builder`;
+                
+                container.innerHTML = `
+                    <a href="/" class="back-link">← Back to Timeline</a>
+                    
+                    <header class="event-page-header">
+                        <span class="event-page-category">${category.icon} ${category.label}</span>
+                        <h1 class="event-page-title">${event.title}</h1>
+                        <div class="event-page-meta">
+                            <span>📅 ${event.year}</span>
+                            ${event.location ? `<span>📍 ${event.location}</span>` : ''}
+                        </div>
+                    </header>
+                    
+                    <div class="event-page-body">
+                        ${event.fullDescription.split('\n\n').map(p => `<p>${p}</p>`).join('')}
+                    </div>
+                    
+                    ${event.highlights?.length ? `
+                        <div class="event-page-highlights">
+                            ${event.highlights.map(h => `<span class="event-page-highlight">${h}</span>`).join('')}
+                        </div>
+                    ` : ''}
+                    
+                    ${event.relatedLinks?.length ? `
+                        <div class="event-page-links">
+                            ${event.relatedLinks.map(link => 
+                                `<a href="${link.url}" target="_blank" rel="noopener" class="event-page-link">${link.label} →</a>`
+                            ).join('')}
+                        </div>
+                    ` : ''}
+                `;
+                
+            } catch (error) {
+                console.error('Error loading event:', error);
+                container.innerHTML = `
+                    <a href="/" class="back-link">← Back to Timeline</a>
+                    <div class="error-message">
+                        <h2>Error Loading Event</h2>
+                        <p>Something went wrong. <a href="/">Return to the timeline</a>.</p>
+                    </div>
+                `;
+            }
+        }
+        
+        loadEventData();
+    </script>
+</body>
+</html>

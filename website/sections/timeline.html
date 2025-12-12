@@ -1,49 +1,61 @@
-<!-- Timeline Section - The Spine of the Homepage -->
-<section id="timeline" class="timeline-section content-section" aria-label="Career and Project Timeline">
-    <div class="section-container">
-        <header class="section-header">
-            <h2 class="section-title">The Journey</h2>
-            <p class="section-subtitle">From engineering to creator economy architecture</p>
-        </header>
-        
-        <!-- Timeline Spine -->
-        <div class="timeline-spine" role="list" aria-label="Timeline events">
-            <!-- Events will be populated by data-loader.js -->
-            <div class="timeline-events" id="timelineEvents">
-                <!-- Loading state -->
-                <div class="timeline-loading">
-                    <span class="loading-spinner"></span>
-                    <span>Loading timeline...</span>
-                </div>
-            </div>
-            
-            <!-- Timeline connector line -->
-            <div class="timeline-connector" aria-hidden="true">
-                <div class="connector-line"></div>
-                <div class="connector-glow"></div>
-            </div>
+<!-- Timeline Section - THE PRIMARY CONTENT (GrandTimeline-inspired) -->
+<section id="timeline" class="grand-timeline" aria-label="The Journey - Career and Project Timeline">
+    
+    <!-- Timeline Header -->
+    <header class="timeline-header">
+        <h1 class="timeline-title">The Journey</h1>
+        <p class="timeline-subtitle">A living history of building for creators</p>
+        <p class="timeline-description">From engineering foundations to Web3 architecture—every milestone, every pivot, every lesson learned.</p>
+    </header>
+    
+    <!-- Milestone Stats Bar -->
+    <div class="timeline-stats" role="complementary" aria-label="Key milestones">
+        <div class="stat-item">
+            <span class="stat-number" data-milestone="communities">50+</span>
+            <span class="stat-label">Communities</span>
+        </div>
+        <div class="stat-item">
+            <span class="stat-number" data-milestone="volume">$50K+</span>
+            <span class="stat-label">On-chain Volume</span>
+        </div>
+        <div class="stat-item">
+            <span class="stat-number" data-milestone="exploits">0</span>
+            <span class="stat-label">Exploits</span>
+        </div>
+        <div class="stat-item">
+            <span class="stat-number" data-milestone="governance">70+</span>
+            <span class="stat-label">Weeks Governance</span>
+        </div>
+    </div>
+    
+    <!-- Category Legend -->
+    <div class="timeline-legend" id="timelineLegend" aria-label="Event categories">
+        <!-- Populated by JS -->
+    </div>
+    
+    <!-- The Spine - Full Width Vertical Timeline -->
+    <div class="timeline-spine-container">
+        <!-- Central Spine Line -->
+        <div class="spine-line" aria-hidden="true">
+            <div class="spine-glow"></div>
         </div>
         
-        <!-- Milestone Summary -->
-        <div class="timeline-milestones" id="timelineMilestones" role="complementary" aria-label="Key milestones">
-            <div class="milestone-grid">
-                <div class="milestone-item">
-                    <span class="milestone-number" data-milestone="communities">50+</span>
-                    <span class="milestone-label">Communities</span>
-                </div>
-                <div class="milestone-item">
-                    <span class="milestone-number" data-milestone="volume">$50K+</span>
-                    <span class="milestone-label">On-chain Volume</span>
-                </div>
-                <div class="milestone-item">
-                    <span class="milestone-number" data-milestone="exploits">0</span>
-                    <span class="milestone-label">Exploits</span>
-                </div>
-                <div class="milestone-item">
-                    <span class="milestone-number" data-milestone="governance">70+</span>
-                    <span class="milestone-label">Weeks of Governance</span>
-                </div>
+        <!-- Timeline Events -->
+        <div class="timeline-events" id="timelineEvents" role="list" aria-label="Timeline events">
+            <!-- Loading state -->
+            <div class="timeline-loading">
+                <span class="loading-spinner"></span>
+                <span>Loading timeline...</span>
             </div>
         </div>
     </div>
+    
+    <!-- Timeline End Marker -->
+    <div class="timeline-end" aria-hidden="true">
+        <div class="end-marker">
+            <span class="end-icon">🌱</span>
+            <span class="end-text">The beginning</span>
+        </div>
+    </div>
+    
 </section>

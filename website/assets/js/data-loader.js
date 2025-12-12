@@ -768,60 +768,139 @@
     }
 
     /**
-     * Render Timeline Section
+     * Render Timeline Section - GrandTimeline-inspired
      */
     function renderTimeline(data, container) {
         if (!data || !container) return false;
         const startTime = performance.now();
-        debugLog('render', 'RENDER START: timeline section');
+        debugLog('render', 'RENDER START: timeline section (GrandTimeline style)');
 
         try {
+            const categories = data.categories || {};
+            
+            // Store data globally for modal access
+            window.__TIMELINE_DATA = data;
+            
             // Section header
-            const sectionTitle = container.querySelector('.section-title');
-            const sectionSubtitle = container.querySelector('.section-subtitle');
-            if (sectionTitle) sectionTitle.textContent = data.sectionHeader?.title || 'The Journey';
-            if (sectionSubtitle) sectionSubtitle.textContent = data.sectionHeader?.subtitle || '';
+            const titleEl = container.querySelector('.timeline-title');
+            const subtitleEl = container.querySelector('.timeline-subtitle');
+            const descEl = container.querySelector('.timeline-description');
+            if (titleEl) titleEl.textContent = data.sectionHeader?.title || 'The Journey';
+            if (subtitleEl) subtitleEl.textContent = data.sectionHeader?.subtitle || '';
+            if (descEl) descEl.textContent = data.sectionHeader?.description || '';
 
-            // Timeline events
-            const timelineEvents = container.querySelector('#timelineEvents');
-            if (timelineEvents && data.events) {
-                const eventIcons = {
-                    education: '🎓',
-                    career: '💼',
-                    project: '🚀',
-                    event: '🎉',
-                    current: '⚡'
-                };
-
-                timelineEvents.innerHTML = data.events.map((event, index) => `
-                    <article class="timeline-event" role="listitem">
-                        <div class="event-content">
-                            <span class="event-year">${escapeHTML(event.year)}</span>
-                            <h3 class="event-title">${escapeHTML(event.title)}</h3>
-                            ${event.location ? `<p class="event-location">📍 ${escapeHTML(event.location)}</p>` : ''}
-                            ${event.role ? `<p class="event-role">${escapeHTML(event.role)}</p>` : ''}
-                            <p class="event-description">${escapeHTML(event.description)}</p>
-                            ${event.highlights ? `
-                                <div class="event-highlights" role="list" aria-label="Highlights">
-                                    ${event.highlights.map(h => `<span class="event-highlight" role="listitem">${escapeHTML(h)}</span>`).join('')}
-                                </div>
-                            ` : ''}
-                        </div>
-                        <div class="event-marker ${event.type}" aria-hidden="true">
-                            ${eventIcons[event.type] || '📌'}
-                        </div>
-                        <div class="event-details"></div>
-                    </article>
+            // Category legend
+            const legend = container.querySelector('#timelineLegend');
+            if (legend && categories) {
+                legend.innerHTML = Object.entries(categories).map(([key, cat]) => `
+                    <span class="legend-item" data-category="${key}" style="--cat-color: ${cat.color}">
+                        <span class="legend-icon">${cat.icon}</span>
+                        <span class="legend-label">${escapeHTML(cat.label)}</span>
+                    </span>
                 `).join('');
             }
 
-            // Milestones
-            const milestones = container.querySelector('#timelineMilestones');
-            if (milestones && data.milestones) {
-                const communityEl = milestones.querySelector('[data-milestone="communities"]');
-                const volumeEl = milestones.querySelector('[data-milestone="volume"]');
-                const exploitsEl = milestones.querySelector('[data-milestone="exploits"]');
-                const governanceEl = milestones.querySelector('[data-milestone="governance"]');
+            // Timeline events - grouped by year
+            const timelineEvents = container.querySelector('#timelineEvents');
+            if (timelineEvents && data.events) {
+                // Group events by year for year markers
+                const eventsByYear = {};
+                data.events.forEach(event => {
+                    const year = event.year.split('-')[0]; // Get first year for ranges
+                    if (!eventsByYear[year]) eventsByYear[year] = [];
+                    eventsByYear[year].push(event);
+                });
+
+                let html = '';
+                let currentYear = null;
+                
+                data.events.forEach((event, index) => {
+                    const year = event.year.split('-')[0];
+                    const category = categories[event.category] || { label: 'Event', color: '#10b981', icon: '📌' };
+                    const isLeft = index % 2 === 0;
+                    
+                    // Add year marker if new year
+                    if (year !== currentYear) {
+                        currentYear = year;
+                        html += `
+                            <div class="year-marker" data-year-marker="${year}" id="year-${year}">
+                                <span class="year-marker-text">${year}</span>
+                            </div>
+                        `;
+                    }
+                    
+                    html += `
+                        <article class="timeline-card ${isLeft ? 'left' : 'right'} ${event.isCurrent ? 'current' : ''}" 
+                                 role="listitem"
+                                 data-event-id="${event.id}"
+                                 data-category="${event.category}"
+                                 tabindex="0"
+                                 aria-label="${escapeHTML(event.title)} - ${event.year}">
+                            
+                            <!-- Card Content -->
+                            <div class="card-content">
+                                <div class="card-header">
+                                    <span class="card-category" style="--cat-color: ${category.color}">
+                                        ${category.icon} ${escapeHTML(category.label)}
+                                    </span>
+                                    <span class="card-date">${escapeHTML(event.year)}</span>
+                                </div>
+                                
+                                <h3 class="card-title">${escapeHTML(event.title)}</h3>
+                                ${event.location ? `<p class="card-location">📍 ${escapeHTML(event.location)}</p>` : ''}
+                                
+                                <p class="card-summary">${escapeHTML(event.summary || event.description)}</p>
+                                
+                                ${event.highlights?.length ? `
+                                    <div class="card-tags">
+                                        ${event.highlights.slice(0, 3).map(h => 
+                                            `<span class="card-tag">${escapeHTML(h)}</span>`
+                                        ).join('')}
+                                    </div>
+                                ` : ''}
+                                
+                                <button class="card-expand" aria-label="View details for ${escapeHTML(event.title)}">
+                                    Read more →
+                                </button>
+                            </div>
+                            
+                            <!-- Connector to spine -->
+                            <div class="card-connector" aria-hidden="true">
+                                <div class="connector-dot" style="background: ${category.color}"></div>
+                            </div>
+                        </article>
+                    `;
+                });
+                
+                timelineEvents.innerHTML = html;
+                
+                // Add click handlers for cards
+                timelineEvents.querySelectorAll('.timeline-card').forEach(card => {
+                    const handleOpen = () => {
+                        const eventId = card.dataset.eventId;
+                        const eventData = data.events.find(e => e.id === eventId);
+                        if (eventData && window.openEventModal) {
+                            window.openEventModal(eventData, categories);
+                        }
+                    };
+                    
+                    card.addEventListener('click', handleOpen);
+                    card.addEventListener('keydown', (e) => {
+                        if (e.key === 'Enter' || e.key === ' ') {
+                            e.preventDefault();
+                            handleOpen();
+                        }
+                    });
+                });
+            }
+
+            // Milestones/Stats
+            const statsContainer = container.querySelector('.timeline-stats');
+            if (statsContainer && data.milestones) {
+                const communityEl = statsContainer.querySelector('[data-milestone="communities"]');
+                const volumeEl = statsContainer.querySelector('[data-milestone="volume"]');
+                const exploitsEl = statsContainer.querySelector('[data-milestone="exploits"]');
+                const governanceEl = statsContainer.querySelector('[data-milestone="governance"]');
                 
                 if (communityEl) communityEl.textContent = data.milestones.communities;
                 if (volumeEl) volumeEl.textContent = data.milestones.volume;

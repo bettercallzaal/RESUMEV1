@@ -1,113 +1,141 @@
 {
   "sectionHeader": {
-    "title": "Timeline",
-    "subtitle": "From engineering to creator economy architecture"
+    "title": "The Journey",
+    "subtitle": "A living history of building for creators",
+    "description": "From engineering foundations to Web3 architecture—every milestone, every pivot, every lesson learned."
+  },
+  "categories": {
+    "governance": { "label": "Governance / ZABAL", "color": "#10b981", "icon": "🏛️" },
+    "music": { "label": "Music / Festivals", "color": "#ec4899", "icon": "🎵" },
+    "productions": { "label": "Productions / Events", "color": "#f59e0b", "icon": "🎪" },
+    "tech": { "label": "Tech / Products", "color": "#4f9cf9", "icon": "💻" },
+    "career": { "label": "Jobs / Career", "color": "#8b5cf6", "icon": "💼" },
+    "partnerships": { "label": "Partnerships", "color": "#06b6d4", "icon": "🤝" },
+    "milestones": { "label": "Milestones", "color": "#ef4444", "icon": "🏆" }
   },
   "events": [
     {
-      "year": "2018-2022",
-      "title": "Rochester Institute of Technology",
-      "location": "Rochester, NY",
-      "type": "education",
-      "description": "Electrical Engineering. Built systems that don't fail. Met Jango UU—planted the seed for Web3.",
-      "highlights": [
-        "Electrical Engineering",
-        "Automation Systems",
-        "Met Jango UU"
+      "id": "zabal-2025",
+      "slug": "zabal-development",
+      "year": "2025",
+      "date": "2025-01-01",
+      "title": "ZABAL Development",
+      "category": "governance",
+      "summary": "Building the unified coordination layer. Weekly streams, public development, January 2026 launch.",
+      "fullDescription": "ZABAL represents the culmination of years of experimentation in creator coordination. It's not just another platform—it's the infrastructure layer that connects everything: governance, monetization, community ownership, and cross-chain interoperability.\n\nBuilt in public through weekly Twitch streams, ZABAL is being developed with radical transparency. Every design decision, every technical challenge, every pivot is documented and shared with the community.\n\nThe January 2026 launch will mark the transition from 'Year of the ZAO' to 'Year of the ZABAL'—a unified ecosystem where creators own their tools, their communities, and their futures.",
+      "highlights": ["Multi-chain Architecture", "Public Building", "January 2026 Launch"],
+      "relatedLinks": [
+        { "label": "Watch Development Streams", "url": "https://twitch.tv/bettercallzaal" },
+        { "label": "Follow Updates", "url": "https://warpcast.com/bettercallzaal" }
+      ],
+      "isCurrent": true
+    },
+    {
+      "id": "podcast-nfts",
+      "slug": "podcast-nfts",
+      "year": "2024-2025",
+      "date": "2024-06-01",
+      "title": "Podcast NFTs",
+      "category": "tech",
+      "summary": "Let's Talk About Web3 with EZinCrypto and Ohnahji. 18+ episodes minted on Base. 400+ subscribers.",
+      "fullDescription": "Let's Talk About Web3 started as a simple idea: have real conversations about what's actually working in the space. No hype, no shilling—just builders talking to builders.\n\nPartnering with EZinCrypto and Ohnahji, we created a podcast that's fully on-chain. Every episode is minted as an NFT on Base, creating permanent, collectible content that listeners can own.\n\nWith 400+ subscribers and $8K+ in revenue, it proved that podcast monetization can work without traditional advertising. Collectors support the content directly, and creators maintain full ownership.",
+      "highlights": ["18+ Episodes", "400+ Subscribers", "$8K+ Revenue"],
+      "relatedLinks": [
+        { "label": "Collect Episodes", "url": "https://pods.media/lets-talk-about-web3" },
+        { "label": "Newsletter", "url": "https://paragraph.com/@thezao" }
       ]
     },
     {
-      "year": "2022-2024",
-      "title": "PCC Structurals",
-      "location": "Portland, OR",
-      "type": "career",
-      "role": "Automation Engineer",
-      "description": "$2M+ projects, zero-downtime requirements. Nights and weekends in PDX blockchain meetups.",
-      "highlights": [
-        "$2M+ Projects",
-        "PDX Blockchain Discovery",
-        "Web3 Exploration"
-      ]
-    },
-    {
-      "year": "2023",
-      "title": "ZAO Festivals Launch",
-      "type": "project",
-      "description": "Co-founded ZAO Festivals. 50+ communities, 100+ artists, decentralized event production.",
-      "highlights": [
-        "50+ Communities",
-        "100+ Artists",
-        "Decentralized Events"
-      ]
-    },
-    {
-      "year": "2023",
-      "title": "ZAO Fractal Governance",
-      "type": "project",
-      "description": "Launched weekly fractal democracy sessions. Soulbound $ZAO Respect tokens track contribution.",
-      "highlights": [
-        "Weekly Sessions",
-        "Soulbound Tokens",
-        "Reputation-Based"
-      ]
-    },
-    {
+      "id": "jackson-lab",
+      "slug": "jackson-laboratory",
       "year": "2024",
-      "title": "ZAO-PALOOZA at NFT NYC",
-      "location": "New York, NY",
-      "type": "event",
-      "description": "Opening night of NFT NYC 2024. 12 artists, 6 new to Web3. Community-run, industry-level.",
-      "highlights": [
-        "NFT NYC Opening Night",
-        "12 Artists",
-        "Industry-Level Production"
-      ]
-    },
-    {
-      "year": "2024",
-      "title": "WaveWarZ Launch",
-      "type": "project",
-      "description": "On-chain music battles on Solana. $50K+ volume, automated payouts, zero exploits.",
-      "highlights": [
-        "$50K+ Volume",
-        "Zero Exploits",
-        "Solana Native"
-      ]
-    },
-    {
-      "year": "2024",
+      "date": "2024-03-01",
       "title": "Jackson Laboratory",
       "location": "Maine",
-      "type": "career",
-      "role": "Building Automation Technician",
-      "description": "Automation for biomedical research. Mission-critical, 24/7 systems. Maine becomes home.",
-      "highlights": [
-        "Mission-Critical Systems",
-        "24/7 Operations",
-        "Maine Home Base"
+      "category": "career",
+      "summary": "Automation for biomedical research. Mission-critical, 24/7 systems. Maine becomes home.",
+      "fullDescription": "Jackson Laboratory is one of the world's leading biomedical research institutions. As Building Automation Technician, I manage the systems that keep critical research running 24/7.\n\nThis role brings together everything I learned in industrial automation—HVAC optimization, fire safety coordination, scientific equipment integration—but applies it to work that directly impacts human health.\n\nMaine has become home. The slower pace, the natural beauty, and the tight-knit community provide the perfect environment for deep work on ZABAL while maintaining a sustainable career.",
+      "highlights": ["Mission-Critical Systems", "24/7 Operations", "Maine Home Base"],
+      "relatedLinks": []
+    },
+    {
+      "id": "wavewarz",
+      "slug": "wavewarz-launch",
+      "year": "2024",
+      "date": "2024-02-01",
+      "title": "WaveWarZ Launch",
+      "category": "tech",
+      "summary": "On-chain music battles on Solana. $50K+ volume, automated payouts, zero exploits.",
+      "fullDescription": "WaveWarZ brought competitive music battles fully on-chain. Artists submit tracks, communities vote, and winners receive automated payouts—all transparent, all verifiable, all trustless.\n\nBuilt on Solana for speed and low fees, WaveWarZ processed over $50K in trading volume with zero security incidents. The smart contract handles everything: entry fees, voting mechanics, prize distribution.\n\nMore importantly, it proved that music competition can be fair. No backroom deals, no favoritism—just the community deciding who wins.",
+      "highlights": ["$50K+ Volume", "Zero Exploits", "Solana Native"],
+      "relatedLinks": [
+        { "label": "Contract", "url": "https://solscan.io/account/9TUfEHvk5fN5vogtQyrefgNqzKy2Bqb4nWVhSFUg2fYo" }
       ]
     },
     {
-      "year": "2024-2025",
-      "title": "Podcast NFTs",
-      "type": "project",
-      "description": "Let's Talk About Web3 with EZinCrypto and Ohnahji. 18+ episodes minted on Base. 400+ subscribers.",
-      "highlights": [
-        "18+ Episodes",
-        "400+ Subscribers",
-        "$8K+ Revenue"
+      "id": "zao-palooza",
+      "slug": "zao-palooza-nft-nyc",
+      "year": "2024",
+      "date": "2024-04-01",
+      "title": "ZAO-PALOOZA at NFT NYC",
+      "location": "New York, NY",
+      "category": "productions",
+      "summary": "Opening night of NFT NYC 2024. 12 artists, 6 new to Web3. Community-run, industry-level.",
+      "fullDescription": "ZAO-PALOOZA was the opening night event of NFT NYC 2024—and it was entirely community-produced. No corporate sponsors, no VC backing. Just the ZAO community coming together to create something special.\n\n12 artists performed, 6 of whom were experiencing Web3 for the first time. We onboarded them, helped them mint their first NFTs, and gave them a platform to reach a new audience.\n\nThe production quality matched industry standards, but the vibe was different. It felt like a community celebration, not a corporate showcase. That's the ZAO difference.",
+      "highlights": ["NFT NYC Opening Night", "12 Artists", "Industry-Level Production"],
+      "relatedLinks": []
+    },
+    {
+      "id": "zao-governance",
+      "slug": "zao-fractal-governance",
+      "year": "2023",
+      "date": "2023-06-01",
+      "title": "ZAO Fractal Governance",
+      "category": "governance",
+      "summary": "Launched weekly fractal democracy sessions. Soulbound $ZAO Respect tokens track contribution.",
+      "fullDescription": "Fractal governance is democracy that scales. Instead of one massive vote, small groups have focused discussions, then representatives carry insights upward. It's how you get quality decisions without sacrificing participation.\n\nThe ZAO implemented this through weekly sessions—70+ weeks and counting. Participants earn soulbound $ZAO Respect tokens based on peer evaluation, creating a reputation system that can't be bought or transferred.\n\nThis isn't theoretical. It's been running for over a year, coordinating real resources, making real decisions. The governance works.",
+      "highlights": ["70+ Weekly Sessions", "Soulbound Tokens", "Reputation-Based"],
+      "relatedLinks": [
+        { "label": "$ZAO Contract", "url": "https://optimistic.etherscan.io/address/0x34cE89baA7E4a4B00E17F7E4C0cb97105C216957" }
       ]
     },
     {
-      "year": "2025",
-      "title": "ZABAL Development",
-      "type": "current",
-      "description": "Building the unified coordination layer. Weekly streams, public development, January 2026 launch.",
-      "highlights": [
-        "Multi-chain Architecture",
-        "Public Building",
-        "January 2026 Launch"
-      ]
+      "id": "zao-festivals",
+      "slug": "zao-festivals-launch",
+      "year": "2023",
+      "date": "2023-01-01",
+      "title": "ZAO Festivals Launch",
+      "category": "music",
+      "summary": "Co-founded ZAO Festivals. 50+ communities, 100+ artists, decentralized event production.",
+      "fullDescription": "ZAO Festivals started with a simple question: what if event production was owned by the community that creates it?\n\nWe built a network of 50+ communities and 100+ artists, all coordinating through shared governance. Events aren't produced by a central company—they emerge from community collaboration.\n\nThe model works because everyone has skin in the game. Artists, venues, promoters, and attendees all participate in governance. Decisions are made by the people affected by them.",
+      "highlights": ["50+ Communities", "100+ Artists", "Decentralized Events"],
+      "relatedLinks": []
+    },
+    {
+      "id": "pcc-structurals",
+      "slug": "pcc-structurals",
+      "year": "2022-2024",
+      "date": "2022-06-01",
+      "title": "PCC Structurals",
+      "location": "Portland, OR",
+      "category": "career",
+      "summary": "$2M+ projects, zero-downtime requirements. Nights and weekends in PDX blockchain meetups.",
+      "fullDescription": "PCC Structurals manufactures precision aerospace components. As Automation Engineer, I led $2M+ projects integrating robotics, PLCs, and quality systems.\n\nThe work demanded zero-downtime thinking. When you're making parts for aircraft, failure isn't an option. This mindset—build systems that don't fail—carried directly into smart contract development.\n\nPortland's blockchain community was thriving. Nights and weekends, I was at meetups, hackathons, learning Solidity, experimenting with DAOs. The day job funded the Web3 education.",
+      "highlights": ["$2M+ Projects", "PDX Blockchain Discovery", "Web3 Exploration"],
+      "relatedLinks": []
+    },
+    {
+      "id": "rit",
+      "slug": "rochester-institute-technology",
+      "year": "2018-2022",
+      "date": "2018-08-01",
+      "title": "Rochester Institute of Technology",
+      "location": "Rochester, NY",
+      "category": "career",
+      "summary": "Electrical Engineering. Built systems that don't fail. Met Jango UU—planted the seed for Web3.",
+      "fullDescription": "RIT's Electrical Engineering program taught me to think in systems. Not just individual components, but how everything connects, how failures cascade, how to build resilience.\n\nThe technical foundation—circuits, control systems, signal processing—translates directly to understanding blockchain architecture. Both domains reward careful thinking about edge cases and failure modes.\n\nMost importantly, RIT is where I met Jango UU. A chance conversation about Ethereum planted the seed that would eventually grow into everything I'm building now.",
+      "highlights": ["Electrical Engineering", "Systems Thinking", "Met Jango UU"],
+      "relatedLinks": []
     }
   ],
   "milestones": {
@@ -115,5 +143,6 @@
     "volume": "$50K+",
     "exploits": "0",
     "governanceWeeks": "70+"
-  }
+  },
+  "yearMarkers": ["2025", "2024", "2023", "2022", "2018"]
 }
