@@ -5,6 +5,10 @@
   "framework": null,
   "rewrites": [
     {
+      "source": "/timeline/era/:slug",
+      "destination": "/timeline/era/index.html"
+    },
+    {
       "source": "/timeline/:slug",
       "destination": "/timeline/index.html"
     }
