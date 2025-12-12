@@ -1,6 +1,9 @@
 <!-- Timeline Section - THE PRIMARY CONTENT (GrandTimeline-inspired) -->
 <section id="timeline" class="grand-timeline" aria-label="The Journey - Career and Project Timeline">
     
+    <!-- Screen reader announcements for filter changes -->
+    <div id="timeline-live-region" aria-live="polite" aria-atomic="true"></div>
+    
     <!-- Timeline Header -->
     <header class="timeline-header">
         <h1 class="timeline-title">The Journey</h1>
@@ -28,9 +31,17 @@
         </div>
     </div>
     
-    <!-- Category Legend -->
-    <div class="timeline-legend" id="timelineLegend" aria-label="Event categories">
-        <!-- Populated by JS -->
+    <!-- Category Filter Bar -->
+    <div class="timeline-filters" role="group" aria-label="Filter timeline by category">
+        <button class="filter-btn active" data-filter="all" aria-pressed="true">
+            <span class="filter-icon">🔮</span>
+            <span class="filter-label">All</span>
+            <span class="filter-count" data-count="all"></span>
+        </button>
+        <div class="filter-divider" aria-hidden="true"></div>
+        <div class="timeline-legend" id="timelineLegend" aria-label="Event categories">
+            <!-- Populated by JS as clickable filter buttons -->
+        </div>
     </div>
     
     <!-- The Spine - Full Width Vertical Timeline -->

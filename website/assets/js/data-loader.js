@@ -789,15 +789,55 @@
             if (subtitleEl) subtitleEl.textContent = data.sectionHeader?.subtitle || '';
             if (descEl) descEl.textContent = data.sectionHeader?.description || '';
 
-            // Category legend
+            // Category filter buttons
             const legend = container.querySelector('#timelineLegend');
+            const allCountEl = container.querySelector('[data-count="all"]');
             if (legend && categories) {
-                legend.innerHTML = Object.entries(categories).map(([key, cat]) => `
-                    <span class="legend-item" data-category="${key}" style="--cat-color: ${cat.color}">
-                        <span class="legend-icon">${cat.icon}</span>
-                        <span class="legend-label">${escapeHTML(cat.label)}</span>
-                    </span>
-                `).join('');
+                // Count events per category
+                const categoryCounts = {};
+                data.events.forEach(event => {
+                    categoryCounts[event.category] = (categoryCounts[event.category] || 0) + 1;
+                });
+                
+                // Update "All" count
+                if (allCountEl) {
+                    allCountEl.textContent = data.events.length;
+                }
+                
+                // Render category filter buttons
+                legend.innerHTML = Object.entries(categories).map(([key, cat]) => {
+                    const count = categoryCounts[key] || 0;
+                    if (count === 0) return ''; // Don't show empty categories
+                    return `
+                        <button class="filter-btn" data-filter="${key}" aria-pressed="false" style="--cat-color: ${cat.color}">
+                            <span class="filter-icon">${cat.icon}</span>
+                            <span class="filter-label">${escapeHTML(cat.label)}</span>
+                            <span class="filter-count">${count}</span>
+                        </button>
+                    `;
+                }).join('');
+                
+                // Add filter click handlers
+                const filterContainer = container.querySelector('.timeline-filters');
+                if (filterContainer) {
+                    filterContainer.addEventListener('click', (e) => {
+                        const btn = e.target.closest('.filter-btn');
+                        if (!btn) return;
+                        
+                        const filter = btn.dataset.filter;
+                        
+                        // Update active state
+                        filterContainer.querySelectorAll('.filter-btn').forEach(b => {
+                            b.classList.remove('active');
+                            b.setAttribute('aria-pressed', 'false');
+                        });
+                        btn.classList.add('active');
+                        btn.setAttribute('aria-pressed', 'true');
+                        
+                        // Apply filter
+                        applyTimelineFilter(filter, container);
+                    });
+                }
             }
 
             // Timeline events - grouped by era
@@ -949,6 +989,94 @@
             console.error('❌ Error rendering timeline:', error);
             return false;
         }
+    }
+
+    /**
+     * Apply timeline filter by category
+     */
+    function applyTimelineFilter(filter, container) {
+        const timelineEvents = container.querySelector('#timelineEvents');
+        if (!timelineEvents) return;
+        
+        const cards = timelineEvents.querySelectorAll('.timeline-card');
+        const eraMarkers = timelineEvents.querySelectorAll('.era-marker');
+        const yearMarkers = timelineEvents.querySelectorAll('.year-marker');
+        const cta = timelineEvents.querySelector('.timeline-cta');
+        
+        // Track visible counts per era
+        const visiblePerEra = {};
+        const visiblePerYear = {};
+        
+        cards.forEach(card => {
+            const category = card.dataset.category;
+            const era = card.dataset.era;
+            const yearMarker = card.previousElementSibling;
+            const year = yearMarker?.dataset?.yearMarker;
+            
+            if (filter === 'all' || category === filter) {
+                card.classList.remove('filtered-out');
+                card.classList.add('filtered-in');
+                card.setAttribute('aria-hidden', 'false');
+                
+                // Track visibility
+                visiblePerEra[era] = (visiblePerEra[era] || 0) + 1;
+                if (year) visiblePerYear[year] = (visiblePerYear[year] || 0) + 1;
+            } else {
+                card.classList.add('filtered-out');
+                card.classList.remove('filtered-in');
+                card.setAttribute('aria-hidden', 'true');
+            }
+        });
+        
+        // Show/hide era markers based on visible events
+        eraMarkers.forEach(marker => {
+            const eraId = marker.dataset.era;
+            if (filter === 'all' || visiblePerEra[eraId] > 0) {
+                marker.classList.remove('filtered-out');
+                marker.setAttribute('aria-hidden', 'false');
+            } else {
+                marker.classList.add('filtered-out');
+                marker.setAttribute('aria-hidden', 'true');
+            }
+        });
+        
+        // Show/hide year markers based on visible events
+        yearMarkers.forEach(marker => {
+            const year = marker.dataset.yearMarker;
+            // Check if any visible card follows this year marker
+            let nextSibling = marker.nextElementSibling;
+            let hasVisibleCard = false;
+            
+            while (nextSibling && !nextSibling.classList.contains('year-marker') && !nextSibling.classList.contains('era-marker')) {
+                if (nextSibling.classList.contains('timeline-card') && !nextSibling.classList.contains('filtered-out')) {
+                    hasVisibleCard = true;
+                    break;
+                }
+                nextSibling = nextSibling.nextElementSibling;
+            }
+            
+            if (filter === 'all' || hasVisibleCard) {
+                marker.classList.remove('filtered-out');
+            } else {
+                marker.classList.add('filtered-out');
+            }
+        });
+        
+        // Always show CTA
+        if (cta) {
+            cta.classList.remove('filtered-out');
+        }
+        
+        // Announce filter change for screen readers
+        const liveRegion = document.getElementById('timeline-live-region');
+        if (liveRegion) {
+            const visibleCount = Array.from(cards).filter(c => !c.classList.contains('filtered-out')).length;
+            liveRegion.textContent = filter === 'all' 
+                ? `Showing all ${visibleCount} events` 
+                : `Showing ${visibleCount} ${filter} events`;
+        }
+        
+        debugLog('info', `Timeline filter applied: ${filter}`);
     }
 
     /**
