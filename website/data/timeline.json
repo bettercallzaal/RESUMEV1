@@ -162,7 +162,12 @@
       "fullDescription": "ZAO-PALOOZA was The ZAO's first major IRL event, debuting as a satellite event of NFT.NYC 2024 on April 3, 2024 (opening day of NFT NYC).\n\nBranded as 'Web3 Music @ NFT NYC,' the event showcased 15+ Web3 music artists. By March 25, 2024, over 250 people had RSVP'd via Partiful. Performances ran roughly 6:45–11:45 PM.\n\nSix artists experienced Web3 for the first time: Zaal helped them mint their first NFTs and introduced them to on-chain music. The event served as an 'onboarding showcase' where artists experimenting with Web3 tech could perform and share experiences with an NFT-centric audience.\n\nThe event was entirely community-produced. No corporate sponsors, no VC backing. The ZAO community coordinated artists, venue, production, and promotion through governance.\n\nVenue name: Unknown. Artist lineup: Unknown (approximately 15+ performers, 6 new to Web3).",
       "highlights": ["NFT NYC Opening Night", "15+ Artists", "250+ RSVPs", "6 Web3 Onboards"],
       "relatedLinks": [
-        { "label": "Newsletter", "url": "https://paragraph.com/@thezao/zaopalooza-1" }
+        { "label": "Newsletter", "url": "https://paragraph.com/@thezao/zaopalooza-1" },
+        { "label": "Official Site", "url": "https://zaomusic.org" },
+        { "label": "ZAO-PALOOZA Discord", "url": "https://discord.gg/qKYaukvfX9" },
+        { "label": "Instagram", "url": "https://instagram.com/ZAOPALOOZA" },
+        { "label": "X (Twitter)", "url": "https://x.com/ZAOPALOOZA" },
+        { "label": "LinkedIn", "url": "https://linkedin.com/company/zao-palooza" }
       ],
       "media": [],
       "contributors": [],
@@ -178,7 +183,7 @@
       "category": "tech",
       "importance": "core",
       "summary": "On-chain music battles on Solana. $50K+ volume (unverified), 50+ weekly listeners, automated payouts, zero exploits.",
-      "fullDescription": "WaveWarZ is an on-chain music competition platform co-founded by Zaal in 2023. Artists 'battle' by submitting songs, with both judges and fans voting via blockchain.\n\nBuilt on Solana for speed and low fees. Key features include 'super votes' (enhanced voting power tokens held by fans) and a 1/1 sponsorship NFT auction that funds the prize pool for each battle.\n\nThe platform processed $50K+ in trading volume (likely from sponsorship auctions and secondary trades of battle NFTs). The infrastructure served 50+ weekly livestream listeners at its peak.\n\nWaveWarZ was built with security in mind—zero exploits across all deployments. The smart contract handles entry fees, voting mechanics, and prize distribution without intermediaries.\n\nCo-founders: Unknown. Exact launch date: Unknown (approximately mid-2023).",
+      "fullDescription": "WaveWarZ is an on-chain music competition platform founded by Ikechi 'Hurric4n3Ike' Nwachukwu, with Zaal Panthaki as co-founder. Artists 'battle' by submitting songs, with both judges and fans voting via blockchain.\n\nBuilt on Solana for speed and low fees. Key features include 'super votes' (enhanced voting power tokens held by fans) and a 1/1 sponsorship NFT auction that funds the prize pool for each battle.\n\nThe platform processed $50K+ in trading volume (likely from sponsorship auctions and secondary trades of battle NFTs). The infrastructure served 50+ weekly livestream listeners at its peak.\n\nWaveWarZ was built with security in mind—zero exploits across all deployments. The smart contract handles entry fees, voting mechanics, and prize distribution without intermediaries.\n\nAdditional co-founders: Unknown. Exact launch date: Unknown (approximately mid-2023).",
       "highlights": ["$50K+ Volume (unverified)", "50+ Weekly Listeners", "Zero Exploits", "Automated Payouts"],
       "relatedLinks": [
         { "label": "Website", "url": "https://www.wavewarz.com" },
@@ -186,7 +191,7 @@
         { "label": "Community Battles Video", "url": "https://www.youtube.com/watch?v=TsP5k3OuNgE" }
       ],
       "media": [],
-      "contributors": [],
+      "contributors": ["Ikechi 'Hurric4n3Ike' Nwachukwu", "Zaal Panthaki"],
       "mediaNeeded": true
     },
     {
