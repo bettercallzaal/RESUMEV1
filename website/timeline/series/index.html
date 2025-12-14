@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Series | Zaal Panthaki - Institutional Memory</title>
+    <meta name="description" content="Series archive from the institutional memory ledger.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="/assets/css/variables.css">
+    <link rel="stylesheet" href="/assets/css/base.css">
+    <link rel="stylesheet" href="/assets/css/components.css">
+    <link rel="stylesheet" href="/assets/css/sections.css">
+    <link rel="stylesheet" href="/assets/css/responsive.css">
+    
+    <style>
+        .series-page {
+            min-height: 100vh;
+            padding: var(--space-8) var(--space-6);
+            background: linear-gradient(180deg, var(--navy-900), var(--navy-800));
+        }
+        
+        .series-page-content {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: var(--space-2);
+            color: var(--zabal-primary);
+            text-decoration: none;
+            font-weight: 600;
+            margin-bottom: var(--space-8);
+        }
+        
+        .back-link:hover {
+            color: var(--cream-100);
+        }
+        
+        .series-page-header {
+            margin-bottom: var(--space-8);
+            padding-bottom: var(--space-6);
+            border-bottom: 1px solid rgba(224, 221, 170, 0.1);
+        }
+        
+        .series-page-badges {
+            display: flex;
+            gap: var(--space-2);
+            flex-wrap: wrap;
+            margin-bottom: var(--space-4);
+        }
+        
+        .series-type-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: var(--space-2);
+            padding: var(--space-2) var(--space-4);
+            background: rgba(16, 185, 129, 0.1);
+            border: 1px solid var(--zabal-primary);
+            border-radius: var(--radius-full);
+            font-size: var(--text-sm);
+            font-weight: 600;
+            color: var(--zabal-primary);
+            text-transform: capitalize;
+        }
+        
+        .series-era-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: var(--space-2);
+            padding: var(--space-2) var(--space-4);
+            background: rgba(139, 92, 246, 0.1);
+            border: 1px solid rgba(139, 92, 246, 0.5);
+            border-radius: var(--radius-full);
+            font-size: var(--text-sm);
+            font-weight: 600;
+            color: #a78bfa;
+        }
+        
+        .series-page-title {
+            font-size: clamp(1.75rem, 4vw, 2.5rem);
+            font-weight: 900;
+            color: var(--cream-100);
+            margin-bottom: var(--space-2);
+            line-height: 1.2;
+        }
+        
+        .series-page-meta {
+            font-size: var(--text-base);
+            color: var(--cream-400);
+        }
+        
+        .series-description {
+            padding: var(--space-6);
+            background: rgba(224, 221, 170, 0.03);
+            border: 1px solid rgba(224, 221, 170, 0.1);
+            border-radius: var(--radius-xl);
+            margin-bottom: var(--space-8);
+        }
+        
+        .series-description p {
+            font-size: var(--text-base);
+            color: var(--cream-300);
+            line-height: 1.8;
+            margin-bottom: var(--space-4);
+        }
+        
+        .series-description p:last-child {
+            margin-bottom: 0;
+        }
+        
+        .events-section h2 {
+            font-size: var(--text-xl);
+            font-weight: 800;
+            color: var(--cream-100);
+            margin-bottom: var(--space-4);
+        }
+        
+        .events-count {
+            font-size: var(--text-base);
+            font-weight: 400;
+            color: var(--cream-500);
+            margin-left: var(--space-2);
+        }
+        
+        .events-list {
+            display: flex;
+            flex-direction: column;
+            gap: var(--space-4);
+        }
+        
+        .series-event-card {
+            display: flex;
+            gap: var(--space-4);
+            padding: var(--space-5);
+            background: rgba(224, 221, 170, 0.03);
+            border: 1px solid rgba(224, 221, 170, 0.1);
+            border-radius: var(--radius-xl);
+            text-decoration: none;
+        }
+        
+        .series-event-card:hover {
+            background: rgba(224, 221, 170, 0.06);
+            border-color: rgba(224, 221, 170, 0.2);
+        }
+        
+        .series-event-date {
+            flex-shrink: 0;
+            width: 100px;
+            font-size: var(--text-sm);
+            font-weight: 700;
+            color: var(--zabal-primary);
+        }
+        
+        .series-event-content {
+            flex: 1;
+        }
+        
+        .series-event-title {
+            font-size: var(--text-lg);
+            font-weight: 700;
+            color: var(--cream-100);
+            margin-bottom: var(--space-1);
+        }
+        
+        .series-event-summary {
+            font-size: var(--text-sm);
+            color: var(--cream-400);
+            line-height: 1.5;
+            margin-bottom: var(--space-2);
+        }
+        
+        .series-event-badges {
+            display: flex;
+            gap: var(--space-2);
+            flex-wrap: wrap;
+        }
+        
+        .importance-badge {
+            font-size: var(--text-xs);
+            padding: var(--space-1) var(--space-2);
+            border-radius: var(--radius-full);
+            font-weight: 600;
+        }
+        
+        .importance-badge.core {
+            background: rgba(239, 68, 68, 0.1);
+            color: #f87171;
+        }
+        
+        .importance-badge.supporting {
+            background: rgba(251, 191, 36, 0.1);
+            color: #fbbf24;
+        }
+        
+        .importance-badge.optional {
+            background: rgba(148, 163, 184, 0.1);
+            color: #94a3b8;
+        }
+        
+        .series-placeholder {
+            padding: var(--space-8);
+            background: rgba(224, 221, 170, 0.03);
+            border: 1px dashed rgba(224, 221, 170, 0.2);
+            border-radius: var(--radius-xl);
+            text-align: center;
+        }
+        
+        .series-placeholder p {
+            color: var(--cream-500);
+            font-size: var(--text-base);
+            margin: 0;
+        }
+        
+        .loading-message {
+            text-align: center;
+            padding: var(--space-16);
+            color: var(--cream-400);
+        }
+        
+        .error-message {
+            text-align: center;
+            padding: var(--space-16);
+            color: var(--cream-400);
+        }
+        
+        .error-message h2 {
+            color: var(--cream-100);
+            margin-bottom: var(--space-4);
+        }
+        
+        @media (max-width: 600px) {
+            .series-event-card {
+                flex-direction: column;
+                gap: var(--space-2);
+            }
+            
+            .series-event-date {
+                width: auto;
+            }
+        }
+    </style>
+</head>
+<body>
+    <main class="series-page">
+        <div class="series-page-content" id="seriesPageContent">
+            <div class="loading-message">
+                <p>Loading series...</p>
+            </div>
+        </div>
+    </main>
+    
+    <script>
+        // Parse seriesId from URL
+        const path = window.location.pathname;
+        const seriesId = path.split('/timeline/series/')[1]?.replace(/\/$/, '') || null;
+        
+        // Escape HTML to prevent XSS
+        function escapeHTML(str) {
+            if (!str) return '';
+            return str.replace(/[&<>"']/g, char => ({
+                '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+            }[char]));
+        }
+        
+        // Format series type for display
+        function formatSeriesType(type) {
+            if (!type) return 'Series';
+            const typeMap = {
+                'podcast': 'Podcast',
+                'spaces': 'Spaces',
+                'governance-sessions': 'Governance Sessions'
+            };
+            return typeMap[type] || type.replace(/-/g, ' ');
+        }
+        
+        // Get series type icon
+        function getSeriesTypeIcon(type) {
+            const iconMap = {
+                'podcast': '🎙️',
+                'spaces': '🎤',
+                'governance-sessions': '🏛️'
+            };
+            return iconMap[type] || '📁';
+        }
+        
+        // Derive year range from events
+        function getYearRange(events) {
+            if (!events || events.length === 0) return null;
+            
+            const years = events
+                .map(e => e.year)
+                .filter(y => y)
+                .map(y => {
+                    // Handle ranges like "2023-2024"
+                    const parts = y.split('-');
+                    return parts.map(p => parseInt(p, 10)).filter(n => !isNaN(n));
+                })
+                .flat()
+                .filter(n => n > 1900 && n < 2100);
+            
+            if (years.length === 0) return null;
+            
+            const minYear = Math.min(...years);
+            const maxYear = Math.max(...years);
+            
+            if (minYear === maxYear) return String(minYear);
+            return `${minYear}–${maxYear}`;
+        }
+        
+        // Sort events chronologically by date if available, otherwise preserve order
+        function sortEventsByDate(events) {
+            return [...events].sort((a, b) => {
+                if (!a.date && !b.date) return 0;
+                if (!a.date) return 1;
+                if (!b.date) return -1;
+                return new Date(a.date) - new Date(b.date);
+            });
+        }
+        
+        async function loadSeriesData() {
+            const container = document.getElementById('seriesPageContent');
+            
+            if (!seriesId) {
+                console.warn('[Series Page] No series ID provided in URL');
+                container.innerHTML = `
+                    <a href="/" class="back-link">← Back to Timeline</a>
+                    <div class="error-message">
+                        <h2>Series Not Found</h2>
+                        <p>No series ID specified. <a href="/">Return to the timeline</a>.</p>
+                    </div>
+                `;
+                return;
+            }
+            
+            try {
+                const response = await fetch('/data/timeline.json', { cache: 'no-store' });
+                const data = await response.json();
+                
+                const events = data.events || [];
+                const eras = data.eras || [];
+                
+                // Find all events in this series
+                const seriesEvents = events.filter(e => e.seriesId === seriesId);
+                
+                // Find the root event
+                const rootEvent = seriesEvents.find(e => e.isSeriesRoot === true);
+                
+                if (seriesEvents.length === 0) {
+                    console.warn(`[Series Page] Series ID not found: ${seriesId}`);
+                    container.innerHTML = `
+                        <a href="/" class="back-link">← Back to Timeline</a>
+                        <div class="error-message">
+                            <h2>Series Not Found</h2>
+                            <p>Could not find series "${escapeHTML(seriesId)}". <a href="/">Return to the timeline</a>.</p>
+                        </div>
+                    `;
+                    return;
+                }
+                
+                if (!rootEvent) {
+                    console.warn(`[Series Page] No root event exists for series: ${seriesId}`);
+                    container.innerHTML = `
+                        <a href="/" class="back-link">← Back to Timeline</a>
+                        <div class="error-message">
+                            <h2>Series Root Missing</h2>
+                            <p>Series "${escapeHTML(seriesId)}" exists but has no root event defined. <a href="/">Return to the timeline</a>.</p>
+                        </div>
+                    `;
+                    return;
+                }
+                
+                // Get era info
+                const era = eras.find(e => e.id === rootEvent.era);
+                const yearRange = getYearRange(seriesEvents);
+                
+                // Sort events chronologically
+                const sortedEvents = sortEventsByDate(seriesEvents);
+                
+                // Update page title and meta
+                document.title = `${rootEvent.title} | Series | Institutional Memory`;
+                const metaDesc = document.querySelector('meta[name="description"]');
+                if (metaDesc) {
+                    metaDesc.content = rootEvent.summary || `Series archive: ${rootEvent.title}`;
+                }
+                
+                // Render the page
+                container.innerHTML = `
+                    <a href="/" class="back-link">← Back to Timeline</a>
+                    
+                    <header class="series-page-header">
+                        <div class="series-page-badges">
+                            <span class="series-type-badge">
+                                ${getSeriesTypeIcon(rootEvent.seriesType)} ${escapeHTML(formatSeriesType(rootEvent.seriesType))}
+                            </span>
+                            ${era ? `<a href="/timeline/era/${era.id}" class="series-era-badge">📅 ${escapeHTML(era.title)}</a>` : ''}
+                        </div>
+                        <h1 class="series-page-title">${escapeHTML(rootEvent.title)}</h1>
+                        <p class="series-page-meta">
+                            ${yearRange ? `${yearRange}` : ''}
+                            ${rootEvent.location ? ` · 📍 ${escapeHTML(rootEvent.location)}` : ''}
+                        </p>
+                    </header>
+                    
+                    ${rootEvent.fullDescription ? `
+                        <div class="series-description">
+                            ${rootEvent.fullDescription.split('\n\n').map(p => `<p>${escapeHTML(p)}</p>`).join('')}
+                        </div>
+                    ` : ''}
+                    
+                    <section class="events-section">
+                        <h2>Events in Series <span class="events-count">(${sortedEvents.length})</span></h2>
+                        
+                        ${sortedEvents.length === 1 && sortedEvents[0].isSeriesRoot ? `
+                            <div class="series-placeholder">
+                                <p>Individual entries for this series will appear here as they are documented.</p>
+                            </div>
+                        ` : `
+                            <div class="events-list">
+                                ${sortedEvents.map(event => `
+                                    <a href="/timeline/${event.slug}" class="series-event-card">
+                                        <div class="series-event-date">
+                                            ${event.date ? escapeHTML(event.year) : 'Approximate'}
+                                        </div>
+                                        <div class="series-event-content">
+                                            <h3 class="series-event-title">${escapeHTML(event.title)}</h3>
+                                            <p class="series-event-summary">${escapeHTML(event.summary)}</p>
+                                            <div class="series-event-badges">
+                                                ${event.importance ? `<span class="importance-badge ${event.importance}">${event.importance}</span>` : ''}
+                                                ${event.isSeriesRoot ? `<span class="importance-badge supporting">Series Root</span>` : ''}
+                                            </div>
+                                        </div>
+                                    </a>
+                                `).join('')}
+                            </div>
+                        `}
+                    </section>
+                `;
+                
+            } catch (error) {
+                console.error('[Series Page] Error loading series:', error);
+                container.innerHTML = `
+                    <a href="/" class="back-link">← Back to Timeline</a>
+                    <div class="error-message">
+                        <h2>Error Loading Series</h2>
+                        <p>Something went wrong. <a href="/">Return to the timeline</a>.</p>
+                    </div>
+                `;
+            }
+        }
+        
+        loadSeriesData();
+    </script>
+</body>
+</html>

@@ -40,6 +40,10 @@
     {
       "source": "/",
       "destination": "/index-new.html"
+    },
+    {
+      "source": "/timeline/series/:slug",
+      "destination": "/timeline/series/index.html"
     }
   ],
   "cleanUrls": true,
