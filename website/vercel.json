@@ -39,7 +39,7 @@
   "rewrites": [
     {
       "source": "/",
-      "destination": "/index-new.html"
+      "destination": "/index.html"
     },
     {
       "source": "/timeline/series/:slug",

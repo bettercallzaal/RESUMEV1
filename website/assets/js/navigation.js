@@ -32,8 +32,16 @@ class ZabalNavigation {
         // Navigation link handlers
         document.querySelectorAll('.nav-link').forEach(link => {
             link.addEventListener('click', (e) => {
+                const href = link.getAttribute('href');
+                
+                // Allow external links and mailto to work normally
+                if (href.startsWith('http') || href.startsWith('mailto:')) {
+                    // Don't prevent default - let the browser handle it
+                    return;
+                }
+                
                 e.preventDefault();
-                const targetId = link.getAttribute('href').substring(1); // Remove #
+                const targetId = href.substring(1); // Remove #
                 this.showSection(targetId);
             });
         });
