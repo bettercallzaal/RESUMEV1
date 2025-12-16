@@ -19,28 +19,28 @@
       "title": "ZABAL Synthesis",
       "years": "2025–Present",
       "description": "Everything converges. ZABAL becomes explicit.",
-      "eraSummary": null
+      "eraSummary": "By 2025, the patterns established in prior years began to consolidate into explicit systems. The Year of the ZAO daily newsletter marked a shift toward sustained public accountability—365 consecutive entries documenting decisions, reflections, and ecosystem updates in real time. Podcast NFTs formalized the media model tested in earlier Spaces. Student $LOANZ, though paused, represented an attempt to extend coordination principles beyond music into education finance.\n\nZABAL emerged as the named synthesis of these threads: cross-platform engagement, soulbound reputation, and community-first tooling. The distinction between personal discipline (Zaal Panthaki's daily practice) and ecosystem infrastructure (The ZAO, ZABAL) became more explicit. This era is ongoing; its shape continues to be defined by what ships."
     },
     {
       "id": "live-governance",
       "title": "Live Governance & Community Building",
       "years": "2023–2024",
       "description": "Proof-of-work era. Coordination, consistency, public participation.",
-      "eraSummary": null
+      "eraSummary": "This period marked a transition from experimentation to recurring practice. The ZAO's fractal governance sessions moved from concept to weekly execution—77+ consecutive weeks by late 2024. Participation was tracked through soulbound $ZAO Respect tokens, creating on-chain reputation that could not be bought or transferred.\n\nLive audio formats (Twitter Spaces, later Farcaster) became the primary medium for community coordination. ZAO-PALOOZA and ZAO-CHELLA demonstrated that governance could extend into physical events, produced entirely through community decision-making. WaveWarZ tested on-chain mechanics for music competition. Recognition from Optimism Fractal provided external validation of the governance model. Throughout, the emphasis was on consistency over scale—showing up weekly, iterating publicly, and treating governance as a social system rather than a product."
     },
     {
       "id": "web3-awakening",
       "title": "Web3 Awakening & Experimentation",
       "years": "2022",
       "description": "Blockchain interest becomes action. Learning through doing.",
-      "eraSummary": null
+      "eraSummary": "The catalyst arrived during the 2021 GameStop trading halt, which exposed the fragility of centralized financial infrastructure. What began as curiosity about decentralized alternatives led to structured learning through Web3 Academy and participation in Portland's ETH PDX community.\n\nBy late 2022, early experiments began to formalize. The ZAO was named—with Samantha 'Candy' Kinney coining the term—and initial conversations about decentralized coordination for independent artists took shape. These were informal: group chats, shared documents, small governance tests. No tokens, no formal structure. The period was defined by learning through participation rather than building from theory."
     },
     {
       "id": "early-leadership",
       "title": "Early Leadership & Coordination",
       "years": "2017–2021",
       "description": "People, logistics, responsibility. The foundation before Web3.",
-      "eraSummary": null
+      "eraSummary": "Before any engagement with blockchain or decentralized systems, Zaal Panthaki's formative experiences centered on coordination, service, and discipline. Mobed training in India (approximately 2011) introduced ritual responsibility and community stewardship. The Eagle Scout rank and Senior Patrol Leader role (2015–2016) required organizing volunteers, managing logistics, and completing a service project with measurable impact.\n\nAt Rochester Institute of Technology (2018–2022), these patterns continued through fraternity leadership and flag football coordination—roles involving budgets, events, and member relations. The technical foundation came from electrical engineering, which emphasized systems thinking and failure-mode analysis. None of this was Web3, but the underlying skills—getting people aligned, handling logistics, iterating on feedback—would later transfer directly."
     }
   ],
   "events": [
@@ -90,6 +90,46 @@
       ],
       "media": [],
       "contributors": ["EZinCrypto", "Ohnahji", "Will T!", "Pichi", "DuoDoMusica", "GESD1", "HURRIC4N3IKE"],
+      "mediaNeeded": false
+    },
+    {
+      "id": "ltaw3-episode-0",
+      "slug": "ltaw3-episode-0-launch",
+      "era": "zabal-synthesis",
+      "year": "2025",
+      "date": "2025-04-14",
+      "title": "Let's Talk About Web3: Episode 0 Minted",
+      "category": "tech",
+      "importance": "supporting",
+      "seriesId": "lets-talk-about-web3",
+      "isSeriesRoot": false,
+      "summary": "First episode of Let's Talk About Web3 minted as an NFT on Base via pods.media. Marked the beginning of on-chain podcast distribution.",
+      "fullDescription": "Episode 0 of Let's Talk About Web3 was minted on April 14, 2025, establishing the show's on-chain distribution model. Each episode would be minted as a collectible NFT on Base, allowing listeners to directly support the content.\n\nThis represented the first instance of the podcast's NFT-native format. Co-hosts Zaal, EZinCrypto, and Ohnahji used pods.media as the minting platform.\n\nExact mint count and collector addresses for Episode 0: Unknown.",
+      "highlights": ["First Episode Minted", "April 14, 2025", "Base via pods.media"],
+      "relatedLinks": [
+        { "label": "Episode 0", "url": "https://pods.media/lets-talk-about-web3" }
+      ],
+      "media": [],
+      "contributors": ["EZinCrypto", "Ohnahji"],
+      "mediaNeeded": false
+    },
+    {
+      "id": "ltaw3-first-guest",
+      "slug": "ltaw3-first-guest-episode",
+      "era": "zabal-synthesis",
+      "year": "2025",
+      "date": "2025-05-01",
+      "title": "Let's Talk About Web3: First Guest Episode (Approximate)",
+      "category": "tech",
+      "importance": "supporting",
+      "seriesId": "lets-talk-about-web3",
+      "isSeriesRoot": false,
+      "summary": "First episode featuring an external guest. Guest identity and episode number are Unknown; date is Approximate.",
+      "fullDescription": "By approximately May 2025, Let's Talk About Web3 introduced its first external guest beyond the three co-hosts. This marked a shift from co-host-only discussions to a format that included outside perspectives from the Web3 ecosystem.\n\nThe show would go on to feature guests including Will T!, Pichi, DuoDoMusica, GESD1, and HURRIC4N3IKE, though the exact order and episode numbers are not documented in this ledger.\n\nFirst guest identity, episode number, and exact date: Unknown (approximately May 2025).",
+      "highlights": ["First Guest Episode", "Approx. May 2025", "Guest Identity Unknown"],
+      "relatedLinks": [],
+      "media": [],
+      "contributors": [],
       "mediaNeeded": false
     },
     {
@@ -343,6 +383,63 @@
       "mediaNeeded": false
     },
     {
+      "id": "fractal-first-facilitatorless",
+      "slug": "fractal-first-facilitatorless-session",
+      "era": "live-governance",
+      "year": "2024",
+      "date": "2024-02-01",
+      "title": "First Session Without Designated Facilitator (Approximate)",
+      "category": "governance",
+      "importance": "optional",
+      "seriesId": "zao-fractal-governance",
+      "isSeriesRoot": false,
+      "summary": "First Respect Game session that ran without a single designated facilitator. Introduced a change in process toward distributed moderation.",
+      "fullDescription": "By approximately early 2024, The ZAO tested running a Respect Game session without a single designated facilitator. This represented a shift toward distributed moderation, where participants shared responsibility for keeping the session on track.\n\nThe experiment tested whether the governance format could function without centralized coordination—a key question for any system claiming to be decentralized.\n\nExact date, session number, and whether this became standard practice: Unknown (approximately February 2024).",
+      "highlights": ["First Facilitatorless Session", "Approx. February 2024", "Distributed Moderation Test"],
+      "relatedLinks": [],
+      "media": [],
+      "contributors": [],
+      "mediaNeeded": false
+    },
+    {
+      "id": "fractal-first-scoring-change",
+      "slug": "fractal-first-scoring-change",
+      "era": "live-governance",
+      "year": "2024",
+      "date": "2024-01-15",
+      "title": "First Respect Game Scoring Adjustment (Approximate)",
+      "category": "governance",
+      "importance": "optional",
+      "seriesId": "zao-fractal-governance",
+      "isSeriesRoot": false,
+      "summary": "First documented change to the Respect Game scoring or ranking rules. Specific adjustment and rationale are Unknown.",
+      "fullDescription": "By approximately January 2024, The ZAO made its first documented adjustment to the Respect Game scoring mechanics. This represented the governance system iterating on itself—using the process to refine the process.\n\nChanges to scoring rules affect how $ZAO Respect tokens are distributed, which in turn affects reputation and influence within the community. Any modification required community discussion and consensus.\n\nSpecific scoring change, rationale, and community vote results: Unknown (approximately January 2024).",
+      "highlights": ["First Scoring Adjustment", "Approx. January 2024", "Details Unknown"],
+      "relatedLinks": [],
+      "media": [],
+      "contributors": [],
+      "mediaNeeded": false
+    },
+    {
+      "id": "fractal-irl-governance",
+      "slug": "fractal-irl-governance-session",
+      "era": "live-governance",
+      "year": "2024",
+      "date": "2024-04-03",
+      "title": "First Governance Session During IRL Event",
+      "category": "governance",
+      "importance": "supporting",
+      "seriesId": "zao-fractal-governance",
+      "isSeriesRoot": false,
+      "summary": "First time fractal governance ran during an in-person ZAO event (ZAO-PALOOZA at NFT NYC). Format adaptation details are Unknown.",
+      "fullDescription": "On April 3, 2024, The ZAO ran a governance session during ZAO-PALOOZA at NFT NYC. This marked the first instance of fractal governance operating in an IRL context rather than purely virtual.\n\nAdapting the Respect Game format to a live event introduced new variables: physical space constraints, mixed attention from attendees, and the energy of an in-person gathering. The session tested whether the governance model could function outside its native digital environment.\n\nFormat adaptations, attendance, and outcomes: Unknown.",
+      "highlights": ["First IRL Governance", "ZAO-PALOOZA", "April 3, 2024"],
+      "relatedLinks": [],
+      "media": [],
+      "contributors": [],
+      "mediaNeeded": false
+    },
+    {
       "id": "blockchain-musicians-workshop",
       "slug": "blockchain-matters-musicians",
       "era": "live-governance",
@@ -479,6 +576,63 @@
       "summary": "First time hosting a Twitter Space on X (Twitter), moving from guest to facilitator. Exact topic, guest list, and recording are Unknown.",
       "fullDescription": "By approximately August 2023, Zaal was not just joining Twitter Spaces—he was hosting them. The first hosted Space marked a shift from participant to facilitator, testing formats that would later inform recurring governance, AMA, and education calls.\n\nPlatform: X (Twitter).\n\nExact date, event title, co-hosts, and link to any recording: Unknown (approximately August 5, 2023).",
       "highlights": ["First Hosted Space", "Approx. August 2023", "Platform: X (Twitter)"],
+      "relatedLinks": [],
+      "media": [],
+      "contributors": [],
+      "mediaNeeded": false
+    },
+    {
+      "id": "first-external-community-space",
+      "slug": "first-external-community-space",
+      "era": "live-governance",
+      "year": "2023",
+      "date": "2023-09-01",
+      "title": "First Space with External Community (Approximate)",
+      "category": "community",
+      "importance": "supporting",
+      "seriesId": "live-spaces",
+      "isSeriesRoot": false,
+      "summary": "First Twitter Space co-hosted or cross-promoted with a community outside The ZAO's immediate network. Partner community and topic are Unknown.",
+      "fullDescription": "By approximately September 2023, Zaal began hosting or co-hosting Twitter Spaces that involved communities beyond The ZAO's core membership. This represented a shift from internal coordination calls to cross-community engagement.\n\nThese collaborations introduced The ZAO's governance and creator-economy discussions to new audiences, and brought external perspectives into the ecosystem.\n\nPartner community name, Space topic, and attendance figures: Unknown (approximately September 2023).",
+      "highlights": ["First Cross-Community Space", "Approx. September 2023", "Partner Unknown"],
+      "relatedLinks": [],
+      "media": [],
+      "contributors": [],
+      "mediaNeeded": false
+    },
+    {
+      "id": "first-farcaster-space",
+      "slug": "first-farcaster-native-space",
+      "era": "live-governance",
+      "year": "2024",
+      "date": "2024-03-01",
+      "title": "First Farcaster-Native Space (Approximate)",
+      "category": "community",
+      "importance": "supporting",
+      "seriesId": "live-spaces",
+      "isSeriesRoot": false,
+      "summary": "First live audio session hosted natively on Farcaster rather than Twitter/X. Exact date and format are Approximate.",
+      "fullDescription": "By approximately early 2024, live audio coordination moved beyond Twitter Spaces to include Farcaster-native formats. This marked a shift toward the decentralized social protocol that would become increasingly central to The ZAO's community engagement.\n\nFarcaster's integration with on-chain identity aligned with The ZAO's broader approach to soulbound reputation and verifiable participation.\n\nExact date, Farcaster channel, and attendance: Unknown (approximately March 2024).",
+      "highlights": ["First Farcaster Space", "Approx. March 2024", "Platform Shift"],
+      "relatedLinks": [],
+      "media": [],
+      "contributors": [],
+      "mediaNeeded": false
+    },
+    {
+      "id": "first-recurring-space-format",
+      "slug": "first-recurring-space-format",
+      "era": "live-governance",
+      "year": "2023",
+      "date": "2023-10-01",
+      "title": "First Recurring Space Format Established (Approximate)",
+      "category": "community",
+      "importance": "supporting",
+      "seriesId": "live-spaces",
+      "isSeriesRoot": false,
+      "summary": "First instance of a regularly scheduled Space format (weekly or themed). Exact schedule and topic focus are Unknown.",
+      "fullDescription": "By approximately October 2023, Spaces moved from ad-hoc sessions to a recurring format. This introduced predictability for community members and established a rhythm for governance and ecosystem discussions.\n\nThe shift from one-off calls to scheduled programming represented a formalization of live audio as a coordination tool rather than a promotional channel.\n\nExact schedule (weekly, bi-weekly), topic focus, and duration of the recurring format: Unknown (approximately October 2023).",
+      "highlights": ["First Recurring Format", "Approx. October 2023", "Schedule Unknown"],
       "relatedLinks": [],
       "media": [],
       "contributors": [],
@@ -666,12 +820,46 @@
   "yearMarkers": ["2025", "2024", "2023", "2022", "2020", "2018", "2017", "2016", "2015", "2011"],
   "communityContribution": {
     "enabled": true,
-    "cta": "Missing something? The community is invited to help fill in the gaps.",
-    "rules": {
-      "access": "token-gated",
-      "tokenRequired": "$ZAO",
-      "curation": "manual",
-      "creditContributors": true
-    }
+    "prompt": {
+      "title": "Timeline Contribution Prompt",
+      "body": "This timeline is maintained as an institutional memory ledger. Community members holding $ZAO may propose additions or corrections. All submissions are reviewed manually before inclusion."
+    },
+    "contributionRules": {
+      "title": "Contribution Rules",
+      "items": [
+        "Submissions must reference verifiable sources (on-chain records, public posts, event documentation).",
+        "Dates marked 'Approximate' or 'Unknown' should remain so unless new evidence is provided.",
+        "No promotional language. Descriptions should read as factual records, not endorsements.",
+        "Contributors may not submit entries about themselves without independent corroboration."
+      ]
+    },
+    "correctionsVsAdditions": {
+      "title": "Corrections vs Additions",
+      "corrections": "Corrections fix factual errors in existing entries (wrong dates, misattributed contributors, broken links). Corrections require evidence that contradicts the current record.",
+      "additions": "Additions propose new events not currently documented. Additions require evidence that the event occurred and is relevant to the timeline's scope."
+    },
+    "evidenceStandards": {
+      "title": "Evidence Standards",
+      "accepted": [
+        "On-chain transaction records (Etherscan, Basescan, Solscan, etc.)",
+        "Archived social media posts with timestamps",
+        "Event documentation (Eventbrite, Partiful, Luma confirmations)",
+        "Newsletter or blog posts published at the time of the event",
+        "Video or audio recordings with verifiable dates"
+      ],
+      "notAccepted": [
+        "Unverifiable personal recollection",
+        "Screenshots without source links",
+        "Secondhand accounts without primary source"
+      ]
+    },
+    "contributorCredit": {
+      "title": "Contributor Credit",
+      "body": "Contributors whose submissions are accepted will be credited in the event's 'contributors' field unless they request anonymity. Credit does not imply endorsement or affiliation."
+    },
+    "access": "token-gated",
+    "tokenRequired": "$ZAO",
+    "curation": "manual",
+    "creditContributors": true
   }
 }

@@ -44,6 +44,14 @@
     {
       "source": "/timeline/series/:slug",
       "destination": "/timeline/series/index.html"
+    },
+    {
+      "source": "/timeline/era/:slug",
+      "destination": "/timeline/era/index.html"
+    },
+    {
+      "source": "/timeline/:slug",
+      "destination": "/timeline/index.html"
     }
   ],
   "cleanUrls": true,

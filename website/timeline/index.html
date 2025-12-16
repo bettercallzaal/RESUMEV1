@@ -316,7 +316,10 @@
     <script>
         // Get slug from URL
         const path = window.location.pathname;
-        const slug = path.split('/timeline/')[1]?.replace(/\/$/, '') || null;
+        const rawSlug = path.split('/timeline/')[1]?.replace(/\/$/, '') || null;
+        // Exclude series paths - those are handled by /timeline/series/index.html
+        const slug = (rawSlug && !rawSlug.startsWith('series/') && !rawSlug.startsWith('era/')) ? rawSlug : null;
+        console.log('Timeline event page - path:', path, 'slug:', slug);
         
         // Helper to escape HTML
         function escapeHTML(str) {

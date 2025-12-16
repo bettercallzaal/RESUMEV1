@@ -893,6 +893,7 @@
                             <article class="timeline-card ${isLeft ? 'left' : 'right'} ${event.isCurrent ? 'current' : ''}" 
                                      role="listitem"
                                      data-event-id="${event.id}"
+                                     data-event-slug="${event.slug || ''}"
                                      data-category="${event.category}"
                                      data-era="${event.era || ''}"
                                      tabindex="0"
@@ -957,6 +958,25 @@
                             window.openEventModal(eventData, categories);
                         }
                     };
+
+                    const expandBtn = card.querySelector('.card-expand');
+                    if (expandBtn) {
+                        expandBtn.addEventListener('click', (e) => {
+                            e.preventDefault();
+                            e.stopPropagation();
+
+                            const slug = (card.dataset.eventSlug || '').trim();
+                            console.log('Navigating to:', slug);
+
+                            if (!slug) {
+                                // Fall back to modal if slug is missing for any reason
+                                handleOpen();
+                                return;
+                            }
+
+                            window.location.href = `/timeline/${encodeURIComponent(slug)}`;
+                        });
+                    }
                     
                     card.addEventListener('click', handleOpen);
                     card.addEventListener('keydown', (e) => {
