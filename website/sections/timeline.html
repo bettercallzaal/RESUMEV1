@@ -31,6 +31,23 @@
         </div>
     </div>
     
+    <!-- Search Bar -->
+    <div class="timeline-search" role="search" aria-label="Search timeline events">
+        <div class="search-input-wrapper">
+            <span class="search-icon" aria-hidden="true">🔍</span>
+            <input 
+                type="text" 
+                id="timelineSearch" 
+                class="search-input" 
+                placeholder="Search events, projects, years..." 
+                aria-label="Search timeline"
+                autocomplete="off"
+            >
+            <button class="search-clear" id="searchClear" aria-label="Clear search" style="display: none;">×</button>
+        </div>
+        <div class="search-results-count" id="searchResultsCount" aria-live="polite"></div>
+    </div>
+    
     <!-- Category Filter Bar -->
     <div class="timeline-filters" role="group" aria-label="Filter timeline by category">
         <button class="filter-btn active" data-filter="all" aria-pressed="true">

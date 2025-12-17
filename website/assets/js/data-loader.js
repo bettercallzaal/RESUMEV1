@@ -1002,6 +1002,9 @@
                 if (governanceEl) governanceEl.textContent = data.milestones.governanceWeeks;
             }
 
+            // Initialize search
+            initTimelineSearch(container, data);
+
             debugLog('timing', `RENDER COMPLETE: timeline section (${(performance.now() - startTime).toFixed(2)}ms)`);
             return true;
         } catch (error) {
@@ -1097,6 +1100,134 @@
         }
         
         debugLog('info', `Timeline filter applied: ${filter}`);
+    }
+
+    /**
+     * Apply timeline search
+     */
+    function applyTimelineSearch(query, container) {
+        const timelineEvents = container.querySelector('#timelineEvents');
+        const searchResultsCount = container.querySelector('#searchResultsCount');
+        const searchClear = container.querySelector('#searchClear');
+        
+        if (!timelineEvents) return;
+        
+        const cards = timelineEvents.querySelectorAll('.timeline-card');
+        const eraMarkers = timelineEvents.querySelectorAll('.era-marker');
+        const yearMarkers = timelineEvents.querySelectorAll('.year-marker');
+        
+        const normalizedQuery = query.toLowerCase().trim();
+        
+        // Show/hide clear button
+        if (searchClear) {
+            searchClear.style.display = normalizedQuery ? 'block' : 'none';
+        }
+        
+        // If empty query, show all (respecting current filter)
+        if (!normalizedQuery) {
+            cards.forEach(card => {
+                card.classList.remove('search-hidden');
+            });
+            eraMarkers.forEach(marker => marker.classList.remove('search-hidden'));
+            yearMarkers.forEach(marker => marker.classList.remove('search-hidden'));
+            
+            if (searchResultsCount) {
+                searchResultsCount.textContent = '';
+            }
+            return;
+        }
+        
+        // Search through cards
+        let matchCount = 0;
+        const visiblePerEra = {};
+        
+        cards.forEach(card => {
+            const title = card.querySelector('.card-title')?.textContent?.toLowerCase() || '';
+            const summary = card.querySelector('.card-summary')?.textContent?.toLowerCase() || '';
+            const category = card.querySelector('.card-category')?.textContent?.toLowerCase() || '';
+            const year = card.querySelector('.card-date')?.textContent?.toLowerCase() || '';
+            const tags = Array.from(card.querySelectorAll('.card-tag')).map(t => t.textContent.toLowerCase()).join(' ');
+            
+            const searchText = `${title} ${summary} ${category} ${year} ${tags}`;
+            const matches = searchText.includes(normalizedQuery);
+            
+            if (matches) {
+                card.classList.remove('search-hidden');
+                matchCount++;
+                const era = card.dataset.era;
+                visiblePerEra[era] = (visiblePerEra[era] || 0) + 1;
+            } else {
+                card.classList.add('search-hidden');
+            }
+        });
+        
+        // Show/hide era markers based on search results
+        eraMarkers.forEach(marker => {
+            const eraId = marker.dataset.era;
+            if (visiblePerEra[eraId] > 0) {
+                marker.classList.remove('search-hidden');
+            } else {
+                marker.classList.add('search-hidden');
+            }
+        });
+        
+        // Show/hide year markers based on visible cards
+        yearMarkers.forEach(marker => {
+            let nextSibling = marker.nextElementSibling;
+            let hasVisibleCard = false;
+            
+            while (nextSibling && !nextSibling.classList.contains('year-marker') && !nextSibling.classList.contains('era-marker')) {
+                if (nextSibling.classList.contains('timeline-card') && !nextSibling.classList.contains('search-hidden')) {
+                    hasVisibleCard = true;
+                    break;
+                }
+                nextSibling = nextSibling.nextElementSibling;
+            }
+            
+            if (hasVisibleCard) {
+                marker.classList.remove('search-hidden');
+            } else {
+                marker.classList.add('search-hidden');
+            }
+        });
+        
+        // Update results count
+        if (searchResultsCount) {
+            searchResultsCount.textContent = matchCount === 0 
+                ? 'No events found' 
+                : `${matchCount} event${matchCount === 1 ? '' : 's'} found`;
+        }
+        
+        debugLog('info', `Timeline search: "${query}" → ${matchCount} results`);
+    }
+
+    /**
+     * Initialize timeline search
+     */
+    function initTimelineSearch(container, data) {
+        const searchInput = container.querySelector('#timelineSearch');
+        const searchClear = container.querySelector('#searchClear');
+        
+        if (!searchInput) return;
+        
+        let debounceTimer;
+        
+        searchInput.addEventListener('input', (e) => {
+            clearTimeout(debounceTimer);
+            debounceTimer = setTimeout(() => {
+                applyTimelineSearch(e.target.value, container);
+            }, 200);
+        });
+        
+        if (searchClear) {
+            searchClear.addEventListener('click', () => {
+                searchInput.value = '';
+                applyTimelineSearch('', container);
+                searchInput.focus();
+            });
+        }
+        
+        debugLog('info', 'Timeline search initialized');
     }
 
     /**
