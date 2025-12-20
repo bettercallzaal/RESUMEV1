@@ -3,18 +3,18 @@
   "outputDirectory": "website",
   "installCommand": "echo 'No dependencies to install'",
   "framework": null,
-  "rewrites": [
+  "routes": [
     {
-      "source": "/timeline/series/(.*)",
-      "destination": "/timeline/series/index.html"
+      "src": "/timeline/series/.*",
+      "dest": "/timeline/series/index.html"
     },
     {
-      "source": "/timeline/era/(.*)",
-      "destination": "/timeline/era/index.html"
+      "src": "/timeline/era/.*",
+      "dest": "/timeline/era/index.html"
     },
     {
-      "source": "/timeline/([^/]+)",
-      "destination": "/timeline/index.html"
+      "src": "/timeline/[^/]+$",
+      "dest": "/timeline/index.html"
     }
   ],
   "headers": [
