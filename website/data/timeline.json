@@ -36,11 +36,18 @@
       "eraSummary": "The catalyst arrived during the 2021 GameStop trading halt, which exposed the fragility of centralized financial infrastructure. What began as curiosity about decentralized alternatives led to structured learning through Web3 Academy and participation in Portland's ETH PDX community.\n\nBy late 2022, early experiments began to formalize. The ZAO was named—with Samantha 'Candy' Kinney coining the term—and initial conversations about decentralized coordination for independent artists took shape. These were informal: group chats, shared documents, small governance tests. No tokens, no formal structure. The period was defined by learning through participation rather than building from theory."
     },
     {
-      "id": "early-leadership",
-      "title": "Early Leadership & Coordination",
+      "id": "foundations",
+      "title": "Foundations & Early Formation",
+      "years": "2011–2017",
+      "description": "Service, discipline, and early coordination. The roots before engineering.",
+      "eraSummary": "The earliest documented experiences center on service, discipline, and community stewardship. Mobed training in India (approximately 2011) introduced ritual responsibility within the Zoroastrian tradition. The Eagle Scout rank and Senior Patrol Leader role (2015–2016) required organizing volunteers, managing logistics, and completing a service project with measurable impact.\n\nAt Xaverian High School, leadership of the Card & Board Games Club (2014–2017) provided early experience in community building, event organization, and membership growth. These formative years established patterns—showing up consistently, coordinating people, taking responsibility—that would later transfer to engineering and Web3."
+    },
+    {
+      "id": "early-career",
+      "title": "Early Career & Technical Foundation",
       "years": "2017–2021",
-      "description": "People, logistics, responsibility. The foundation before Web3.",
-      "eraSummary": "Before any engagement with blockchain or decentralized systems, Zaal Panthaki's formative experiences centered on coordination, service, and discipline. Mobed training in India (approximately 2011) introduced ritual responsibility and community stewardship. The Eagle Scout rank and Senior Patrol Leader role (2015–2016) required organizing volunteers, managing logistics, and completing a service project with measurable impact.\n\nAt Rochester Institute of Technology (2018–2022), these patterns continued through fraternity leadership and flag football coordination—roles involving budgets, events, and member relations. The technical foundation came from electrical engineering, which emphasized systems thinking and failure-mode analysis. None of this was Web3, but the underlying skills—getting people aligned, handling logistics, iterating on feedback—would later transfer directly."
+      "description": "Engineering education, internships, and coordination roles. The bridge to Web3.",
+      "eraSummary": "This period bridged foundational experiences with professional technical work. The GDIT/Comtech internship (2017–2020) began via an AFCEA fellowship and continued for three additional summers, providing exposure to GPS integration for NextGen 911 systems and AWS security work.\n\nAt Rochester Institute of Technology (2018–2022), the B.S. in Electrical Engineering provided systems thinking and failure-mode analysis. Fraternity leadership and flag football coordination continued the pattern of managing budgets, events, and member relations. The GameStop trading halt in early 2021 served as the catalyst for Web3 interest, exposing the fragility of centralized financial infrastructure."
     }
   ],
   "events": [
@@ -774,7 +781,7 @@
       "importance": "supporting",
       "summary": "Automation Engineer for aerospace manufacturing. $1.5M robotics project, 7× throughput increase, 20% error reduction.",
       "fullDescription": "PCC Structurals is a division of Precision Castparts Corp, specializing in aerospace metal castings. Zaal worked as an Automation Engineer from 2022 to 2024.\n\nHe led a $1.5 million robotics project that achieved a 7× increase in throughput, and managed capital projects totaling up to $2 million involving FANUC and ABB robotic systems. He also reduced production errors by 20% through PLC (programmable logic controller) programming improvements.\n\nThe work demanded zero-downtime thinking. Aircraft parts require perfection—failure isn't an option. This mindset transferred directly to smart contract development: build systems that don't fail.\n\nPortland's blockchain community was active. Nights and weekends meant meetups, hackathons, Solidity tutorials. The day job funded the Web3 education.\n\nExact employment dates: Unknown (approximately mid-2022 through mid-2024).",
-      "highlights": ["$1.5M Robotics Project", "7× Throughput", "20% Error Reduction", "PDX Blockchain Scene"],
+      "highlights": ["$1.5M Robotics Project", "$2M Capital Projects", "7× Throughput", "20% Error Reduction", "FANUC/ABB Certified"],
       "relatedLinks": [],
       "media": [],
       "contributors": []
@@ -782,7 +789,7 @@
     {
       "id": "theta-chi",
       "slug": "theta-chi-leadership",
-      "era": "early-leadership",
+      "era": "early-career",
       "year": "2020-2022",
       "date": "2020-09-01",
       "title": "Theta Chi Fraternity Leadership",
@@ -799,7 +806,7 @@
     {
       "id": "rit-flag-football",
       "slug": "rit-flag-football",
-      "era": "early-leadership",
+      "era": "early-career",
       "year": "2017-2022",
       "date": "2017-09-01",
       "title": "RIT Flag Football: Events Coordinator",
@@ -816,7 +823,7 @@
     {
       "id": "rit",
       "slug": "rochester-institute-technology",
-      "era": "early-leadership",
+      "era": "early-career",
       "year": "2018-2022",
       "date": "2018-08-01",
       "title": "Rochester Institute of Technology",
@@ -833,7 +840,7 @@
     {
       "id": "mobed-training",
       "slug": "mobed-training-india",
-      "era": "early-leadership",
+      "era": "foundations",
       "year": "2011",
       "date": "2011-07-01",
       "title": "Mobed Training in India",
@@ -850,7 +857,7 @@
     {
       "id": "eagle-scout",
       "slug": "eagle-scout-project",
-      "era": "early-leadership",
+      "era": "foundations",
       "year": "2015-2016",
       "date": "2016-07-15",
       "title": "Eagle Scout Rank & Senior Patrol Leader",
@@ -863,10 +870,87 @@
       "media": [],
       "contributors": [],
       "mediaNeeded": false
+    },
+    {
+      "id": "card-board-games-club",
+      "slug": "card-board-games-club-president",
+      "era": "foundations",
+      "year": "2014-2017",
+      "date": "2014-09-01",
+      "title": "Card & Board Games Club — President",
+      "location": "Xaverian High School",
+      "category": "community",
+      "importance": "supporting",
+      "summary": "President of the Card & Board Games Club at Xaverian High School (2014–2017). Weekly meetings, organized tournaments, community outreach, membership growth.",
+      "fullDescription": "At Xaverian High School, Zaal served as President of the Card & Board Games Club from 2014 to 2017. The role involved organizing weekly meetings, coordinating tournaments, conducting community outreach, and growing club membership.\n\nThis was early practice in community building: creating consistent programming, managing logistics, and fostering an environment where people wanted to participate. The skills—showing up regularly, coordinating events, growing a group—would later transfer directly to Web3 community work.\n\nExact membership numbers, tournament formats, and specific outreach activities: Unknown.",
+      "highlights": ["President 2014–2017", "Weekly Meetings", "Tournament Organization", "Membership Growth"],
+      "relatedLinks": [],
+      "media": [],
+      "contributors": [],
+      "mediaNeeded": false
+    },
+    {
+      "id": "gdit-comtech-internship",
+      "slug": "gdit-comtech-internship",
+      "era": "early-career",
+      "year": "2017-2020",
+      "date": "2017-06-01",
+      "title": "GDIT / Comtech Internship",
+      "location": "Westwood, MA",
+      "category": "career",
+      "importance": "supporting",
+      "summary": "Senior Technical Intern (2017–2020). GPS integration for NextGen 911 systems. AWS firewall security improvements (25%). Began via AFCEA fellowship.",
+      "fullDescription": "Zaal worked as a Senior Technical Intern at GDIT/Comtech in Westwood, MA from 2017 to 2020. The internship began via an AFCEA fellowship—a self-initiated opportunity—and continued for three additional summers.\n\nResponsibilities included GPS integration work for NextGen 911 emergency response systems and AWS firewall security improvements that achieved a 25% enhancement in security posture.\n\nThe internship spanned both pre-college and concurrent-with-RIT periods, providing early exposure to mission-critical systems and enterprise security practices. This experience established patterns of working on systems where reliability matters.\n\nExact project names, team size, and detailed technical scope: Unknown.",
+      "highlights": ["AFCEA Fellowship", "NextGen 911 GPS Integration", "25% AWS Security Improvement", "3+ Summers"],
+      "relatedLinks": [],
+      "media": [],
+      "contributors": [],
+      "mediaNeeded": false
+    },
+    {
+      "id": "certifications-training",
+      "slug": "certifications-and-training",
+      "era": "early-career",
+      "year": "2022-2024",
+      "date": "2022-01-01",
+      "title": "Certifications & Training",
+      "category": "learning",
+      "importance": "optional",
+      "summary": "Professional certifications including Lean Six Sigma Yellow Belt, FANUC Robotics, ABB Robotics, CPR, and Ski Patrol. Dates for some certifications are Approximate or Unknown.",
+      "fullDescription": "Throughout the engineering career, Zaal completed several professional certifications and training programs:\n\n• Lean Six Sigma Yellow Belt — approximately 2022\n• FANUC Robotics Training — 2023\n• ABB Robotics Training — 2024\n• CPR Training — year Unknown\n• Ski Patrol Training — year Unknown\n\nThese certifications supported the automation engineering work at PCC Structurals and Jackson Laboratory. The robotics certifications (FANUC, ABB) directly enabled the $1.5M robotics project and capital equipment management.\n\nThis is a non-exhaustive list. Additional certifications may be added as records are verified.",
+      "highlights": ["Lean Six Sigma Yellow Belt", "FANUC Robotics", "ABB Robotics", "CPR", "Ski Patrol"],
+      "relatedLinks": [],
+      "media": [],
+      "contributors": [],
+      "mediaNeeded": false
+    },
+    {
+      "id": "collaborations-series",
+      "slug": "collaborations-and-partnerships",
+      "era": "live-governance",
+      "year": "2023-2024",
+      "date": "2023-01-01",
+      "title": "Collaborations & Partnerships",
+      "category": "community",
+      "importance": "supporting",
+      "seriesId": "collaborations",
+      "isSeriesRoot": true,
+      "seriesType": "collaborations",
+      "seriesPage": "/timeline/series/collaborations",
+      "summary": "Cross-community collaborations with DAOs, music collectives, and Web3 ecosystems. 50+ communities engaged. Individual partnerships documented as child events.",
+      "fullDescription": "Throughout 2023 and 2024, The ZAO and related projects engaged with 50+ external communities. Collaborations ranged from co-hosted Twitter Spaces to joint governance experiments to event partnerships.\n\nThis series serves as an aggregation point for partnership activity. Individual collaborations may be documented as child events as records are verified.\n\nPartner communities include DAOs, music collectives, NFT projects, and Web3 infrastructure teams. Specific partner names are referenced inline within relevant events rather than as standalone entries.\n\nExact list of all partner communities, collaboration dates, and outcomes: Unknown (ongoing documentation).",
+      "highlights": ["50+ Communities", "Cross-Ecosystem", "Governance Partnerships", "Event Collaborations"],
+      "relatedLinks": [],
+      "media": [],
+      "contributors": [],
+      "mediaNeeded": false
     }
   ],
   "milestones": {
     "communities": "50+",
+    "festivalAttendees": "1,000+",
+    "governanceParticipants": "100+",
+    "weeklyActiveGovernance": "10–20",
     "volume": "$50K+ (unverified)",
     "exploits": "0",
     "governanceWeeks": "77+",
@@ -874,7 +958,7 @@
     "podcastEpisodes": "19",
     "newsletterSubscribers": "500+"
   },
-  "yearMarkers": ["2025", "2024", "2023", "2022", "2020", "2018", "2017", "2016", "2015", "2011"],
+  "yearMarkers": ["2025", "2024", "2023", "2022", "2020", "2018", "2017", "2016", "2015", "2014", "2011"],
   "communityContribution": {
     "enabled": true,
     "prompt": {
