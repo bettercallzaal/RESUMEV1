@@ -3,57 +3,33 @@
   "outputDirectory": "website",
   "installCommand": "echo 'No dependencies to install'",
   "framework": null,
-  "routes": [
-    {
-      "src": "/timeline/series/.*",
-      "dest": "/timeline/series/index.html"
-    },
-    {
-      "src": "/timeline/era/.*",
-      "dest": "/timeline/era/index.html"
-    },
-    {
-      "src": "/timeline/[^/]+$",
-      "dest": "/timeline/index.html"
-    }
+  "rewrites": [
+    { "source": "/timeline/series/:slug", "destination": "/timeline/series/index.html" },
+    { "source": "/timeline/era/:slug", "destination": "/timeline/era/index.html" },
+    { "source": "/timeline/:slug", "destination": "/timeline/index.html" }
   ],
   "headers": [
     {
       "source": "/data/(.*)",
       "headers": [
-        {
-          "key": "Content-Type",
-          "value": "application/json"
-        },
-        {
-          "key": "Access-Control-Allow-Origin",
-          "value": "*"
-        },
-        {
-          "key": "Cache-Control",
-          "value": "no-cache, no-store, must-revalidate"
-        }
+        { "key": "Content-Type", "value": "application/json" },
+        { "key": "Access-Control-Allow-Origin", "value": "*" },
+        { "key": "Cache-Control", "value": "no-cache, no-store, must-revalidate" }
       ]
     },
     {
       "source": "/sections/(.*)",
       "headers": [
-        {
-          "key": "Cache-Control",
-          "value": "public, max-age=3600"
-        }
+        { "key": "Cache-Control", "value": "public, max-age=3600" }
       ]
     },
     {
       "source": "/assets/(.*)",
       "headers": [
-        {
-          "key": "Cache-Control",
-          "value": "public, max-age=31536000, immutable"
-        }
+        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
       ]
     }
   ],
-  "cleanUrls": true,
+  "cleanUrls": false,
   "trailingSlash": false
 }
