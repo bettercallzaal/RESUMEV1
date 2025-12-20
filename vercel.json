@@ -5,15 +5,15 @@
   "framework": null,
   "rewrites": [
     {
-      "source": "/timeline/series/:slug",
+      "source": "/timeline/series/:slug*",
       "destination": "/timeline/series/index.html"
     },
     {
-      "source": "/timeline/era/:slug",
+      "source": "/timeline/era/:slug*",
       "destination": "/timeline/era/index.html"
     },
     {
-      "source": "/timeline/:slug",
+      "source": "/timeline/:slug*",
       "destination": "/timeline/index.html"
     }
   ],
