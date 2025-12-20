@@ -1,119 +1,137 @@
-# Interactive Portfolio Website
-**Zaal Panthaki - Web3 Engineer**
+# Website Directory
 
-**Live Site:** [Deployed on Vercel]
+This is the deployable website directory for the BetterCallZaal portfolio.
 
-## 🎯 **About This Website**
-
-Interactive portfolio showcasing Web3 engineering expertise through live production systems:
-- **Brand Colors:** #141e27 (Dark Navy) + #e0ddaa (Light Cream/Gold)
-- **Interactive Navigation** - Full-screen menu with smooth transitions
-- **Career Timeline** - Interactive progression from 2017-2026
-- **Live System Integration** - Direct links to all production platforms
-
-## 🚀 **Technical Stack**
-
-- **HTML5** - Semantic, accessible structure
-- **CSS3** - Responsive design with modern features
-- **Vanilla JavaScript** - Performance-optimized interactions
-- **No frameworks** - Fast loading, minimal dependencies
-
-## 🌟 **Key Features**
-
-### **Consultant's Corner Approach**
-- Services-focused sections highlighting capabilities
-- Trusted network of collaborators for full-service delivery
-- Live proof through working systems and smart contracts
-- Dual positioning for both consulting and full-time opportunities
-
-### **Technical Excellence**
-- **Responsive Design** - Works perfectly on all devices
-- **Performance Optimized** - Fast loading times
-- **Accessibility Focused** - WCAG 2.1 AA compliant
-- **SEO Ready** - Proper meta tags and semantic HTML
-
-### **Interactive Elements**
-- Click-to-copy smart contract addresses
-- Smooth scroll animations and hover effects
-- Enhanced UX for project links
-- Analytics-ready for tracking important interactions
-
-## 📊 **Live Systems Showcased**
-
-### **Production Platforms**
-- **[thezao.com](https://thezao.com)** - Multi-platform coordination hub
-- **[wavewarz.com](https://wavewarz.com)** - Live music battle platform
-- **[nexus.thezao.com](https://nexus.thezao.com)** - Community resource aggregation
-- **[ZAO Miniapp](https://server-251104233209764.studio.neynar.com)** - Farcaster integration
-
-### **Smart Contracts (Verifiable)**
-- **WaveWarZ**: `9TUfEHvk5fN5vogtQyrefgNqzKy2Bqb4nWVhSFUg2fYo` (Solana)
-- **$ZAO Respect**: `0x34cE89baA7E4a4B00E17F7E4C0cb97105C216957` (Base)
-
-## 🛠️ **Development**
-
-### **Local Development**
-```bash
-# Serve locally (any static server)
-npx serve website/
-
-# Or use Python
-cd website && python -m http.server 8000
-
-# Or use Node.js
-cd website && npx http-server
-```
-
-### **File Structure**
-```
-website/
-├── index.html          # Main website
-├── style.css           # Responsive styling
-├── script.js           # Interactive features
-└── README.md           # This file
-```
-
-## 🚀 **Deployment**
-
-### **Vercel (Recommended)**
-1. Connect GitHub repository
-2. Set build command: `echo "Static site"`
-3. Set output directory: `website`
-4. Deploy automatically on push
-
-### **Alternative Platforms**
-- **Netlify** - Drag and drop `website/` folder
-- **GitHub Pages** - Enable in repository settings
-- **Cloudflare Pages** - Connect repository
-
-## 📈 **Performance Metrics**
-
-- **Lighthouse Score**: 95+ (Performance, Accessibility, Best Practices, SEO)
-- **Load Time**: <2 seconds on 3G
-- **Mobile Friendly**: 100% responsive
-- **Cross-browser**: Works in all modern browsers
-
-## 🎯 **Business Impact**
-
-### **Consultant Positioning**
-- **Swiss Army Knife Engineer** - Handles diverse Web3 projects
-- **Proven Results** - $50K+ trading volume, 1,000+ users, zero exploits
-- **Network Effect** - Collaborators for anything beyond core expertise
-- **Immediate Availability** - Ready for consulting while job searching
-
-### **Resume Integration**
-- **Live Demonstrations** - Better than traditional resume
-- **Technical Credibility** - Smart contracts and production systems  
-- **Story-Driven** - Industrial automation → Web3 journey
-- **Multiple Paths** - Consulting projects OR full-time roles
-
-## 📞 **Contact Information**
-
-- **Email**: zaalp99@gmail.com
-- **LinkedIn**: [linkedin.com/in/zaalp](https://linkedin.com/in/zaalp/)
-- **GitHub**: [github.com/bettercallzaal](https://github.com/bettercallzaal)
-- **Portfolio**: All systems available for live demonstration
+**Live Site:** https://resumev-1.vercel.app
 
 ---
 
-**Built with modern web standards and performance in mind. Ready to attract both consulting clients and full-time opportunities in the Web3 space.** 🚀
+## Directory Structure
+
+```
+website/
+├── index.html               # Main homepage
+├── style.css                # Legacy styles (kept for compatibility)
+├── script.js                # Legacy scripts (kept for compatibility)
+│
+├── assets/
+│   ├── css/
+│   │   ├── variables.css    # CSS custom properties
+│   │   ├── base.css         # Reset and base styles
+│   │   ├── components.css   # Reusable UI components
+│   │   ├── sections.css     # Section-specific styles
+│   │   ├── navigation.css   # Navigation styles
+│   │   └── responsive.css   # Media queries
+│   │
+│   └── js/
+│       ├── main.js          # Application entry point
+│       ├── navigation.js    # Navigation handling
+│       ├── data-loader.js   # JSON data fetching and rendering
+│       ├── animations.js    # Scroll and transition animations
+│       ├── streaming.js     # Twitch/streaming integration
+│       └── utils.js         # Utility functions
+│
+├── data/
+│   ├── timeline.json        # Timeline data (47 events, 5 eras)
+│   ├── hero.json            # Hero section content
+│   ├── founder.json         # Founder identity content
+│   ├── projects.json        # Projects gallery data
+│   ├── zabal.json           # ZABAL overview content
+│   ├── stream.json          # Streaming hub content
+│   ├── community.json       # Community section content
+│   └── footer.json          # Footer content
+│
+├── sections/
+│   ├── hero-zabal.html      # Hero section template
+│   ├── founder-identity.html # Founder section template
+│   ├── projects-gallery.html # Projects section template
+│   ├── zabal-overview.html  # ZABAL section template
+│   ├── streaming-hub.html   # Streaming section template
+│   └── timeline.html        # Timeline section template
+│
+└── timeline/
+    ├── index.html           # Individual event detail page
+    ├── era/
+    │   └── index.html       # Era detail page
+    └── series/
+        └── index.html       # Series detail page
+```
+
+---
+
+## How It Works
+
+### Data-Driven Architecture
+
+The website uses a **JSON-first architecture**:
+
+1. **HTML templates** in `sections/` define structure
+2. **JSON files** in `data/` provide content
+3. **JavaScript** in `assets/js/` fetches and renders
+
+This separation allows content updates without touching HTML.
+
+### Timeline System
+
+The timeline (`data/timeline.json`) contains:
+- **47 events** spanning 2011–2025
+- **5 eras** grouping events by period
+- **7 categories** for filtering
+- **Milestones** for key metrics
+- **Contribution rules** for community additions
+
+### URL Routing
+
+Timeline detail pages use Vercel rewrites:
+
+| URL | Serves |
+|-----|--------|
+| `/timeline/zabal-development` | `timeline/index.html` |
+| `/timeline/era/foundations` | `timeline/era/index.html` |
+| `/timeline/series/live-spaces` | `timeline/series/index.html` |
+
+The JavaScript on each page reads the URL slug and fetches the corresponding data from `timeline.json`.
+
+---
+
+## Local Development
+
+```bash
+# From this directory
+npx serve .
+
+# Or Python
+python -m http.server 8000
+```
+
+**Note:** Timeline detail pages (`/timeline/:slug`) won't work locally without URL rewriting. Test on Vercel or use the homepage timeline section.
+
+---
+
+## Editing Content
+
+### To update timeline events:
+Edit `data/timeline.json`
+
+### To update homepage sections:
+Edit the corresponding JSON file in `data/`
+
+### To change styles:
+Edit files in `assets/css/`
+
+### To modify behavior:
+Edit files in `assets/js/`
+
+---
+
+## Brand Colors
+
+```css
+--navy-900: #141e27;      /* Primary dark background */
+--cream-100: #e0ddaa;     /* Primary light/accent */
+--zabal-primary: #10b981; /* Green accent */
+```
+
+---
+
+See the main [README.md](../README.md) for full documentation.
