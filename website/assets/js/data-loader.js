@@ -861,6 +861,9 @@
                     const eraEvents = eventsByEra[era.id] || [];
                     if (eraEvents.length === 0) return;
                     
+                    // Sort events by date descending (newest first) within each era
+                    eraEvents.sort((a, b) => new Date(b.date) - new Date(a.date));
+                    
                     // Era header
                     html += `
                         <div class="era-marker" id="era-${era.id}" data-era="${era.id}">
