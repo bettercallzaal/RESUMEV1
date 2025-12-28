@@ -1,77 +1,85 @@
-# BetterCallZaal Portfolio & Timeline v1
+# Zaal Panthaki - Web3 Timeline & Portfolio
 
-**Zaal Panthaki — Creator Economy Architect | Web3 Builder | Automation Engineer**
+**Creator Economy Architect | Web3 Builder | Governance Innovator**
 
 [![Live Website](https://img.shields.io/badge/Website-Live-brightgreen)](https://resumev-1.vercel.app)
 [![Timeline Events](https://img.shields.io/badge/Timeline-47%20Events-blue)](https://resumev-1.vercel.app/#timeline)
+[![Communities](https://img.shields.io/badge/Communities-63%2B-purple)](https://resumev-1.vercel.app)
 [![Zero Exploits](https://img.shields.io/badge/Security-Zero%20Exploits-green)](https://resumev-1.vercel.app)
 
 ---
 
 ## Overview
 
-This repository contains the complete source code for Zaal Panthaki's professional portfolio website, featuring an **institutional timeline** with 47 documented events spanning 2011–2025.
+This repository contains the complete source code for Zaal Panthaki's professional portfolio website, featuring:
+- **47 documented timeline events** spanning 2011–2025
+- **63+ community collaborations** across the Web3 ecosystem
+- **JSON-driven CMS** for easy content updates
+- **Zero-build static site** optimized for Vercel deployment
 
 **Live Site:** https://resumev-1.vercel.app
+
+**Quick Links:**
+- [Content Editing Guide](#content-editing-guide) - How to update website content
+- [Local Development](#local-development) - Run the site locally
+- [Deployment](#vercel-deployment) - Deploy to Vercel
+- [Timeline System](#timeline-system) - Understanding the timeline structure
+- [Collaborations Ledger](#collaborations-ledger) - Community relationships
 
 ---
 
 ## Repository Structure
 
 ```
-BCZResume/
-├── README.md                    # This file
-├── vercel.json                  # Vercel deployment configuration
-├── PROJECT_STATUS_AND_GAPS.md   # Project status tracking
-├── WEBSITE_CONTENT_GUIDE.md     # Content guidelines
-├── WEBSITE_MASTER_CONTENT.md    # Master content reference
+zaaltimelinev1.1/
+├── README.md                           # This file - main documentation
+├── CONTENT_EDITING_GUIDE.md            # How to update website content
+├── COLLABORATIONS_QUESTIONNAIRE.md     # Community data collection form
+├── vercel.json                         # Vercel deployment configuration
 │
-└── website/                     # Deployable website (Vercel output directory)
-    ├── index.html               # Main homepage
-    ├── style.css                # Legacy styles
-    ├── script.js                # Legacy scripts
+└── website/                            # Deployable website (Vercel output directory)
+    ├── index.html                      # Main homepage
+    │
+    ├── data/                           # JSON content files (EDIT THESE)
+    │   ├── timeline.json               # 47 events, 5 eras, milestones
+    │   ├── collaborations.json         # 63+ community relationships
+    │   ├── hero.json                   # Hero section content
+    │   ├── founder.json                # Founder identity & journey
+    │   ├── projects.json               # Project cards & metrics
+    │   ├── zabal.json                  # ZABAL overview & roadmap
+    │   ├── stream.json                 # Streaming hub content
+    │   ├── community.json              # Community stats
+    │   └── footer.json                 # Footer links & contact
     │
     ├── assets/
-    │   ├── css/
-    │   │   ├── variables.css    # CSS custom properties (colors, spacing)
-    │   │   ├── base.css         # Reset and base styles
-    │   │   ├── components.css   # Reusable UI components
-    │   │   ├── sections.css     # Section-specific styles
-    │   │   ├── navigation.css   # Navigation styles
-    │   │   └── responsive.css   # Media queries
+    │   ├── css/                        # Modular stylesheets
+    │   │   ├── variables.css           # Colors, spacing, fonts
+    │   │   ├── base.css                # Reset & base styles
+    │   │   ├── components.css          # Reusable UI components
+    │   │   ├── sections.css            # Section-specific styles
+    │   │   ├── navigation.css          # Navigation styles
+    │   │   └── responsive.css          # Media queries
     │   │
-    │   └── js/
-    │       ├── main.js          # Application entry point
-    │       ├── navigation.js    # Navigation handling
-    │       ├── data-loader.js   # JSON data fetching and rendering
-    │       ├── animations.js    # Scroll and transition animations
-    │       ├── streaming.js     # Twitch/streaming integration
-    │       └── utils.js         # Utility functions
+    │   └── js/                         # JavaScript modules
+    │       ├── main.js                 # Application entry point
+    │       ├── navigation.js           # Navigation handling
+    │       ├── data-loader.js          # JSON data fetching & rendering
+    │       ├── animations.js           # Scroll & transition animations
+    │       ├── streaming.js            # Twitch integration
+    │       └── utils.js                # Utility functions
     │
-    ├── data/
-    │   ├── timeline.json        # Timeline data (47 events, 5 eras)
-    │   ├── hero.json            # Hero section content
-    │   ├── founder.json         # Founder identity content
-    │   ├── projects.json        # Projects gallery data
-    │   ├── zabal.json           # ZABAL overview content
-    │   ├── stream.json          # Streaming hub content
-    │   ├── community.json       # Community section content
-    │   └── footer.json          # Footer content
+    ├── sections/                       # HTML section templates
+    │   ├── hero-zabal.html
+    │   ├── founder-identity.html
+    │   ├── projects-gallery.html
+    │   ├── zabal-overview.html
+    │   ├── streaming-hub.html
+    │   └── timeline.html
     │
-    ├── sections/
-    │   ├── hero-zabal.html      # Hero section template
-    │   ├── founder-identity.html # Founder section template
-    │   ├── projects-gallery.html # Projects section template
-    │   ├── zabal-overview.html  # ZABAL section template
-    │   ├── streaming-hub.html   # Streaming section template
-    │   └── timeline.html        # Timeline section template
-    │
-    └── timeline/
-        ├── index.html           # Individual event detail page
-        ├── era/
-        │   └── index.html       # Era detail page
-        └── series/
-            └── index.html       # Series detail page
+    └── timeline/                       # Timeline detail pages
+        ├── index.html                  # Event detail page
+        ├── era/index.html              # Era detail page
+        └── series/index.html           # Series detail page
 ```
 
 ---
@@ -225,11 +233,18 @@ python -m http.server 8000
 
 ---
 
-## Data Files
+## Content Editing Guide
+
+**See [CONTENT_EDITING_GUIDE.md](CONTENT_EDITING_GUIDE.md) for detailed instructions.**
+
+All website content is stored in JSON files in `website/data/`. No code changes needed to update content.
+
+### Quick Reference
 
 | File | Purpose |
 |------|---------|
 | `timeline.json` | 47 events, 5 eras, milestones, contribution rules |
+| `collaborations.json` | 63+ community relationships (NEW) |
 | `hero.json` | Hero section headline and CTA |
 | `founder.json` | Founder identity, story arc, authority markers |
 | `projects.json` | Project cards (ZAO, WaveWarZ, ZABAL, etc.) |
@@ -237,6 +252,8 @@ python -m http.server 8000
 | `stream.json` | Twitch streaming hub content |
 | `community.json` | Community stats and engagement |
 | `footer.json` | Footer links and contact info |
+
+**To update content:** Edit the JSON files directly. Changes appear immediately after deployment.
 
 ---
 
@@ -286,6 +303,58 @@ Community members holding $ZAO may propose additions or corrections. See `timeli
 
 ---
 
+## Collaborations Ledger
+
+The `website/data/collaborations.json` file contains structured data for 63+ community collaborations.
+
+### Structure
+- **Categories:** DAO, NFT, Music, Media, Vendor, Protocol, Event, Artist Collective
+- **Relationship Types:** member, partner, collaborator, vendor, supporter, collector, organizer, platform-user
+- **ZABAL Connections:** input, alignment, output, legacy, adjacent
+
+### Adding Collaborations
+
+1. Fill out `COLLABORATIONS_QUESTIONNAIRE.md` with community details
+2. Update `collaborations.json` with the information
+3. Reference collaborations in timeline events by ID
+
+**Example:**
+```json
+{
+  "id": "optimism-fractal",
+  "name": "OP Fractal",
+  "category": ["DAO"],
+  "relationshipType": ["collaborator"],
+  "zabalConnection": "input",
+  "firstInteraction": "2023",
+  "notableCollaborations": ["Cross-DAO governance", "Respect Game design"]
+}
+```
+
+---
+
+## Architecture & Design
+
+### JSON-Driven CMS
+- All content stored in JSON files
+- JavaScript dynamically renders content
+- No build step required
+- Easy content updates without code changes
+
+### Performance Optimizations
+- Modular CSS loaded asynchronously
+- Critical CSS inlined
+- JSON files preloaded
+- Lazy loading for non-critical assets
+
+### Relational Data Model
+- Timeline events reference collaborations by ID
+- Prevents data duplication
+- Scalable as ecosystem grows
+- Maintains single source of truth
+
+---
+
 ## Contact
 
 **Zaal Panthaki (BetterCallZaal)**
@@ -304,4 +373,4 @@ This portfolio is public for reference and inspiration. Please do not copy conte
 
 ---
 
-**Timeline v1 — 47 events | 5 eras | 2011–2025**
+**Timeline v1.1 — 47 events | 5 eras | 63+ collaborations | 2011–2025**

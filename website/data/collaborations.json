@@ -1,0 +1,1393 @@
+{
+  "metadata": {
+    "version": "1.0.0",
+    "lastUpdated": "2025-12-28",
+    "description": "Comprehensive ledger of all community collaborations. V1 ingestion pass using TBA (To Be Added) for incomplete fields. This is a working ledger, not a finished resume.",
+    "totalCommunities": 64,
+    "categories": {
+      "DAO": "Decentralized autonomous organizations and governance communities",
+      "NFT": "NFT projects and collector communities",
+      "Music": "Music-focused communities and artist collectives",
+      "Media": "Podcasts, content creation, and media platforms",
+      "Vendor": "Service providers and technical vendors",
+      "Protocol": "Blockchain protocols and infrastructure",
+      "Event": "Event organizers and festival communities",
+      "Artist Collective": "Creative communities and artist groups"
+    },
+    "relationshipTypes": {
+      "member": "Active community member or participant",
+      "partner": "Formal partnership or collaboration agreement",
+      "collaborator": "Worked together on specific projects or initiatives",
+      "vendor": "Provided or received services",
+      "supporter": "Mutual support without formal collaboration",
+      "collector": "NFT collection or holder",
+      "organizer": "Co-organized events or initiatives",
+      "platform-user": "User of platform or tooling"
+    },
+    "zabalConnectionTypes": {
+      "input": "Community that influenced or contributed to ZABAL development",
+      "alignment": "Shared values or parallel mission",
+      "output": "Community that benefits from or uses ZABAL systems",
+      "legacy": "Historical collaboration that informed current work",
+      "adjacent": "Related but not directly integrated"
+    }
+  },
+  "communities": [
+    {
+      "id": "rose-city-web3",
+      "name": "Rose City Web3",
+      "category": [
+        "DAO"
+      ],
+      "relationshipType": [
+        "TBA"
+      ],
+      "collaborationTypes": [
+        "TBA"
+      ],
+      "firstInteraction": "TBA",
+      "yearsActive": "TBA",
+      "zabalConnection": "adjacent",
+      "notableCollaborations": [
+        "TBA"
+      ],
+      "evidenceLinks": [],
+      "notes": "Details to be filled in via site review"
+    },
+    {
+      "id": "web3-academy",
+      "name": "Web3 Academy / Milk Road",
+      "category": [
+        "Media"
+      ],
+      "relationshipType": [
+        "TBA"
+      ],
+      "collaborationTypes": [
+        "TBA"
+      ],
+      "firstInteraction": "TBA",
+      "yearsActive": "TBA",
+      "zabalConnection": "adjacent",
+      "notableCollaborations": [
+        "TBA"
+      ],
+      "evidenceLinks": [],
+      "notes": "Details to be filled in via site review"
+    },
+    {
+      "id": "live-twitch",
+      "name": "Live Twitch",
+      "category": [
+        "Media"
+      ],
+      "relationshipType": [
+        "platform-user"
+      ],
+      "collaborationTypes": [
+        "TBA"
+      ],
+      "firstInteraction": "TBA",
+      "yearsActive": "TBA",
+      "zabalConnection": "adjacent",
+      "notableCollaborations": [
+        "TBA"
+      ],
+      "evidenceLinks": [],
+      "notes": "Streaming platform for governance and community building"
+    },
+    {
+      "id": "ear-candi",
+      "name": "Ear Candi",
+      "category": [
+        "Music"
+      ],
+      "relationshipType": [
+        "TBA"
+      ],
+      "collaborationTypes": [
+        "TBA"
+      ],
+      "firstInteraction": "TBA",
+      "yearsActive": "TBA",
+      "zabalConnection": "adjacent",
+      "notableCollaborations": [
+        "TBA"
+      ],
+      "evidenceLinks": [],
+      "notes": "Details to be filled in via site review"
+    },
+    {
+      "id": "ohnahji",
+      "name": "Ohnahji",
+      "category": [
+        "Music",
+        "Media"
+      ],
+      "relationshipType": [
+        "TBA"
+      ],
+      "collaborationTypes": [
+        "TBA"
+      ],
+      "firstInteraction": "TBA",
+      "yearsActive": "TBA",
+      "zabalConnection": "adjacent",
+      "notableCollaborations": [
+        "TBA"
+      ],
+      "evidenceLinks": [],
+      "notes": "Details to be filled in via site review"
+    },
+    {
+      "id": "metanin",
+      "name": "Metanin",
+      "category": [
+        "Music"
+      ],
+      "relationshipType": [
+        "TBA"
+      ],
+      "collaborationTypes": [
+        "TBA"
+      ],
+      "firstInteraction": "TBA",
+      "yearsActive": "TBA",
+      "zabalConnection": "adjacent",
+      "notableCollaborations": [
+        "TBA"
+      ],
+      "evidenceLinks": [],
+      "notes": "Details to be filled in via site review"
+    },
+    {
+      "id": "midipunks",
+      "name": "MidiPunks",
+      "category": [
+        "NFT",
+        "Music"
+      ],
+      "relationshipType": [
+        "TBA"
+      ],
+      "collaborationTypes": [
+        "TBA"
+      ],
+      "firstInteraction": "TBA",
+      "yearsActive": "TBA",
+      "zabalConnection": "adjacent",
+      "notableCollaborations": [
+        "TBA"
+      ],
+      "evidenceLinks": [],
+      "notes": "Details to be filled in via site review"
+    },
+    {
+      "id": "fractals",
+      "name": "Fractals",
+      "category": [
+        "DAO"
+      ],
+      "relationshipType": [
+        "TBA"
+      ],
+      "collaborationTypes": [
+        "TBA"
+      ],
+      "firstInteraction": "TBA",
+      "yearsActive": "TBA",
+      "zabalConnection": "adjacent",
+      "notableCollaborations": [
+        "TBA"
+      ],
+      "evidenceLinks": [],
+      "notes": "Fractal governance methodology"
+    },
+    {
+      "id": "community-of-communities",
+      "name": "Community of Communities (COC)",
+      "category": [
+        "DAO"
+      ],
+      "relationshipType": [
+        "TBA"
+      ],
+      "collaborationTypes": [
+        "TBA"
+      ],
+      "firstInteraction": "TBA",
+      "yearsActive": "TBA",
+      "zabalConnection": "adjacent",
+      "notableCollaborations": [
+        "TBA"
+      ],
+      "evidenceLinks": [],
+      "notes": "Details to be filled in via site review"
+    },
+    {
+      "id": "mtc",
+      "name": "MTC",
+      "category": [
+        "Unknown"
+      ],
+      "relationshipType": [
+        "TBA"
+      ],
+      "collaborationTypes": [
+        "TBA"
+      ],
+      "firstInteraction": "TBA",
+      "yearsActive": "TBA",
+      "zabalConnection": "adjacent",
+      "notableCollaborations": [
+        "TBA"
+      ],
+      "evidenceLinks": [],
+      "notes": "Details to be filled in via site review"
+    },
+    {
+      "id": "uvr",
+      "name": "UVR",
+      "category": [
+        "Unknown"
+      ],
+      "relationshipType": [
+        "TBA"
+      ],
+      "collaborationTypes": [
+        "TBA"
+      ],
+      "firstInteraction": "TBA",
+      "yearsActive": "TBA",
+      "zabalConnection": "adjacent",
+      "notableCollaborations": [
+        "TBA"
+      ],
+      "evidenceLinks": [],
+      "notes": "Details to be filled in via site review"
+    },
+    {
+      "id": "eth-pdx",
+      "name": "ETH PDX",
+      "category": [
+        "DAO",
+        "Event"
+      ],
+      "relationshipType": [
+        "TBA"
+      ],
+      "collaborationTypes": [
+        "TBA"
+      ],
+      "firstInteraction": "TBA",
+      "yearsActive": "TBA",
+      "zabalConnection": "adjacent",
+      "notableCollaborations": [
+        "TBA"
+      ],
+      "evidenceLinks": [],
+      "notes": "Portland Ethereum community"
+    },
+    {
+      "id": "big-wave",
+      "name": "BIG WAVE",
+      "category": [
+        "Unknown"
+      ],
+      "relationshipType": [
+        "TBA"
+      ],
+      "collaborationTypes": [
+        "TBA"
+      ],
+      "firstInteraction": "TBA",
+      "yearsActive": "TBA",
+      "zabalConnection": "adjacent",
+      "notableCollaborations": [
+        "TBA"
+      ],
+      "evidenceLinks": [],
+      "notes": "Details to be filled in via site review"
+    },
+    {
+      "id": "eden-fractal",
+      "name": "Eden Fractal",
+      "category": [
+        "DAO"
+      ],
+      "relationshipType": [
+        "TBA"
+      ],
+      "collaborationTypes": [
+        "TBA"
+      ],
+      "firstInteraction": "TBA",
+      "yearsActive": "TBA",
+      "zabalConnection": "adjacent",
+      "notableCollaborations": [
+        "TBA"
+      ],
+      "evidenceLinks": [],
+      "notes": "Fractal governance community"
+    },
+    {
+      "id": "optimism-fractal",
+      "name": "OP Fractal",
+      "category": [
+        "DAO"
+      ],
+      "relationshipType": [
+        "TBA"
+      ],
+      "collaborationTypes": [
+        "TBA"
+      ],
+      "firstInteraction": "TBA",
+      "yearsActive": "TBA",
+      "zabalConnection": "adjacent",
+      "notableCollaborations": [
+        "TBA"
+      ],
+      "evidenceLinks": [],
+      "notes": "Optimism-based fractal governance"
+    },
+    {
+      "id": "defi-space-donkeys",
+      "name": "DeFi Space Donkeys",
+      "category": [
+        "NFT"
+      ],
+      "relationshipType": [
+        "TBA"
+      ],
+      "collaborationTypes": [
+        "TBA"
+      ],
+      "firstInteraction": "TBA",
+      "yearsActive": "TBA",
+      "zabalConnection": "adjacent",
+      "notableCollaborations": [
+        "TBA"
+      ],
+      "evidenceLinks": [],
+      "notes": "Details to be filled in via site review"
+    },
+    {
+      "id": "gnar-father",
+      "name": "Gnar Father",
+      "category": [
+        "NFT"
+      ],
+      "relationshipType": [
+        "TBA"
+      ],
+      "collaborationTypes": [
+        "TBA"
+      ],
+      "firstInteraction": "TBA",
+      "yearsActive": "TBA",
+      "zabalConnection": "adjacent",
+      "notableCollaborations": [
+        "TBA"
+      ],
+      "evidenceLinks": [],
+      "notes": "Details to be filled in via site review"
+    },
+    {
+      "id": "ethereal-forest",
+      "name": "Ethereal Forest",
+      "category": [
+        "NFT"
+      ],
+      "relationshipType": [
+        "TBA"
+      ],
+      "collaborationTypes": [
+        "TBA"
+      ],
+      "firstInteraction": "TBA",
+      "yearsActive": "TBA",
+      "zabalConnection": "adjacent",
+      "notableCollaborations": [
+        "TBA"
+      ],
+      "evidenceLinks": [],
+      "notes": "Details to be filled in via site review"
+    },
+    {
+      "id": "fun-dao",
+      "name": "FUN DAO",
+      "category": [
+        "DAO"
+      ],
+      "relationshipType": [
+        "TBA"
+      ],
+      "collaborationTypes": [
+        "TBA"
+      ],
+      "firstInteraction": "TBA",
+      "yearsActive": "TBA",
+      "zabalConnection": "adjacent",
+      "notableCollaborations": [
+        "TBA"
+      ],
+      "evidenceLinks": [],
+      "notes": "Details to be filled in via site review"
+    },
+    {
+      "id": "respect-game",
+      "name": "Respect Game",
+      "category": [
+        "DAO"
+      ],
+      "relationshipType": [
+        "TBA"
+      ],
+      "collaborationTypes": [
+        "TBA"
+      ],
+      "firstInteraction": "TBA",
+      "yearsActive": "TBA",
+      "zabalConnection": "adjacent",
+      "notableCollaborations": [
+        "TBA"
+      ],
+      "evidenceLinks": [],
+      "notes": "Governance game methodology"
+    },
+    {
+      "id": "goons-gala",
+      "name": "Goons Gala",
+      "category": [
+        "NFT",
+        "Event"
+      ],
+      "relationshipType": [
+        "TBA"
+      ],
+      "collaborationTypes": [
+        "TBA"
+      ],
+      "firstInteraction": "TBA",
+      "yearsActive": "TBA",
+      "zabalConnection": "adjacent",
+      "notableCollaborations": [
+        "TBA"
+      ],
+      "evidenceLinks": [],
+      "notes": "Details to be filled in via site review"
+    },
+    {
+      "id": "open-minds",
+      "name": "Open Minds",
+      "category": [
+        "Unknown"
+      ],
+      "relationshipType": [
+        "TBA"
+      ],
+      "collaborationTypes": [
+        "TBA"
+      ],
+      "firstInteraction": "TBA",
+      "yearsActive": "TBA",
+      "zabalConnection": "adjacent",
+      "notableCollaborations": [
+        "TBA"
+      ],
+      "evidenceLinks": [],
+      "notes": "Details to be filled in via site review"
+    },
+    {
+      "id": "love-story-unicorns",
+      "name": "Love Story Unicorns",
+      "category": [
+        "NFT"
+      ],
+      "relationshipType": [
+        "TBA"
+      ],
+      "collaborationTypes": [
+        "TBA"
+      ],
+      "firstInteraction": "TBA",
+      "yearsActive": "TBA",
+      "zabalConnection": "adjacent",
+      "notableCollaborations": [
+        "TBA"
+      ],
+      "evidenceLinks": [],
+      "notes": "Details to be filled in via site review"
+    },
+    {
+      "id": "raver-realm",
+      "name": "Raver Realm",
+      "category": [
+        "NFT",
+        "Music"
+      ],
+      "relationshipType": [
+        "TBA"
+      ],
+      "collaborationTypes": [
+        "TBA"
+      ],
+      "firstInteraction": "TBA",
+      "yearsActive": "TBA",
+      "zabalConnection": "adjacent",
+      "notableCollaborations": [
+        "TBA"
+      ],
+      "evidenceLinks": [],
+      "notes": "Details to be filled in via site review"
+    },
+    {
+      "id": "pidgeons-of-ny",
+      "name": "Pidgeons of NY",
+      "category": [
+        "NFT"
+      ],
+      "relationshipType": [
+        "TBA"
+      ],
+      "collaborationTypes": [
+        "TBA"
+      ],
+      "firstInteraction": "TBA",
+      "yearsActive": "TBA",
+      "zabalConnection": "adjacent",
+      "notableCollaborations": [
+        "TBA"
+      ],
+      "evidenceLinks": [],
+      "notes": "Details to be filled in via site review"
+    },
+    {
+      "id": "pepe-punks",
+      "name": "Pepe Punks",
+      "category": [
+        "NFT"
+      ],
+      "relationshipType": [
+        "TBA"
+      ],
+      "collaborationTypes": [
+        "TBA"
+      ],
+      "firstInteraction": "TBA",
+      "yearsActive": "TBA",
+      "zabalConnection": "adjacent",
+      "notableCollaborations": [
+        "TBA"
+      ],
+      "evidenceLinks": [],
+      "notes": "Details to be filled in via site review"
+    },
+    {
+      "id": "hangry-animals",
+      "name": "Hangry Animals",
+      "category": [
+        "NFT"
+      ],
+      "relationshipType": [
+        "TBA"
+      ],
+      "collaborationTypes": [
+        "TBA"
+      ],
+      "firstInteraction": "TBA",
+      "yearsActive": "TBA",
+      "zabalConnection": "adjacent",
+      "notableCollaborations": [
+        "TBA"
+      ],
+      "evidenceLinks": [],
+      "notes": "Details to be filled in via site review"
+    },
+    {
+      "id": "digi-jointz",
+      "name": "Digi Jointz",
+      "category": [
+        "Music",
+        "NFT"
+      ],
+      "relationshipType": [
+        "TBA"
+      ],
+      "collaborationTypes": [
+        "TBA"
+      ],
+      "firstInteraction": "TBA",
+      "yearsActive": "TBA",
+      "zabalConnection": "adjacent",
+      "notableCollaborations": [
+        "TBA"
+      ],
+      "evidenceLinks": [],
+      "notes": "Details to be filled in via site review"
+    },
+    {
+      "id": "dao-playbook",
+      "name": "The DAO Playbook",
+      "category": [
+        "DAO",
+        "Media"
+      ],
+      "relationshipType": [
+        "TBA"
+      ],
+      "collaborationTypes": [
+        "TBA"
+      ],
+      "firstInteraction": "TBA",
+      "yearsActive": "TBA",
+      "zabalConnection": "adjacent",
+      "notableCollaborations": [
+        "TBA"
+      ],
+      "evidenceLinks": [],
+      "notes": "Details to be filled in via site review"
+    },
+    {
+      "id": "dao-spring-daocember",
+      "name": "DAO Spring / DAOCember",
+      "category": [
+        "DAO",
+        "Event"
+      ],
+      "relationshipType": [
+        "TBA"
+      ],
+      "collaborationTypes": [
+        "TBA"
+      ],
+      "firstInteraction": "TBA",
+      "yearsActive": "TBA",
+      "zabalConnection": "adjacent",
+      "notableCollaborations": [
+        "TBA"
+      ],
+      "evidenceLinks": [],
+      "notes": "Details to be filled in via site review"
+    },
+    {
+      "id": "farmacy-fantoms",
+      "name": "Farmacy Fantoms",
+      "category": [
+        "NFT"
+      ],
+      "relationshipType": [
+        "TBA"
+      ],
+      "collaborationTypes": [
+        "TBA"
+      ],
+      "firstInteraction": "TBA",
+      "yearsActive": "TBA",
+      "zabalConnection": "adjacent",
+      "notableCollaborations": [
+        "TBA"
+      ],
+      "evidenceLinks": [],
+      "notes": "Details to be filled in via site review"
+    },
+    {
+      "id": "long-lost",
+      "name": "Long Lost",
+      "category": [
+        "Unknown"
+      ],
+      "relationshipType": [
+        "TBA"
+      ],
+      "collaborationTypes": [
+        "TBA"
+      ],
+      "firstInteraction": "TBA",
+      "yearsActive": "TBA",
+      "zabalConnection": "adjacent",
+      "notableCollaborations": [
+        "TBA"
+      ],
+      "evidenceLinks": [],
+      "notes": "Details to be filled in via site review"
+    },
+    {
+      "id": "nftlui",
+      "name": "NFTLUI",
+      "category": [
+        "NFT"
+      ],
+      "relationshipType": [
+        "TBA"
+      ],
+      "collaborationTypes": [
+        "TBA"
+      ],
+      "firstInteraction": "TBA",
+      "yearsActive": "TBA",
+      "zabalConnection": "adjacent",
+      "notableCollaborations": [
+        "TBA"
+      ],
+      "evidenceLinks": [],
+      "notes": "Details to be filled in via site review"
+    },
+    {
+      "id": "king-fishers-media",
+      "name": "King Fishers Media",
+      "category": [
+        "Media"
+      ],
+      "relationshipType": [
+        "TBA"
+      ],
+      "collaborationTypes": [
+        "TBA"
+      ],
+      "firstInteraction": "TBA",
+      "yearsActive": "TBA",
+      "zabalConnection": "adjacent",
+      "notableCollaborations": [
+        "TBA"
+      ],
+      "evidenceLinks": [],
+      "notes": "Details to be filled in via site review"
+    },
+    {
+      "id": "feline-fiendz",
+      "name": "Feline Fiendz",
+      "category": [
+        "NFT"
+      ],
+      "relationshipType": [
+        "TBA"
+      ],
+      "collaborationTypes": [
+        "TBA"
+      ],
+      "firstInteraction": "TBA",
+      "yearsActive": "TBA",
+      "zabalConnection": "adjacent",
+      "notableCollaborations": [
+        "TBA"
+      ],
+      "evidenceLinks": [],
+      "notes": "Details to be filled in via site review"
+    },
+    {
+      "id": "tiny-vikings",
+      "name": "Tiny Vikings",
+      "category": [
+        "NFT"
+      ],
+      "relationshipType": [
+        "TBA"
+      ],
+      "collaborationTypes": [
+        "TBA"
+      ],
+      "firstInteraction": "TBA",
+      "yearsActive": "TBA",
+      "zabalConnection": "adjacent",
+      "notableCollaborations": [
+        "TBA"
+      ],
+      "evidenceLinks": [],
+      "notes": "Details to be filled in via site review"
+    },
+    {
+      "id": "npc-labs",
+      "name": "NPC Labs",
+      "category": [
+        "NFT"
+      ],
+      "relationshipType": [
+        "TBA"
+      ],
+      "collaborationTypes": [
+        "TBA"
+      ],
+      "firstInteraction": "TBA",
+      "yearsActive": "TBA",
+      "zabalConnection": "adjacent",
+      "notableCollaborations": [
+        "TBA"
+      ],
+      "evidenceLinks": [],
+      "notes": "Details to be filled in via site review"
+    },
+    {
+      "id": "ugly-duck-society",
+      "name": "Ugly Duck Society",
+      "category": [
+        "NFT"
+      ],
+      "relationshipType": [
+        "TBA"
+      ],
+      "collaborationTypes": [
+        "TBA"
+      ],
+      "firstInteraction": "TBA",
+      "yearsActive": "TBA",
+      "zabalConnection": "adjacent",
+      "notableCollaborations": [
+        "TBA"
+      ],
+      "evidenceLinks": [],
+      "notes": "Details to be filled in via site review"
+    },
+    {
+      "id": "scrappy-meals",
+      "name": "Scrappy Meals",
+      "category": [
+        "NFT"
+      ],
+      "relationshipType": [
+        "TBA"
+      ],
+      "collaborationTypes": [
+        "TBA"
+      ],
+      "firstInteraction": "TBA",
+      "yearsActive": "TBA",
+      "zabalConnection": "adjacent",
+      "notableCollaborations": [
+        "TBA"
+      ],
+      "evidenceLinks": [],
+      "notes": "Details to be filled in via site review"
+    },
+    {
+      "id": "vault",
+      "name": "Vault",
+      "category": [
+        "Unknown"
+      ],
+      "relationshipType": [
+        "TBA"
+      ],
+      "collaborationTypes": [
+        "TBA"
+      ],
+      "firstInteraction": "TBA",
+      "yearsActive": "TBA",
+      "zabalConnection": "adjacent",
+      "notableCollaborations": [
+        "TBA"
+      ],
+      "evidenceLinks": [],
+      "notes": "Details to be filled in via site review"
+    },
+    {
+      "id": "klutch-kid",
+      "name": "The Klutch Kid",
+      "category": [
+        "Music"
+      ],
+      "relationshipType": [
+        "TBA"
+      ],
+      "collaborationTypes": [
+        "TBA"
+      ],
+      "firstInteraction": "TBA",
+      "yearsActive": "TBA",
+      "zabalConnection": "adjacent",
+      "notableCollaborations": [
+        "TBA"
+      ],
+      "evidenceLinks": [],
+      "notes": "Details to be filled in via site review"
+    },
+    {
+      "id": "meta-npc-labs",
+      "name": "Meta NPC Labs",
+      "category": [
+        "NFT"
+      ],
+      "relationshipType": [
+        "TBA"
+      ],
+      "collaborationTypes": [
+        "TBA"
+      ],
+      "firstInteraction": "TBA",
+      "yearsActive": "TBA",
+      "zabalConnection": "adjacent",
+      "notableCollaborations": [
+        "TBA"
+      ],
+      "evidenceLinks": [],
+      "notes": "Details to be filled in via site review"
+    },
+    {
+      "id": "attabotty",
+      "name": "Attabotty",
+      "category": [
+        "Unknown"
+      ],
+      "relationshipType": [
+        "TBA"
+      ],
+      "collaborationTypes": [
+        "TBA"
+      ],
+      "firstInteraction": "TBA",
+      "yearsActive": "TBA",
+      "zabalConnection": "adjacent",
+      "notableCollaborations": [
+        "TBA"
+      ],
+      "evidenceLinks": [],
+      "notes": "Details to be filled in via site review"
+    },
+    {
+      "id": "hats-protocol",
+      "name": "Hats Protocol",
+      "category": [
+        "Protocol"
+      ],
+      "relationshipType": [
+        "TBA"
+      ],
+      "collaborationTypes": [
+        "TBA"
+      ],
+      "firstInteraction": "TBA",
+      "yearsActive": "TBA",
+      "zabalConnection": "adjacent",
+      "notableCollaborations": [
+        "TBA"
+      ],
+      "evidenceLinks": [],
+      "notes": "On-chain roles and permissions protocol"
+    },
+    {
+      "id": "croc-club",
+      "name": "Croc Club",
+      "category": [
+        "NFT"
+      ],
+      "relationshipType": [
+        "TBA"
+      ],
+      "collaborationTypes": [
+        "TBA"
+      ],
+      "firstInteraction": "TBA",
+      "yearsActive": "TBA",
+      "zabalConnection": "adjacent",
+      "notableCollaborations": [
+        "TBA"
+      ],
+      "evidenceLinks": [],
+      "notes": "Details to be filled in via site review"
+    },
+    {
+      "id": "miro",
+      "name": "Miro",
+      "category": [
+        "Vendor"
+      ],
+      "relationshipType": [
+        "platform-user"
+      ],
+      "collaborationTypes": [
+        "TBA"
+      ],
+      "firstInteraction": "TBA",
+      "yearsActive": "TBA",
+      "zabalConnection": "adjacent",
+      "notableCollaborations": [
+        "TBA"
+      ],
+      "evidenceLinks": [],
+      "notes": "Collaboration and whiteboarding platform"
+    },
+    {
+      "id": "polygon-elijah-anthropoids",
+      "name": "Polygon Elijah / AnthroPoids",
+      "category": [
+        "NFT"
+      ],
+      "relationshipType": [
+        "TBA"
+      ],
+      "collaborationTypes": [
+        "TBA"
+      ],
+      "firstInteraction": "TBA",
+      "yearsActive": "TBA",
+      "zabalConnection": "adjacent",
+      "notableCollaborations": [
+        "TBA"
+      ],
+      "evidenceLinks": [],
+      "notes": "Details to be filled in via site review"
+    },
+    {
+      "id": "boston-dao",
+      "name": "Boston DAO",
+      "category": [
+        "DAO"
+      ],
+      "relationshipType": [
+        "TBA"
+      ],
+      "collaborationTypes": [
+        "TBA"
+      ],
+      "firstInteraction": "TBA",
+      "yearsActive": "TBA",
+      "zabalConnection": "adjacent",
+      "notableCollaborations": [
+        "TBA"
+      ],
+      "evidenceLinks": [],
+      "notes": "Details to be filled in via site review"
+    },
+    {
+      "id": "eliances",
+      "name": "Eliances",
+      "category": [
+        "Unknown"
+      ],
+      "relationshipType": [
+        "TBA"
+      ],
+      "collaborationTypes": [
+        "TBA"
+      ],
+      "firstInteraction": "TBA",
+      "yearsActive": "TBA",
+      "zabalConnection": "adjacent",
+      "notableCollaborations": [
+        "TBA"
+      ],
+      "evidenceLinks": [],
+      "notes": "Details to be filled in via site review"
+    },
+    {
+      "id": "lets-grow-dao",
+      "name": "Let's Grow DAO",
+      "category": [
+        "DAO"
+      ],
+      "relationshipType": [
+        "TBA"
+      ],
+      "collaborationTypes": [
+        "TBA"
+      ],
+      "firstInteraction": "TBA",
+      "yearsActive": "TBA",
+      "zabalConnection": "adjacent",
+      "notableCollaborations": [
+        "TBA"
+      ],
+      "evidenceLinks": [],
+      "notes": "Details to be filled in via site review"
+    },
+    {
+      "id": "dao-acc",
+      "name": "DAO ACC",
+      "category": [
+        "DAO"
+      ],
+      "relationshipType": [
+        "TBA"
+      ],
+      "collaborationTypes": [
+        "TBA"
+      ],
+      "firstInteraction": "TBA",
+      "yearsActive": "TBA",
+      "zabalConnection": "adjacent",
+      "notableCollaborations": [
+        "TBA"
+      ],
+      "evidenceLinks": [],
+      "notes": "Details to be filled in via site review"
+    },
+    {
+      "id": "nouns-ecosystem",
+      "name": "Nouns Ecosystem",
+      "category": [
+        "DAO",
+        "NFT"
+      ],
+      "relationshipType": [
+        "TBA"
+      ],
+      "collaborationTypes": [
+        "TBA"
+      ],
+      "firstInteraction": "TBA",
+      "yearsActive": "TBA",
+      "zabalConnection": "adjacent",
+      "notableCollaborations": [
+        "TBA"
+      ],
+      "evidenceLinks": [],
+      "notes": "Details to be filled in via site review"
+    },
+    {
+      "id": "momentify",
+      "name": "Momentify",
+      "category": [
+        "Vendor"
+      ],
+      "relationshipType": [
+        "TBA"
+      ],
+      "collaborationTypes": [
+        "TBA"
+      ],
+      "firstInteraction": "TBA",
+      "yearsActive": "TBA",
+      "zabalConnection": "adjacent",
+      "notableCollaborations": [
+        "TBA"
+      ],
+      "evidenceLinks": [],
+      "notes": "Details to be filled in via site review"
+    },
+    {
+      "id": "nft-music-hall",
+      "name": "NFT Music Hall",
+      "category": [
+        "Music",
+        "NFT"
+      ],
+      "relationshipType": [
+        "TBA"
+      ],
+      "collaborationTypes": [
+        "TBA"
+      ],
+      "firstInteraction": "TBA",
+      "yearsActive": "TBA",
+      "zabalConnection": "adjacent",
+      "notableCollaborations": [
+        "TBA"
+      ],
+      "evidenceLinks": [],
+      "notes": "Details to be filled in via site review"
+    },
+    {
+      "id": "one-love-dao",
+      "name": "One Love DAO",
+      "category": [
+        "DAO"
+      ],
+      "relationshipType": [
+        "TBA"
+      ],
+      "collaborationTypes": [
+        "TBA"
+      ],
+      "firstInteraction": "TBA",
+      "yearsActive": "TBA",
+      "zabalConnection": "adjacent",
+      "notableCollaborations": [
+        "TBA"
+      ],
+      "evidenceLinks": [],
+      "notes": "Details to be filled in via site review"
+    },
+    {
+      "id": "the-temple",
+      "name": "The Temple",
+      "category": [
+        "DAO"
+      ],
+      "relationshipType": [
+        "TBA"
+      ],
+      "collaborationTypes": [
+        "TBA"
+      ],
+      "firstInteraction": "TBA",
+      "yearsActive": "TBA",
+      "zabalConnection": "adjacent",
+      "notableCollaborations": [
+        "TBA"
+      ],
+      "evidenceLinks": [],
+      "notes": "Details to be filled in via site review"
+    },
+    {
+      "id": "enteract-services",
+      "name": "ENTERACT Services",
+      "category": [
+        "Vendor"
+      ],
+      "relationshipType": [
+        "TBA"
+      ],
+      "collaborationTypes": [
+        "TBA"
+      ],
+      "firstInteraction": "TBA",
+      "yearsActive": "TBA",
+      "zabalConnection": "adjacent",
+      "notableCollaborations": [
+        "TBA"
+      ],
+      "evidenceLinks": [],
+      "notes": "Details to be filled in via site review"
+    },
+    {
+      "id": "3rd-planet-studios",
+      "name": "3rd Planet Studios",
+      "category": [
+        "Vendor"
+      ],
+      "relationshipType": [
+        "TBA"
+      ],
+      "collaborationTypes": [
+        "TBA"
+      ],
+      "firstInteraction": "TBA",
+      "yearsActive": "TBA",
+      "zabalConnection": "adjacent",
+      "notableCollaborations": [
+        "TBA"
+      ],
+      "evidenceLinks": [],
+      "notes": "Details to be filled in via site review"
+    },
+    {
+      "id": "boston-blockchain-association",
+      "name": "BBA (Boston Blockchain Association)",
+      "category": [
+        "DAO"
+      ],
+      "relationshipType": [
+        "TBA"
+      ],
+      "collaborationTypes": [
+        "TBA"
+      ],
+      "firstInteraction": "TBA",
+      "yearsActive": "TBA",
+      "zabalConnection": "adjacent",
+      "notableCollaborations": [
+        "TBA"
+      ],
+      "evidenceLinks": [],
+      "notes": "Details to be filled in via site review"
+    },
+    {
+      "id": "zao-chella-performers",
+      "name": "ZAO-CHELLA Performers",
+      "category": [
+        "Music",
+        "Event"
+      ],
+      "relationshipType": [
+        "collaborator"
+      ],
+      "collaborationTypes": [
+        "TBA"
+      ],
+      "firstInteraction": "TBA",
+      "yearsActive": "TBA",
+      "zabalConnection": "output",
+      "notableCollaborations": [
+        "TBA"
+      ],
+      "evidenceLinks": [],
+      "notes": "Placeholder for all ZAO-CHELLA festival performers - needs individual breakdown"
+    },
+    {
+      "id": "zao-palooza-performers",
+      "name": "ZAO-PALOOZA Performers",
+      "category": [
+        "Music",
+        "Event"
+      ],
+      "relationshipType": [
+        "collaborator"
+      ],
+      "collaborationTypes": [
+        "TBA"
+      ],
+      "firstInteraction": "TBA",
+      "yearsActive": "TBA",
+      "zabalConnection": "output",
+      "notableCollaborations": [
+        "TBA"
+      ],
+      "evidenceLinks": [],
+      "notes": "Placeholder for all ZAO-PALOOZA festival performers - needs individual breakdown"
+    },
+    {
+      "id": "visual-artists",
+      "name": "Visual Artists",
+      "category": [
+        "Artist Collective"
+      ],
+      "relationshipType": [
+        "collaborator"
+      ],
+      "collaborationTypes": [
+        "TBA"
+      ],
+      "firstInteraction": "TBA",
+      "yearsActive": "TBA",
+      "zabalConnection": "adjacent",
+      "notableCollaborations": [
+        "TBA"
+      ],
+      "evidenceLinks": [],
+      "notes": "Placeholder for visual artists - needs individual breakdown"
+    },
+    {
+      "id": "merch-partners",
+      "name": "Merch Partners",
+      "category": [
+        "Vendor"
+      ],
+      "relationshipType": [
+        "vendor"
+      ],
+      "collaborationTypes": [
+        "TBA"
+      ],
+      "firstInteraction": "TBA",
+      "yearsActive": "TBA",
+      "zabalConnection": "adjacent",
+      "notableCollaborations": [
+        "TBA"
+      ],
+      "evidenceLinks": [],
+      "notes": "Placeholder for merchandise partners - needs individual breakdown"
+    },
+    {
+      "id": "event-vendors",
+      "name": "Event Vendors",
+      "category": [
+        "Vendor"
+      ],
+      "relationshipType": [
+        "vendor"
+      ],
+      "collaborationTypes": [
+        "TBA"
+      ],
+      "firstInteraction": "TBA",
+      "yearsActive": "TBA",
+      "zabalConnection": "adjacent",
+      "notableCollaborations": [
+        "TBA"
+      ],
+      "evidenceLinks": [],
+      "notes": "Placeholder for event vendors - needs individual breakdown"
+    }
+  ]
+}
