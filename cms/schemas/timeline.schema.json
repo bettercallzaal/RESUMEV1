@@ -1,0 +1,205 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://zaaltimeline.com/schemas/timeline.json",
+  "title": "Timeline Content Schema",
+  "description": "Schema for timeline events, eras, and milestones",
+  "type": "object",
+  "required": ["eras", "categories", "events"],
+  "properties": {
+    "sectionHeader": {
+      "type": "object",
+      "properties": {
+        "title": { "type": "string" },
+        "subtitle": { "type": "string" },
+        "description": { "type": "string" }
+      }
+    },
+    "metadata": {
+      "type": "object",
+      "description": "Optional metadata for statistics tracking",
+      "properties": {
+        "totalEvents": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "lastUpdated": {
+          "type": "string",
+          "format": "date"
+        }
+      }
+    },
+    "categories": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "label": { "type": "string" },
+          "color": { "type": "string" },
+          "icon": { "type": "string" }
+        }
+      }
+    },
+    "eras": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "title", "years", "description"],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9-]+$"
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "years": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "eraSummary": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "events": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "slug",
+          "era",
+          "year",
+          "date",
+          "title",
+          "category",
+          "importance",
+          "summary",
+          "fullDescription",
+          "highlights"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9-]+$"
+          },
+          "slug": {
+            "type": "string",
+            "pattern": "^[a-z0-9-]+$"
+          },
+          "era": {
+            "type": "string"
+          },
+          "year": {
+            "type": "string",
+            "pattern": "^\\d{4}(-\\d{4})?$"
+          },
+          "date": {
+            "type": "string",
+            "format": "date"
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "category": {
+            "type": "string",
+            "enum": ["education", "career", "project", "governance", "milestones", "community", "tech", "productions", "learning"],
+            "description": "Event category - use 'milestones' (plural) for milestone events"
+          },
+          "importance": {
+            "type": "string",
+            "enum": ["core", "supporting", "optional", "critical", "major", "standard"],
+            "description": "Event importance. Prefer: 'core' (major milestones), 'supporting' (significant), 'optional' (minor). Legacy values (critical, major, standard) maintained for backward compatibility."
+          },
+          "seriesId": {
+            "type": ["string", "null"]
+          },
+          "isSeriesRoot": {
+            "type": "boolean"
+          },
+          "seriesType": {
+            "type": "string",
+            "description": "Type of series (podcast, governance-sessions, spaces, collaborations)"
+          },
+          "seriesPage": {
+            "type": "string",
+            "description": "URL path to series landing page"
+          },
+          "featured": {
+            "type": "boolean",
+            "description": "Highlight this event on homepage"
+          },
+          "location": {
+            "type": "string",
+            "description": "Physical location for in-person events"
+          },
+          "summary": {
+            "type": "string",
+            "minLength": 1
+          },
+          "fullDescription": {
+            "type": "string",
+            "minLength": 1
+          },
+          "highlights": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "relatedLinks": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["url"],
+              "properties": {
+                "text": {
+                  "type": "string"
+                },
+                "label": {
+                  "type": "string"
+                },
+                "url": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "media": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "type": {
+                  "type": "string",
+                  "enum": ["image", "video", "audio"]
+                },
+                "url": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "caption": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "contributors": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "mediaNeeded": {
+            "type": "boolean"
+          }
+        }
+      }
+    }
+  }
+}

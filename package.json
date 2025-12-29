@@ -1,0 +1,41 @@
+{
+  "name": "zaal-timeline-cms",
+  "version": "1.1.0",
+  "description": "Automated content management system for Zaal Panthaki's Web3 timeline and portfolio",
+  "private": true,
+  "scripts": {
+    "content:validate": "node cms/scripts/validate.js",
+    "content:add-event": "node cms/cli/index.js add-event",
+    "content:add-collab": "node cms/cli/index.js add-collab",
+    "content:stats": "node cms/scripts/generate-stats.js",
+    "content:gaps": "node cms/scripts/generate-gaps.js",
+    "content:check-links": "node cms/scripts/check-links.js",
+    "test": "node cms/tests/run-all.js",
+    "dev": "npx serve website",
+    "deploy": "vercel --prod"
+  },
+  "dependencies": {
+    "ajv": "^8.12.0",
+    "ajv-formats": "^2.1.1",
+    "chalk": "^5.3.0",
+    "commander": "^11.1.0",
+    "inquirer": "^9.2.12",
+    "ora": "^7.0.1"
+  },
+  "devDependencies": {
+    "serve": "^14.2.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "cms",
+    "json",
+    "web3",
+    "portfolio",
+    "timeline",
+    "content-management"
+  ],
+  "author": "Zaal Panthaki",
+  "license": "MIT"
+}

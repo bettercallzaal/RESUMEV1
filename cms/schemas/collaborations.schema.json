@@ -1,0 +1,128 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://zaaltimeline.com/schemas/collaborations.json",
+  "title": "Collaborations Content Schema",
+  "description": "Schema for community collaborations and ecosystem relationships",
+  "type": "object",
+  "required": ["metadata", "communities"],
+  "properties": {
+    "metadata": {
+      "type": "object",
+      "required": ["version", "lastUpdated", "totalCommunities"],
+      "properties": {
+        "version": {
+          "type": "string",
+          "pattern": "^\\d+\\.\\d+\\.\\d+$"
+        },
+        "lastUpdated": {
+          "type": "string",
+          "format": "date"
+        },
+        "description": {
+          "type": "string"
+        },
+        "totalCommunities": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "categories": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          }
+        },
+        "relationshipTypes": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          }
+        },
+        "zabalConnectionTypes": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "communities": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "category",
+          "relationshipType",
+          "collaborationTypes",
+          "firstInteraction",
+          "yearsActive",
+          "zabalConnection",
+          "notableCollaborations",
+          "evidenceLinks",
+          "notes"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9-]+$",
+            "description": "Unique kebab-case identifier"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "category": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": ["DAO", "NFT", "Music", "Media", "Vendor", "Protocol", "Event", "Artist Collective", "Unknown", "TBA"]
+            },
+            "minItems": 1
+          },
+          "relationshipType": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": ["member", "partner", "collaborator", "vendor", "supporter", "collector", "organizer", "platform-user", "TBA"]
+            },
+            "minItems": 1
+          },
+          "collaborationTypes": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "firstInteraction": {
+            "type": "string",
+            "description": "Year or 'TBA'"
+          },
+          "yearsActive": {
+            "type": "string",
+            "description": "Year range or 'TBA'"
+          },
+          "zabalConnection": {
+            "type": "string",
+            "enum": ["input", "alignment", "output", "legacy", "adjacent"]
+          },
+          "notableCollaborations": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "evidenceLinks": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "notes": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

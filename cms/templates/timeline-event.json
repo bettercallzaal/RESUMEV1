@@ -1,0 +1,28 @@
+{
+  "id": "event-id-here",
+  "slug": "event-id-here",
+  "era": "select-era",
+  "year": "YYYY",
+  "date": "YYYY-MM-DD",
+  "title": "Event Title",
+  "category": "education|career|project|governance|milestone|community",
+  "importance": "critical|major|standard|optional",
+  "seriesId": null,
+  "isSeriesRoot": false,
+  "summary": "Brief 1-2 sentence summary of the event.",
+  "fullDescription": "Detailed description with context, impact, and significance. Multiple paragraphs are fine.",
+  "highlights": [
+    "Key Point 1",
+    "Key Point 2",
+    "Key Point 3"
+  ],
+  "relatedLinks": [
+    {
+      "text": "Link Description",
+      "url": "https://example.com"
+    }
+  ],
+  "media": [],
+  "contributors": [],
+  "mediaNeeded": false
+}

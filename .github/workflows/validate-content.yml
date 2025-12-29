@@ -1,0 +1,56 @@
+name: Validate Content
+
+on:
+  pull_request:
+    paths:
+      - 'website/data/**/*.json'
+      - 'cms/schemas/**/*.json'
+  push:
+    branches:
+      - master
+      - main
+    paths:
+      - 'website/data/**/*.json'
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+      
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '18'
+          cache: 'npm'
+      
+      - name: Install dependencies
+        run: npm ci
+      
+      - name: Validate JSON syntax
+        run: |
+          echo "Checking JSON syntax..."
+          for file in website/data/*.json; do
+            echo "Validating $file"
+            node -e "JSON.parse(require('fs').readFileSync('$file', 'utf8'))" || exit 1
+          done
+      
+      - name: Validate against schemas
+        run: npm run content:validate
+      
+      - name: Generate statistics
+        run: npm run content:stats
+      
+      - name: Check for uncommitted changes
+        run: |
+          if [[ -n $(git status --porcelain) ]]; then
+            echo "⚠️  Metadata was auto-updated. Please commit these changes:"
+            git diff
+            exit 1
+          fi
+      
+      - name: Success message
+        if: success()
+        run: echo "✅ All content validation passed!"

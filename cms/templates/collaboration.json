@@ -1,0 +1,13 @@
+{
+  "id": "community-id-here",
+  "name": "Community Name",
+  "category": ["DAO|NFT|Music|Media|Vendor|Protocol|Event|Artist Collective"],
+  "relationshipType": ["member|partner|collaborator|vendor|supporter|collector|organizer|platform-user"],
+  "collaborationTypes": ["TBA"],
+  "firstInteraction": "TBA",
+  "yearsActive": "TBA",
+  "zabalConnection": "input|alignment|output|legacy|adjacent",
+  "notableCollaborations": ["TBA"],
+  "evidenceLinks": [],
+  "notes": "Details to be filled in via site review"
+}
