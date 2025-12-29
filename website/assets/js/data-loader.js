@@ -1414,11 +1414,19 @@
                 const success = streamData ? renderStream(streamData, streamContainer) : false;
                 onSectionLoaded('stream', success);
             }
+
+            const timelineContainer = document.getElementById('timeline');
+            if (timelineContainer && !dataCache.timeline) {
+                debugLog('info', '🔍 Timeline container found in fallback check, fetching data...');
+                const timelineData = await fetchJSON('timeline');
+                const success = timelineData ? renderTimeline(timelineData, timelineContainer) : false;
+                onSectionLoaded('timeline', success);
+            }
         }, 500);
 
-        // Footer and timeline are handled separately or not dynamically loaded
+        // Footer is handled separately (not dynamically loaded)
         onSectionLoaded('footer', true);
-        onSectionLoaded('timeline', true);
+        // Timeline will be loaded by MutationObserver or setTimeout fallback
     }
 
     // Export for external use
