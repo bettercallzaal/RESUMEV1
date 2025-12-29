@@ -1378,6 +1378,18 @@
         // Start observing
         observer.observe(document.body, { childList: true, subtree: true });
 
+        // Listen for sections loaded event from index.html section-loader
+        window.addEventListener('zabal:sections-loaded', async () => {
+            debugLog('info', '📡 Received zabal:sections-loaded event, checking for timeline...');
+            const timelineContainer = document.getElementById('timeline');
+            if (timelineContainer && !dataCache.timeline) {
+                debugLog('info', '🔍 Timeline container found via event listener, fetching data...');
+                const timelineData = await fetchJSON('timeline');
+                const success = timelineData ? renderTimeline(timelineData, timelineContainer) : false;
+                onSectionLoaded('timeline', success);
+            }
+        });
+
         // Also check for sections that might already be loaded
         setTimeout(async () => {
             const heroContainer = document.getElementById('hero');
