@@ -1,7 +1,7 @@
 {
   "metadata": {
     "version": "1.0.0",
-    "lastUpdated": "2025-12-29",
+    "lastUpdated": "2026-01-06",
     "description": "Comprehensive ledger of all community collaborations. V1 ingestion pass using TBA (To Be Added) for incomplete fields. This is a working ledger, not a finished resume.",
     "totalCommunities": 64,
     "categories": {
