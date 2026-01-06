@@ -1314,6 +1314,43 @@
       "media": [],
       "contributors": [],
       "mediaNeeded": false
+    },
+    {
+      "id": "fractal-impact-concert",
+      "slug": "fractal-impact-concert-2024",
+      "era": "live-governance",
+      "year": "2024",
+      "date": "2024-08-07",
+      "title": "Fractal Impact Concert",
+      "category": "productions",
+      "importance": "supporting",
+      "summary": "Cross-fractal collaboration concert featuring Jose Cabrera, Fellenz Music, and DuoDo Musicia. Hosted by Dan Singjoy (Eden Fractal), EzinCrypto (Token Smart), and BettercallZaal (ZAO Fractal).",
+      "fullDescription": "The Fractal Impact Concert brought together three fractal communities—Eden Fractal, Token Smart, and ZAO Fractal—for a collaborative music event on August 7, 2024.\n\nThe concert featured three musicians: Jose Cabrera, Fellenz Music, and DuoDo Musicia. It was co-hosted by Dan Singjoy from Eden Fractal, EzinCrypto from Token Smart, and BettercallZaal from ZAO Fractal, demonstrating cross-community coordination within the broader fractal ecosystem.\n\nThe event was livestreamed from two perspectives: Token Smart's POV and Eden Fractal's POV, allowing both communities to participate and document the collaboration.\n\nThis concert represented an experiment in inter-fractal coordination, testing whether governance communities could collaborate on cultural production beyond their individual ecosystems.",
+      "highlights": [
+        "3 Fractal Communities",
+        "3 Musicians",
+        "Dual Livestream Coverage",
+        "Cross-Community Coordination"
+      ],
+      "relatedLinks": [
+        {
+          "label": "Token Smart POV (YouTube)",
+          "url": "https://www.youtube.com/live/10dVBAkLMcI"
+        },
+        {
+          "label": "Eden Fractal POV (YouTube)",
+          "url": "https://www.youtube.com/live/JieC8aCozVk"
+        }
+      ],
+      "media": [],
+      "contributors": [
+        "Dan Singjoy",
+        "EzinCrypto",
+        "Jose Cabrera",
+        "Fellenz Music",
+        "DuoDo Musicia"
+      ],
+      "mediaNeeded": false
     }
   ],
   "milestones": {
@@ -1386,7 +1423,7 @@
     "creditContributors": true
   },
   "metadata": {
-    "totalEvents": 47,
-    "lastUpdated": "2025-12-29"
+    "totalEvents": 48,
+    "lastUpdated": "2026-01-06"
   }
 }
