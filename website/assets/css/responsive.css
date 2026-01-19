@@ -755,15 +755,7 @@
         justify-content: flex-start;
     }
     
-    .card-connector {
-        width: 48px;
-        flex-shrink: 0;
-    }
-    
-    .connector-dot {
-        width: 16px;
-        height: 16px;
-    }
+    /* Connectors hidden on mobile - handled in main mobile section below */
     
     .year-marker {
         justify-content: flex-start;
