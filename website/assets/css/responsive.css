@@ -847,7 +847,11 @@
     .spine-line,
     .spine-glow,
     .card-connector {
-        display: none;
+        display: none !important;
+    }
+    
+    .connector-dot {
+        display: none !important;
     }
     
     /* Single-column layout - no alternating */
