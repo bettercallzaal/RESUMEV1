@@ -923,40 +923,69 @@
                 
                 // Add click handlers for cards
                 timelineEvents.querySelectorAll('.timeline-card').forEach(card => {
-                    const handleOpen = () => {
-                        const eventId = card.dataset.eventId;
-                        const eventData = data.events.find(e => e.id === eventId);
-                        if (eventData && window.openEventModal) {
-                            window.openEventModal(eventData, categories);
-                        }
-                    };
-
+                    const cardContent = card.querySelector('.card-content');
                     const expandBtn = card.querySelector('.card-expand');
+                    
+                    // Mobile: tap to expand/collapse inline
+                    // Desktop: click to navigate to detail page
+                    const isMobile = window.innerWidth <= 768;
+                    
                     if (expandBtn) {
                         expandBtn.addEventListener('click', (e) => {
                             e.preventDefault();
                             e.stopPropagation();
 
-                            const slug = (card.dataset.eventSlug || '').trim();
-                            console.log('Navigating to:', slug);
-
-                            if (!slug) {
-                                // Fall back to modal if slug is missing for any reason
-                                handleOpen();
-                                return;
+                            if (isMobile) {
+                                // Mobile: toggle expanded state
+                                cardContent.classList.toggle('expanded');
+                                
+                                // Update button text
+                                if (cardContent.classList.contains('expanded')) {
+                                    expandBtn.textContent = 'Show less';
+                                } else {
+                                    expandBtn.textContent = 'Read more';
+                                }
+                            } else {
+                                // Desktop: navigate to detail page
+                                const slug = (card.dataset.eventSlug || '').trim();
+                                if (slug) {
+                                    window.location.href = `/timeline/${encodeURIComponent(slug)}`;
+                                } else {
+                                    // Fallback to modal if no slug
+                                    const eventId = card.dataset.eventId;
+                                    const eventData = data.events.find(e => e.id === eventId);
+                                    if (eventData && window.openEventModal) {
+                                        window.openEventModal(eventData, categories);
+                                    }
+                                }
                             }
-
-                            window.location.href = `/timeline/${encodeURIComponent(slug)}`;
                         });
                     }
                     
-                    card.addEventListener('click', handleOpen);
-                    card.addEventListener('keydown', (e) => {
-                        if (e.key === 'Enter' || e.key === ' ') {
-                            e.preventDefault();
-                            handleOpen();
-                        }
-                    });
+                    // Desktop: card click opens detail page
+                    if (!isMobile) {
+                        card.addEventListener('click', (e) => {
+                            // Don't trigger if clicking the expand button
+                            if (e.target.closest('.card-expand')) return;
+                            
+                            const eventId = card.dataset.eventId;
+                            const eventData = data.events.find(e => e.id === eventId);
+                            if (eventData && window.openEventModal) {
+                                window.openEventModal(eventData, categories);
+                            }
+                        });
+                        
+                        card.addEventListener('keydown', (e) => {
+                            if (e.key === 'Enter' || e.key === ' ') {
+                                e.preventDefault();
+                                const eventId = card.dataset.eventId;
+                                const eventData = data.events.find(e => e.id === eventId);
+                                if (eventData && window.openEventModal) {
+                                    window.openEventModal(eventData, categories);
+                                }
+                            }
+                        });
+                    }
                 });
             }
 
