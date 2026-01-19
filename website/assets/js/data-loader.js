@@ -900,11 +900,6 @@
                                     Read more →
                                 </button>
                             </div>
-                            
-                            <!-- Connector to spine -->
-                            <div class="card-connector" aria-hidden="true">
-                                <div class="connector-dot" style="background: ${category.color}"></div>
-                            </div>
                         </article>
                     `;
                 });
