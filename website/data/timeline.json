@@ -327,6 +327,29 @@
       "mediaNeeded": false
     },
     {
+      "id": "zao-governance-meetings-begin",
+      "slug": "zao-governance-meetings-begin",
+      "era": "live-governance",
+      "year": "2024",
+      "date": "2024-01-01",
+      "title": "ZAO Governance Meetings Began",
+      "category": "governance",
+      "importance": "core",
+      "location": "Online",
+      "featured": true,
+      "summary": "Began recurring ZAO governance meetings focused on discussion-based coordination and decentralized decision-making.",
+      "fullDescription": "ZAO governance meetings began on January 1, 2024 as discussion-based sessions held on Zoom.\n\nThese meetings established the foundation for structured governance and weekly coordination within the ZAO ecosystem.",
+      "highlights": [
+        "Launched ZAO governance process",
+        "Discussion-based coordination",
+        "Established recurring governance rhythm"
+      ],
+      "relatedLinks": [],
+      "media": [],
+      "contributors": [],
+      "mediaNeeded": false
+    },
+    {
       "id": "jackson-lab",
       "slug": "jackson-laboratory",
       "era": "live-governance",
@@ -347,6 +370,29 @@
       "relatedLinks": [],
       "media": [],
       "contributors": []
+    },
+    {
+      "id": "first-zao-respect-game",
+      "slug": "first-zao-respect-game",
+      "era": "live-governance",
+      "year": "2024",
+      "date": "2024-06-03",
+      "title": "First ZAO Respect Game",
+      "category": "governance",
+      "importance": "core",
+      "location": "Online",
+      "featured": true,
+      "summary": "Ran the first ZAO Respect Game, formalizing a weekly governance mechanism for decentralized participation and decision-making.",
+      "fullDescription": "Held the first ZAO Respect Game on June 3, 2024.\n\nPrior sessions were discussion-based; this event marked the formal introduction of the Respect Game as a named governance mechanism, conducted on Discord and continued weekly thereafter.",
+      "highlights": [
+        "Launched Respect Game governance format",
+        "Shifted governance from discussion to structured mechanism",
+        "Established weekly governance process"
+      ],
+      "relatedLinks": [],
+      "media": [],
+      "contributors": [],
+      "mediaNeeded": false
     },
     {
       "id": "zao-palooza",
@@ -673,6 +719,29 @@
       "mediaNeeded": false
     },
     {
+      "id": "first-event-lead-organizer",
+      "slug": "first-event-lead-organizer",
+      "era": "live-governance",
+      "year": "2023",
+      "date": "2023-11-19",
+      "title": "Produced First Event as Lead Organizer",
+      "category": "productions",
+      "importance": "core",
+      "location": "Online",
+      "featured": false,
+      "summary": "Led and organized the panel event 'Why Blockchain Matters for Musicians,' coordinating hosts, speakers, and educational flow.",
+      "fullDescription": "Produced and led the online panel 'Why Blockchain Matters for Musicians,' concluding on November 19, 2023.\n\nSet the agenda, controlled the flow, and coordinated hosts and panelists to educate musicians about Web3 concepts and applications.",
+      "highlights": [
+        "Led first event as primary organizer",
+        "Coordinated multi-host panel discussion",
+        "Focused on Web3 education for musicians"
+      ],
+      "relatedLinks": [],
+      "media": [],
+      "contributors": [],
+      "mediaNeeded": false
+    },
+    {
       "id": "blockchain-musicians-workshop",
       "slug": "blockchain-matters-musicians",
       "era": "live-governance",
@@ -771,6 +840,33 @@
       "relatedLinks": [],
       "media": [],
       "contributors": []
+    },
+    {
+      "id": "first-onchain-transaction",
+      "slug": "first-onchain-transaction",
+      "era": "live-governance",
+      "year": "2023",
+      "date": "2023-03-19",
+      "title": "First On-Chain Transaction",
+      "category": "learning",
+      "importance": "core",
+      "featured": false,
+      "summary": "Executed first blockchain transaction on Ethereum mainnet, transitioning from Web3 research into direct on-chain participation.",
+      "fullDescription": "Executed first on-chain transaction on March 19, 2023 after researching Web3 earlier that year.\n\nThis marked the transition from theory to practice, including wallet management, gas fees, and direct interaction with blockchain infrastructure. Polygon and Optimism usage followed shortly after.",
+      "highlights": [
+        "Ethereum mainnet transaction",
+        "First hands-on blockchain interaction",
+        "Polygon and Optimism adoption followed"
+      ],
+      "relatedLinks": [
+        {
+          "text": "First Transaction",
+          "url": "https://etherscan.io/tx/0x56bdb7e68561cddc711ee1fb2cf079d28aa2da08f2949e0482202a361a9e7d08"
+        }
+      ],
+      "media": [],
+      "contributors": [],
+      "mediaNeeded": false
     },
     {
       "id": "first-nft",
@@ -1090,6 +1186,98 @@
       "contributors": []
     },
     {
+      "id": "joined-wyman-gordon-manufacturing-engineer-coop",
+      "slug": "joined-wyman-gordon-manufacturing-engineer-coop",
+      "era": "early-career",
+      "year": "2021",
+      "date": "2021-01-01",
+      "title": "Joined Wyman Gordon as Manufacturing Engineer Co-op",
+      "category": "career",
+      "importance": "supporting",
+      "location": "Worcester, MA",
+      "featured": false,
+      "summary": "Joined Wyman Gordon as a manufacturing engineering co-op supporting forging operations, compliance systems, and documentation digitization.",
+      "fullDescription": "Joined Wyman Gordon in January 2021 as a Manufacturing Engineer Co-op at an isothermal forging facility.\n\nSupported machining, heat treat, quality, and compliance teams while digitizing over a decade of training documentation.",
+      "highlights": [
+        "Digitized 14 years of training documentation",
+        "Supported compliance and audit workflows",
+        "Worked across manufacturing departments"
+      ],
+      "relatedLinks": [],
+      "media": [],
+      "contributors": [],
+      "mediaNeeded": false
+    },
+    {
+      "id": "graduated-rit-electrical-engineering",
+      "slug": "graduated-rit-electrical-engineering",
+      "era": "early-career",
+      "year": "2022",
+      "date": "2022-05-01",
+      "title": "Graduated from RIT with Electrical Engineering Degree",
+      "category": "learning",
+      "importance": "core",
+      "location": "Rochester, NY",
+      "featured": true,
+      "summary": "Completed Bachelor of Science in Electrical Engineering, concluding formal academic training in automation, controls, and applied engineering systems.",
+      "fullDescription": "Graduated from Rochester Institute of Technology in May 2022 with a Bachelor of Science in Electrical Engineering.\n\nThis milestone marked readiness for full-time engineering roles and industrial systems work.",
+      "highlights": [
+        "Earned B.S. in Electrical Engineering",
+        "Completed control systems and electronics coursework",
+        "Transitioned to professional engineering roles"
+      ],
+      "relatedLinks": [],
+      "media": [],
+      "contributors": [],
+      "mediaNeeded": false
+    },
+    {
+      "id": "founded-zao",
+      "slug": "founded-zao",
+      "era": "web3-awakening",
+      "year": "2022",
+      "date": "2022-01-01",
+      "title": "Founded ZAO",
+      "category": "community",
+      "importance": "core",
+      "featured": true,
+      "summary": "Founded ZAO, a decentralized creative ecosystem focused on empowering artists through Web3 tools, governance, and community coordination.",
+      "fullDescription": "Founded ZAO in 2022 as a decentralized creative ecosystem for artists and builders.\n\nThe initiative combined community coordination, Web3 experimentation, and emerging governance models.",
+      "highlights": [
+        "Founded decentralized creative ecosystem",
+        "Focused on artist empowerment",
+        "Built foundation for governance experiments"
+      ],
+      "relatedLinks": [],
+      "media": [],
+      "contributors": [],
+      "mediaNeeded": false
+    },
+    {
+      "id": "joined-pcc-structurals-automation-engineer",
+      "slug": "joined-pcc-structurals-automation-engineer",
+      "era": "web3-awakening",
+      "year": "2022",
+      "date": "2022-05-01",
+      "title": "Joined PCC Structurals as Automation Engineer",
+      "category": "career",
+      "importance": "core",
+      "location": "Portland, OR",
+      "featured": true,
+      "summary": "Joined PCC Structurals as Automation Engineer, leading capital automation projects and improving manufacturing throughput.",
+      "fullDescription": "Joined PCC Structurals in May 2022 as an Automation Engineer supporting aerospace manufacturing operations.\n\nLed a ~$1M automation project delivered under budget, compressing a six-month timeline into three months and achieving a sevenfold throughput improvement. Maintained full-time employment while independently building Web3 projects outside work hours.",
+      "highlights": [
+        "Led ~$1M automation capital project",
+        "Compressed project timeline from six months to three",
+        "Achieved ~7× manufacturing throughput improvement",
+        "Delivered project under budget"
+      ],
+      "relatedLinks": [],
+      "media": [],
+      "contributors": [],
+      "mediaNeeded": false
+    },
+    {
       "id": "pcc-structurals",
       "slug": "pcc-structurals",
       "era": "web3-awakening",
@@ -1111,6 +1299,29 @@
       "relatedLinks": [],
       "media": [],
       "contributors": []
+    },
+    {
+      "id": "joined-me-engineering-electrical-coop",
+      "slug": "joined-me-engineering-electrical-coop",
+      "era": "early-career",
+      "year": "2020",
+      "date": "2020-01-01",
+      "title": "Joined M/E Engineering as Electrical Engineering Co-op",
+      "category": "career",
+      "importance": "supporting",
+      "location": "Rochester, NY",
+      "featured": false,
+      "summary": "Joined M/E Engineering as an electrical engineering co-op supporting CAD-based electrical design and contract drawing revisions.",
+      "fullDescription": "Joined M/E Engineering in early 2020 as an Electrical Engineering Co-op and CAD Operator.\n\nWorked on electrical contract drawings using Revit and MicroStation while applying NEMA standards.",
+      "highlights": [
+        "Produced and revised electrical contract drawings",
+        "Used Revit and MicroStation",
+        "Applied NEMA standards"
+      ],
+      "relatedLinks": [],
+      "media": [],
+      "contributors": [],
+      "mediaNeeded": false
     },
     {
       "id": "theta-chi",
@@ -1155,6 +1366,29 @@
       "contributors": []
     },
     {
+      "id": "began-electrical-engineering-degree-rit",
+      "slug": "began-electrical-engineering-degree-rit",
+      "era": "early-career",
+      "year": "2018",
+      "date": "2018-09-01",
+      "title": "Began Electrical Engineering Degree at RIT",
+      "category": "learning",
+      "importance": "core",
+      "location": "Rochester, NY",
+      "featured": true,
+      "summary": "Entered Rochester Institute of Technology as an Electrical Engineering student, focusing on control systems, electronics, and applied engineering fundamentals.",
+      "fullDescription": "Began a Bachelor of Science in Electrical Engineering at Rochester Institute of Technology in Fall 2018.\n\nThe program emphasized control systems, electronics, and applied engineering principles, forming the technical foundation for future automation and systems engineering work.",
+      "highlights": [
+        "Entered B.S. Electrical Engineering program",
+        "Focused on control systems and electronics",
+        "Prepared for industry co-op placements"
+      ],
+      "relatedLinks": [],
+      "media": [],
+      "contributors": [],
+      "mediaNeeded": false
+    },
+    {
       "id": "rit",
       "slug": "rochester-institute-technology",
       "era": "early-career",
@@ -1193,6 +1427,28 @@
         "Mobed Training",
         "Spiritual Stewardship",
         "Approx. 2011"
+      ],
+      "relatedLinks": [],
+      "media": [],
+      "contributors": [],
+      "mediaNeeded": false
+    },
+    {
+      "id": "eagle-scout-award-earned",
+      "slug": "eagle-scout-award-earned",
+      "era": "foundations",
+      "year": "2016",
+      "date": "2016-09-01",
+      "title": "Eagle Scout Award Earned",
+      "category": "milestones",
+      "importance": "core",
+      "featured": false,
+      "summary": "Earned the Eagle Scout rank, completing a leadership service project and demonstrating sustained commitment to responsibility and community service.",
+      "fullDescription": "Earned the Eagle Scout Award in 2016, the highest rank in the Boy Scouts of America. The achievement required years of participation, leadership development, and completion of a major service project.\n\nThis milestone established an early foundation of leadership, accountability, and long-term project ownership that would later influence engineering and community-building work.",
+      "highlights": [
+        "Achieved highest rank in Boy Scouts of America",
+        "Completed a major leadership service project",
+        "Demonstrated long-term commitment and responsibility"
       ],
       "relatedLinks": [],
       "media": [],
@@ -1244,6 +1500,28 @@
       "mediaNeeded": false
     },
     {
+      "id": "started-college-education",
+      "slug": "started-college-education",
+      "era": "early-career",
+      "year": "2017",
+      "date": "2017-09-01",
+      "title": "Started College Education",
+      "category": "learning",
+      "importance": "core",
+      "featured": false,
+      "summary": "Began college education, marking the transition from secondary education into formal higher education and technical academic training.",
+      "fullDescription": "Started college education in Fall 2017, marking the first step into higher education.\n\nThis period initiated structured academic learning that later progressed into a formal electrical engineering degree program.",
+      "highlights": [
+        "Entered higher education",
+        "Began formal academic training",
+        "Set trajectory toward engineering studies"
+      ],
+      "relatedLinks": [],
+      "media": [],
+      "contributors": [],
+      "mediaNeeded": false
+    },
+    {
       "id": "gdit-comtech-internship",
       "slug": "gdit-comtech-internship",
       "era": "early-career",
@@ -1267,22 +1545,65 @@
       "mediaNeeded": false
     },
     {
-      "id": "certifications-training",
-      "slug": "certifications-and-training",
-      "era": "early-career",
-      "year": "2022-2024",
+      "id": "lean-six-sigma-yellow-belt",
+      "slug": "lean-six-sigma-yellow-belt",
+      "era": "web3-awakening",
+      "year": "2022",
       "date": "2022-01-01",
-      "title": "Certifications & Training",
+      "title": "Lean Six Sigma Yellow Belt Certification",
       "category": "learning",
       "importance": "optional",
-      "summary": "Professional certifications including Lean Six Sigma Yellow Belt, FANUC Robotics, ABB Robotics, CPR, and Ski Patrol. Dates for some certifications are Approximate or Unknown.",
-      "fullDescription": "Throughout the engineering career, Zaal completed several professional certifications and training programs:\n\n• Lean Six Sigma Yellow Belt — approximately 2022\n• FANUC Robotics Training — 2023\n• ABB Robotics Training — 2024\n• CPR Training — year Unknown\n• Ski Patrol Training — year Unknown\n\nThese certifications supported the automation engineering work at PCC Structurals and Jackson Laboratory. The robotics certifications (FANUC, ABB) directly enabled the $1.5M robotics project and capital equipment management.\n\nThis is a non-exhaustive list. Additional certifications may be added as records are verified.",
+      "featured": false,
+      "summary": "Earned Lean Six Sigma Yellow Belt certification, supporting process improvement and quality management in manufacturing engineering roles.",
+      "fullDescription": "Completed Lean Six Sigma Yellow Belt certification in 2022, focusing on process improvement methodologies and quality management principles.\n\nThis certification supported manufacturing engineering work at PCC Structurals, enabling data-driven process optimization and waste reduction.",
       "highlights": [
-        "Lean Six Sigma Yellow Belt",
-        "FANUC Robotics",
-        "ABB Robotics",
-        "CPR",
-        "Ski Patrol"
+        "Process improvement methodology",
+        "Quality management principles",
+        "Manufacturing optimization"
+      ],
+      "relatedLinks": [],
+      "media": [],
+      "contributors": [],
+      "mediaNeeded": false
+    },
+    {
+      "id": "fanuc-robotics-certification",
+      "slug": "fanuc-robotics-certification",
+      "era": "live-governance",
+      "year": "2023",
+      "date": "2023-01-01",
+      "title": "FANUC Robotics Training Certification",
+      "category": "learning",
+      "importance": "optional",
+      "featured": false,
+      "summary": "Completed FANUC robotics training certification, enabling management of FANUC robotic systems for automation projects.",
+      "fullDescription": "Earned FANUC Robotics Training certification in 2023, gaining expertise in programming, operating, and maintaining FANUC industrial robotic systems.\n\nThis certification directly enabled the ~$1M automation capital project at PCC Structurals and supported robotics integration work.",
+      "highlights": [
+        "FANUC robot programming",
+        "Industrial automation systems",
+        "Enabled $1M+ capital projects"
+      ],
+      "relatedLinks": [],
+      "media": [],
+      "contributors": [],
+      "mediaNeeded": false
+    },
+    {
+      "id": "abb-robotics-certification",
+      "slug": "abb-robotics-certification",
+      "era": "live-governance",
+      "year": "2024",
+      "date": "2024-01-01",
+      "title": "ABB Robotics Training Certification",
+      "category": "learning",
+      "importance": "optional",
+      "featured": false,
+      "summary": "Completed ABB robotics training certification, expanding capabilities in multi-vendor robotic systems management.",
+      "fullDescription": "Earned ABB Robotics Training certification in 2024, adding ABB systems expertise to existing FANUC capabilities.\n\nThis multi-vendor certification enabled management of diverse robotic systems across manufacturing and laboratory automation environments.",
+      "highlights": [
+        "ABB robot programming",
+        "Multi-vendor robotics expertise",
+        "Laboratory automation support"
       ],
       "relatedLinks": [],
       "media": [],
@@ -1423,7 +1744,7 @@
     "creditContributors": true
   },
   "metadata": {
-    "totalEvents": 48,
-    "lastUpdated": "2026-01-06"
+    "totalEvents": 62,
+    "lastUpdated": "2026-01-19"
   }
 }
