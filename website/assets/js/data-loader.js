@@ -1301,13 +1301,19 @@
 
         debugLog('info', 'Starting content load...');
 
-        // Load and render sections that exist in main HTML
-        const communityData = await fetchJSON('community');
-        if (communityData) {
-            renderCommunity(communityData);
-            onSectionLoaded('community', true);
+        // Only load community data if the section exists
+        const communityContainer = document.getElementById('community');
+        if (communityContainer) {
+            const communityData = await fetchJSON('community');
+            if (communityData) {
+                renderCommunity(communityData);
+                onSectionLoaded('community', true);
+            } else {
+                onSectionLoaded('community', false);
+            }
         } else {
-            onSectionLoaded('community', false);
+            debugLog('info', 'Community section not found, skipping...');
+            onSectionLoaded('community', true); // Mark as loaded since it's not needed
         }
 
         // For dynamically loaded sections, we need to wait for section-loader
