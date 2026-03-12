@@ -768,6 +768,71 @@
     }
 
     /**
+     * Render top achievements preview on homepage
+     */
+    function renderAchievementsPreview(data) {
+        let section = document.getElementById('achievements-preview');
+        if (!section) {
+            const host = document.getElementById('achievements-container');
+            if (host) {
+                host.innerHTML = `
+                    <section id="achievements-preview" class="achievements-preview-section" aria-label="Top achievements">
+                        <div class="section-container">
+                            <div class="section-header">
+                                <h2 class="section-title">Top 3 Achievements</h2>
+                                <p class="section-subtitle">A quick snapshot before the full journey</p>
+                            </div>
+                            <div class="achievements-grid" id="achievementsGrid"></div>
+                            <div class="achievements-actions">
+                                <a href="#timeline" class="btn btn-ghost">View Full Timeline</a>
+                            </div>
+                        </div>
+                    </section>
+                `;
+                section = document.getElementById('achievements-preview');
+            }
+        }
+        if (!section || !data?.events) return false;
+
+        const grid = section.querySelector('#achievementsGrid');
+        if (!grid) return false;
+
+        const topThree = [...data.events]
+            .map(event => {
+                let score = 0;
+                if (event.featured) score += 3;
+                if (event.importance === 'core') score += 2;
+                if (event.importance === 'supporting') score += 1;
+                return { event, score };
+            })
+            .sort((a, b) => {
+                if (b.score !== a.score) return b.score - a.score;
+                return new Date(b.event.date) - new Date(a.event.date);
+            })
+            .slice(0, 3)
+            .map(item => item.event);
+
+        if (topThree.length === 0) return false;
+
+        grid.innerHTML = topThree.map(event => {
+            const dateLabel = (event.date || '').slice(0, 7).replace('-', '/') || event.year || '';
+            const summary = (event.summary || '').length > 170
+                ? `${event.summary.slice(0, 167)}...`
+                : (event.summary || '');
+
+            return `
+                <article class="achievement-card card" aria-label="${escapeHTML(event.title)}">
+                    <span class="achievement-date">${escapeHTML(dateLabel)}</span>
+                    <h3 class="achievement-title">${escapeHTML(event.title)}</h3>
+                    <p class="achievement-summary">${escapeHTML(summary)}</p>
+                </article>
+            `;
+        }).join('');
+
+        return true;
+    }
+
+    /**
      * Render Timeline Section - GrandTimeline-inspired
      */
     function renderTimeline(data, container) {
@@ -780,6 +845,9 @@
             
             // Store data globally for modal access
             window.__TIMELINE_DATA = data;
+
+            // Render top achievements preview on home page, if present
+            renderAchievementsPreview(data);
             
             // Section header
             const titleEl = container.querySelector('.timeline-title');
@@ -870,6 +938,8 @@
                                  data-event-id="${event.id}"
                                  data-event-slug="${event.slug || ''}"
                                  data-category="${event.category}"
+                                 data-importance="${event.importance || ''}"
+                                 data-featured="${event.featured ? 'true' : 'false'}"
                                  data-era="${event.era || ''}"
                                  tabindex="0"
                                  aria-label="${escapeHTML(event.title)} - ${event.year}">
@@ -903,16 +973,6 @@
                         </article>
                     `;
                 });
-                
-                // Add community contribution CTA if enabled
-                if (data.communityContribution?.enabled) {
-                    html += `
-                        <div class="timeline-cta">
-                            <p class="cta-text">${escapeHTML(data.communityContribution.cta)}</p>
-                            <span class="cta-badge">$ZAO holders can contribute</span>
-                        </div>
-                    `;
-                }
                 
                 timelineEvents.innerHTML = html;
                 
@@ -1000,6 +1060,40 @@
 
             // Initialize search
             initTimelineSearch(container, data);
+            // Initialize mode controls
+            initTimelineModes(container);
+
+            // Apply URL-driven state (shareable timeline views)
+            const params = new URLSearchParams(window.location.search);
+            const initialFilter = params.get('timelineFilter') || 'all';
+            const initialQuery = params.get('timelineSearch') || '';
+            const initialMode = params.get('timelineMode') || 'comprehensive';
+
+            const filterContainer = container.querySelector('.timeline-filters');
+            if (filterContainer) {
+                const targetBtn = filterContainer.querySelector(`.filter-btn[data-filter="${initialFilter}"]`) 
+                    || filterContainer.querySelector('.filter-btn[data-filter="all"]');
+                if (targetBtn) {
+                    filterContainer.querySelectorAll('.filter-btn').forEach(b => {
+                        b.classList.remove('active');
+                        b.setAttribute('aria-pressed', 'false');
+                    });
+                    targetBtn.classList.add('active');
+                    targetBtn.setAttribute('aria-pressed', 'true');
+                }
+            }
+
+            const searchInput = container.querySelector('#timelineSearch');
+            if (searchInput && initialQuery) {
+                searchInput.value = initialQuery;
+            }
+
+            container.dataset.activeFilter = initialFilter;
+            container.dataset.activeSearch = initialQuery;
+            container.dataset.activeMode = initialMode;
+            setActiveTimelineModeButton(container, initialMode);
+            document.body.classList.toggle('resume-featured-mode', initialMode === 'featured');
+            updateTimelineVisibility(container);
 
             debugLog('timing', `RENDER COMPLETE: timeline section (${(performance.now() - startTime).toFixed(2)}ms)`);
             return true;
@@ -1014,87 +1108,9 @@
      * Apply timeline filter by category
      */
     function applyTimelineFilter(filter, container) {
-        const timelineEvents = container.querySelector('#timelineEvents');
-        if (!timelineEvents) return;
-        
-        const cards = timelineEvents.querySelectorAll('.timeline-card');
-        const eraMarkers = timelineEvents.querySelectorAll('.era-marker');
-        const yearMarkers = timelineEvents.querySelectorAll('.year-marker');
-        const cta = timelineEvents.querySelector('.timeline-cta');
-        
-        // Track visible counts per era
-        const visiblePerEra = {};
-        const visiblePerYear = {};
-        
-        cards.forEach(card => {
-            const category = card.dataset.category;
-            const era = card.dataset.era;
-            const yearMarker = card.previousElementSibling;
-            const year = yearMarker?.dataset?.yearMarker;
-            
-            if (filter === 'all' || category === filter) {
-                card.classList.remove('filtered-out');
-                card.classList.add('filtered-in');
-                card.setAttribute('aria-hidden', 'false');
-                
-                // Track visibility
-                visiblePerEra[era] = (visiblePerEra[era] || 0) + 1;
-                if (year) visiblePerYear[year] = (visiblePerYear[year] || 0) + 1;
-            } else {
-                card.classList.add('filtered-out');
-                card.classList.remove('filtered-in');
-                card.setAttribute('aria-hidden', 'true');
-            }
-        });
-        
-        // Show/hide era markers based on visible events
-        eraMarkers.forEach(marker => {
-            const eraId = marker.dataset.era;
-            if (filter === 'all' || visiblePerEra[eraId] > 0) {
-                marker.classList.remove('filtered-out');
-                marker.setAttribute('aria-hidden', 'false');
-            } else {
-                marker.classList.add('filtered-out');
-                marker.setAttribute('aria-hidden', 'true');
-            }
-        });
-        
-        // Show/hide year markers based on visible events
-        yearMarkers.forEach(marker => {
-            const year = marker.dataset.yearMarker;
-            // Check if any visible card follows this year marker
-            let nextSibling = marker.nextElementSibling;
-            let hasVisibleCard = false;
-            
-            while (nextSibling && !nextSibling.classList.contains('year-marker') && !nextSibling.classList.contains('era-marker')) {
-                if (nextSibling.classList.contains('timeline-card') && !nextSibling.classList.contains('filtered-out')) {
-                    hasVisibleCard = true;
-                    break;
-                }
-                nextSibling = nextSibling.nextElementSibling;
-            }
-            
-            if (filter === 'all' || hasVisibleCard) {
-                marker.classList.remove('filtered-out');
-            } else {
-                marker.classList.add('filtered-out');
-            }
-        });
-        
-        // Always show CTA
-        if (cta) {
-            cta.classList.remove('filtered-out');
-        }
-        
-        // Announce filter change for screen readers
-        const liveRegion = document.getElementById('timeline-live-region');
-        if (liveRegion) {
-            const visibleCount = Array.from(cards).filter(c => !c.classList.contains('filtered-out')).length;
-            liveRegion.textContent = filter === 'all' 
-                ? `Showing all ${visibleCount} events` 
-                : `Showing ${visibleCount} ${filter} events`;
-        }
-        
+        container.dataset.activeFilter = filter;
+        persistTimelineState(container);
+        updateTimelineVisibility(container);
         debugLog('info', `Timeline filter applied: ${filter}`);
     }
 
@@ -1102,99 +1118,176 @@
      * Apply timeline search
      */
     function applyTimelineSearch(query, container) {
+        container.dataset.activeSearch = query || '';
+        persistTimelineState(container);
+        updateTimelineVisibility(container);
+        const normalizedQuery = (query || '').toLowerCase().trim();
+        const timelineEvents = container.querySelector('#timelineEvents');
+        const visibleCards = timelineEvents
+            ? Array.from(timelineEvents.querySelectorAll('.timeline-card')).filter(c => c.getAttribute('aria-hidden') !== 'true').length
+            : 0;
+        debugLog('info', `Timeline search: "${normalizedQuery}" + filter → ${visibleCards} visible`);
+    }
+
+    function applyTimelineMode(mode, container) {
+        const allowed = new Set(['comprehensive', 'one-page', 'featured']);
+        const nextMode = allowed.has(mode) ? mode : 'comprehensive';
+        container.dataset.activeMode = nextMode;
+        setActiveTimelineModeButton(container, nextMode);
+        document.body.classList.toggle('resume-featured-mode', nextMode === 'featured');
+        persistTimelineState(container);
+        updateTimelineVisibility(container);
+        debugLog('info', `Timeline mode applied: ${nextMode}`);
+    }
+
+    function setActiveTimelineModeButton(container, mode) {
+        const buttons = container.querySelectorAll('.timeline-mode-btn');
+        buttons.forEach(btn => {
+            const isActive = btn.dataset.mode === mode;
+            btn.classList.toggle('active', isActive);
+            btn.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+        });
+    }
+
+    function persistTimelineState(container) {
+        const params = new URLSearchParams(window.location.search);
+        const filter = container.dataset.activeFilter || 'all';
+        const search = (container.dataset.activeSearch || '').trim();
+        const mode = container.dataset.activeMode || 'comprehensive';
+
+        if (filter && filter !== 'all') params.set('timelineFilter', filter);
+        else params.delete('timelineFilter');
+
+        if (search) params.set('timelineSearch', search);
+        else params.delete('timelineSearch');
+
+        if (mode && mode !== 'comprehensive') params.set('timelineMode', mode);
+        else params.delete('timelineMode');
+
+        const query = params.toString();
+        const nextUrl = `${window.location.pathname}${query ? `?${query}` : ''}${window.location.hash || ''}`;
+        window.history.replaceState({}, '', nextUrl);
+    }
+
+    function updateTimelineVisibility(container) {
         const timelineEvents = container.querySelector('#timelineEvents');
         const searchResultsCount = container.querySelector('#searchResultsCount');
         const searchClear = container.querySelector('#searchClear');
-        
         if (!timelineEvents) return;
-        
+
         const cards = timelineEvents.querySelectorAll('.timeline-card');
         const eraMarkers = timelineEvents.querySelectorAll('.era-marker');
         const yearMarkers = timelineEvents.querySelectorAll('.year-marker');
-        
-        const normalizedQuery = query.toLowerCase().trim();
-        
-        // Show/hide clear button
+        const activeFilter = container.dataset.activeFilter || 'all';
+        const normalizedQuery = (container.dataset.activeSearch || '').toLowerCase().trim();
+        const activeMode = container.dataset.activeMode || 'comprehensive';
+
         if (searchClear) {
             searchClear.style.display = normalizedQuery ? 'block' : 'none';
         }
-        
-        // If empty query, show all (respecting current filter)
-        if (!normalizedQuery) {
-            cards.forEach(card => {
-                card.classList.remove('search-hidden');
-            });
-            eraMarkers.forEach(marker => marker.classList.remove('search-hidden'));
-            yearMarkers.forEach(marker => marker.classList.remove('search-hidden'));
-            
-            if (searchResultsCount) {
-                searchResultsCount.textContent = '';
-            }
-            return;
-        }
-        
-        // Search through cards
-        let matchCount = 0;
-        const visiblePerEra = {};
-        
+
+        const onePageCandidates = [];
+        const featuredCandidates = [];
+
         cards.forEach(card => {
+            const category = card.dataset.category;
+            const importance = card.dataset.importance;
+            const isFeatured = card.dataset.featured === 'true';
             const title = card.querySelector('.card-title')?.textContent?.toLowerCase() || '';
             const summary = card.querySelector('.card-summary')?.textContent?.toLowerCase() || '';
-            const category = card.querySelector('.card-category')?.textContent?.toLowerCase() || '';
+            const categoryText = card.querySelector('.card-category')?.textContent?.toLowerCase() || '';
             const year = card.querySelector('.card-date')?.textContent?.toLowerCase() || '';
             const tags = Array.from(card.querySelectorAll('.card-tag')).map(t => t.textContent.toLowerCase()).join(' ');
-            
-            const searchText = `${title} ${summary} ${category} ${year} ${tags}`;
-            const matches = searchText.includes(normalizedQuery);
-            
-            if (matches) {
-                card.classList.remove('search-hidden');
-                matchCount++;
-                const era = card.dataset.era;
-                visiblePerEra[era] = (visiblePerEra[era] || 0) + 1;
-            } else {
-                card.classList.add('search-hidden');
-            }
+
+            const matchesFilter = activeFilter === 'all' || category === activeFilter;
+            const matchesSearch = !normalizedQuery || `${title} ${summary} ${categoryText} ${year} ${tags}`.includes(normalizedQuery);
+            const baseVisible = matchesFilter && matchesSearch;
+
+            const strongCategories = new Set(['career', 'learning', 'governance', 'productions', 'tech', 'milestones']);
+            const onePageMatch = importance === 'core' || isFeatured || (importance === 'supporting' && strongCategories.has(category));
+            const featuredMatch = importance === 'core' || isFeatured;
+
+            if (baseVisible && onePageMatch) onePageCandidates.push(card);
+            if (baseVisible && featuredMatch) featuredCandidates.push(card);
+
+            card.dataset._baseVisible = baseVisible ? 'true' : 'false';
+            card.dataset._onePageMatch = onePageMatch ? 'true' : 'false';
+            card.dataset._featuredMatch = featuredMatch ? 'true' : 'false';
+
+            card.classList.toggle('filtered-out', !matchesFilter);
+            card.classList.toggle('search-hidden', !matchesSearch);
+            card.classList.remove('mode-hidden');
+            card.classList.remove('filtered-in');
+            card.setAttribute('aria-hidden', 'true');
         });
-        
-        // Show/hide era markers based on search results
+
+        let modeVisibleSet = new Set();
+        if (activeMode === 'comprehensive') {
+            modeVisibleSet = new Set(Array.from(cards).filter(c => c.dataset._baseVisible === 'true'));
+        } else if (activeMode === 'one-page') {
+            modeVisibleSet = new Set(onePageCandidates.slice(0, 18));
+        } else {
+            modeVisibleSet = new Set(featuredCandidates);
+        }
+
+        cards.forEach(card => {
+            const visible = modeVisibleSet.has(card);
+            card.classList.toggle('mode-hidden', !visible);
+            card.classList.toggle('filtered-in', visible);
+            card.setAttribute('aria-hidden', visible ? 'false' : 'true');
+        });
+
         eraMarkers.forEach(marker => {
-            const eraId = marker.dataset.era;
-            if (visiblePerEra[eraId] > 0) {
-                marker.classList.remove('search-hidden');
-            } else {
-                marker.classList.add('search-hidden');
-            }
-        });
-        
-        // Show/hide year markers based on visible cards
-        yearMarkers.forEach(marker => {
             let nextSibling = marker.nextElementSibling;
             let hasVisibleCard = false;
-            
-            while (nextSibling && !nextSibling.classList.contains('year-marker') && !nextSibling.classList.contains('era-marker')) {
-                if (nextSibling.classList.contains('timeline-card') && !nextSibling.classList.contains('search-hidden')) {
+            while (nextSibling && !nextSibling.classList.contains('era-marker')) {
+                if (nextSibling.classList.contains('timeline-card') && nextSibling.getAttribute('aria-hidden') !== 'true') {
                     hasVisibleCard = true;
                     break;
                 }
                 nextSibling = nextSibling.nextElementSibling;
             }
-            
-            if (hasVisibleCard) {
-                marker.classList.remove('search-hidden');
-            } else {
-                marker.classList.add('search-hidden');
-            }
+            marker.classList.toggle('filtered-out', !hasVisibleCard);
+            marker.classList.toggle('search-hidden', !hasVisibleCard);
+            marker.setAttribute('aria-hidden', hasVisibleCard ? 'false' : 'true');
         });
-        
-        // Update results count
+
+        yearMarkers.forEach(marker => {
+            let nextSibling = marker.nextElementSibling;
+            let hasVisibleCard = false;
+            while (nextSibling && !nextSibling.classList.contains('year-marker') && !nextSibling.classList.contains('era-marker')) {
+                if (nextSibling.classList.contains('timeline-card') && nextSibling.getAttribute('aria-hidden') !== 'true') {
+                    hasVisibleCard = true;
+                    break;
+                }
+                nextSibling = nextSibling.nextElementSibling;
+            }
+            marker.classList.toggle('filtered-out', !hasVisibleCard);
+            marker.classList.toggle('search-hidden', !hasVisibleCard);
+        });
+
+        const visibleCount = Array.from(cards).filter(c => c.getAttribute('aria-hidden') !== 'true').length;
         if (searchResultsCount) {
-            searchResultsCount.textContent = matchCount === 0 
-                ? 'No events found' 
-                : `${matchCount} event${matchCount === 1 ? '' : 's'} found`;
+            if (normalizedQuery) {
+                searchResultsCount.textContent = visibleCount === 0
+                    ? 'No events found'
+                    : `${visibleCount} event${visibleCount === 1 ? '' : 's'} found`;
+            } else {
+                searchResultsCount.textContent = activeMode === 'one-page'
+                    ? `${visibleCount} resume-ready events`
+                    : activeMode === 'featured'
+                        ? `${visibleCount} featured/core events`
+                        : '';
+            }
         }
-        
-        debugLog('info', `Timeline search: "${query}" → ${matchCount} results`);
+
+        const liveRegion = document.getElementById('timeline-live-region');
+        if (liveRegion) {
+            const filterText = activeFilter === 'all' ? 'all categories' : activeFilter;
+            const searchText = normalizedQuery ? ` matching "${normalizedQuery}"` : '';
+            const modeText = activeMode === 'one-page' ? 'one-page resume mode' : activeMode === 'featured' ? 'featured resume mode' : 'comprehensive mode';
+            liveRegion.textContent = `Showing ${visibleCount} events in ${filterText}${searchText} using ${modeText}`;
+        }
     }
 
     /**
@@ -1224,6 +1317,28 @@
         }
         
         debugLog('info', 'Timeline search initialized');
+    }
+
+    function initTimelineModes(container) {
+        const modeButtons = container.querySelectorAll('.timeline-mode-btn');
+        const printBtn = container.querySelector('#timelinePrintBtn');
+        if (!modeButtons.length) return;
+
+        modeButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const mode = btn.dataset.mode || 'comprehensive';
+                applyTimelineMode(mode, container);
+            });
+        });
+
+        if (printBtn) {
+            printBtn.addEventListener('click', () => {
+                if ((container.dataset.activeMode || 'comprehensive') !== 'featured') {
+                    applyTimelineMode('featured', container);
+                }
+                setTimeout(() => window.print(), 80);
+            });
+        }
     }
 
     /**
@@ -1387,6 +1502,12 @@
                 const success = timelineData ? renderTimeline(timelineData, timelineContainer) : false;
                 onSectionLoaded('timeline', success);
             }
+            if (document.getElementById('achievements-container') || document.getElementById('achievements-preview')) {
+                const timelineData = dataCache.timeline || await fetchJSON('timeline');
+                if (timelineData) {
+                    renderAchievementsPreview(timelineData);
+                }
+            }
         });
 
         // Also check for sections that might already be loaded
@@ -1433,6 +1554,13 @@
                 const success = timelineData ? renderTimeline(timelineData, timelineContainer) : false;
                 onSectionLoaded('timeline', success);
             }
+
+            if (document.getElementById('achievements-container') || document.getElementById('achievements-preview')) {
+                const timelineData = dataCache.timeline || await fetchJSON('timeline');
+                if (timelineData) {
+                    renderAchievementsPreview(timelineData);
+                }
+            }
         }, 500);
 
         // Footer is handled separately (not dynamically loaded)
@@ -1450,6 +1578,7 @@
         renderFounder,
         renderStream,
         renderCommunity,
+        renderAchievementsPreview,
         getCache: () => dataCache,
         getConfig: () => CONFIG,
         getBasePath,

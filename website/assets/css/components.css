@@ -8,7 +8,7 @@
     gap: var(--space-2);
     padding: var(--space-3) var(--space-6);
     border: none;
-    border-radius: var(--radius-lg);
+    border-radius: var(--radius-md);
     font-weight: 600;
     font-size: var(--text-base);
     text-decoration: none;
@@ -16,23 +16,28 @@
     transition: all var(--transition-base);
     position: relative;
     overflow: hidden;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    font-family: var(--font-display);
+    font-size: 0.84rem;
 }
 
 .btn-primary {
-    background: linear-gradient(135deg, var(--zabal-primary), #059669);
+    background: linear-gradient(140deg, var(--zabal-primary), #c63c20);
     color: white;
     box-shadow: var(--shadow-lg);
+    border: 1px solid rgba(255, 255, 255, 0.1);
 }
 
 .btn-primary:hover {
-    transform: translateY(-2px);
+    transform: translateY(-2px) rotate(-0.4deg);
     box-shadow: var(--shadow-xl);
 }
 
 .btn-secondary {
-    background: rgba(224, 221, 170, 0.1);
-    color: var(--cream-300);
-    border: 1px solid rgba(224, 221, 170, 0.2);
+    background: rgba(224, 221, 170, 0.12);
+    color: var(--cream-200);
+    border: 1px solid rgba(224, 221, 170, 0.42);
 }
 
 .btn-secondary:hover {
@@ -41,9 +46,9 @@
 }
 
 .btn-ghost {
-    background: transparent;
+    background: rgba(255, 255, 255, 0.015);
     color: var(--cream-400);
-    border: 1px solid rgba(224, 221, 170, 0.1);
+    border: 1px solid rgba(224, 221, 170, 0.24);
 }
 
 .btn-ghost:hover {
@@ -53,17 +58,18 @@
 
 /* Card System */
 .card {
-    background: rgba(224, 221, 170, 0.05);
-    border: 1px solid rgba(224, 221, 170, 0.1);
-    border-radius: var(--radius-xl);
+    background: linear-gradient(160deg, rgba(229, 220, 200, 0.07), rgba(229, 220, 200, 0.02));
+    border: 1px solid rgba(229, 220, 200, 0.18);
+    border-radius: var(--radius-md);
     padding: var(--space-6);
     transition: all var(--transition-base);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06);
 }
 
 .card:hover {
-    background: rgba(224, 221, 170, 0.08);
-    border-color: rgba(224, 221, 170, 0.2);
-    transform: translateY(-2px);
+    background: linear-gradient(160deg, rgba(229, 220, 200, 0.11), rgba(229, 220, 200, 0.03));
+    border-color: rgba(229, 220, 200, 0.34);
+    transform: translateY(-3px) rotate(-0.15deg);
 }
 
 .card-header {
@@ -104,7 +110,7 @@
 }
 
 .badge-primary {
-    background: var(--zabal-primary);
+    background: linear-gradient(140deg, var(--zabal-primary), #c63c20);
     color: white;
 }
 
@@ -164,9 +170,9 @@
 }
 
 .status-indicator.building {
-    background: rgba(16, 185, 129, 0.1);
+    background: rgba(224, 221, 170, 0.1);
     color: var(--zabal-primary);
-    border: 1px solid rgba(16, 185, 129, 0.2);
+    border: 1px solid rgba(224, 221, 170, 0.2);
 }
 
 .status-dot {
@@ -393,7 +399,7 @@
 
 .btn-primary:hover {
     transform: translateY(-3px);
-    box-shadow: 0 10px 30px rgba(16, 185, 129, 0.3);
+    box-shadow: 0 10px 30px rgba(224, 221, 170, 0.3);
 }
 
 .btn-secondary:hover {
@@ -432,7 +438,7 @@
 
 .card:hover {
     transform: translateY(-5px);
-    box-shadow: 0 20px 40px rgba(16, 185, 129, 0.1);
+    box-shadow: 0 20px 40px rgba(224, 221, 170, 0.1);
     border-color: rgba(224, 221, 170, 0.3);
 }
 
@@ -447,9 +453,9 @@
 
 .project-card.featured:hover {
     background: linear-gradient(135deg, 
-        rgba(16, 185, 129, 0.15) 0%, 
+        rgba(224, 221, 170, 0.15) 0%, 
         rgba(79, 156, 249, 0.08) 100%);
-    box-shadow: 0 20px 40px rgba(16, 185, 129, 0.15);
+    box-shadow: 0 20px 40px rgba(224, 221, 170, 0.15);
 }
 
 .project-card:hover .project-icon {
@@ -589,7 +595,7 @@
 
 .schedule-item.featured:hover {
     border-color: var(--zabal-primary);
-    box-shadow: 0 5px 20px rgba(16, 185, 129, 0.15);
+    box-shadow: 0 5px 20px rgba(224, 221, 170, 0.15);
 }
 
 /* Scroll Indicator Animation */
@@ -687,8 +693,8 @@
     align-items: center;
     gap: var(--space-2);
     padding: var(--space-2) var(--space-4);
-    background: rgba(16, 185, 129, 0.1);
-    border: 1px solid rgba(16, 185, 129, 0.3);
+    background: rgba(224, 221, 170, 0.1);
+    border: 1px solid rgba(224, 221, 170, 0.3);
     border-radius: var(--radius-full);
     color: var(--zabal-primary);
     font-size: var(--text-sm);
@@ -699,10 +705,10 @@
 }
 
 .whats-new-btn:hover {
-    background: rgba(16, 185, 129, 0.2);
+    background: rgba(224, 221, 170, 0.2);
     border-color: var(--zabal-primary);
     transform: translateY(-2px);
-    box-shadow: 0 4px 12px rgba(16, 185, 129, 0.2);
+    box-shadow: 0 4px 12px rgba(224, 221, 170, 0.2);
 }
 
 .whats-new-icon {

@@ -55,15 +55,31 @@
     "primary": {
       "title": "Reach Out",
       "email": "zaalp99@gmail.com",
-      "note": "3-6 month engagements. Longer projects welcome."
+      "note": "Available for project, operations, and community collaboration conversations."
     },
     "social": {
       "title": "Connect & Follow",
       "links": [
-        { "icon": "📺", "name": "Twitch", "href": "https://twitch.tv/bettercallzaal" },
-        { "icon": "🟣", "name": "Farcaster", "href": "https://warpcast.com/bettercallzaal" },
-        { "icon": "🐦", "name": "X (Twitter)", "href": "https://twitter.com/bettercallzaal" },
-        { "icon": "💻", "name": "GitHub", "href": "https://github.com/bettercallzaal" }
+        {
+          "icon": "📺",
+          "name": "Twitch",
+          "href": "https://twitch.tv/bettercallzaal"
+        },
+        {
+          "icon": "🟣",
+          "name": "Farcaster",
+          "href": "https://warpcast.com/bettercallzaal"
+        },
+        {
+          "icon": "🐦",
+          "name": "X (Twitter)",
+          "href": "https://twitter.com/bettercallzaal"
+        },
+        {
+          "icon": "💻",
+          "name": "GitHub",
+          "href": "https://github.com/bettercallzaal"
+        }
       ]
     }
   }

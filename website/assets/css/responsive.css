@@ -91,6 +91,28 @@
     .founder-section {
         padding: var(--space-section-mobile) var(--container-padding-mobile);
     }
+
+    /* Achievements preview mobile */
+    .achievements-preview-section {
+        padding: var(--space-section-mobile) var(--container-padding-mobile);
+    }
+
+    .achievements-grid {
+        grid-template-columns: 1fr;
+        gap: var(--space-3);
+    }
+
+    .achievement-card {
+        padding: var(--space-4);
+    }
+
+    .achievement-title {
+        font-size: var(--text-base);
+    }
+
+    .achievement-summary {
+        font-size: var(--text-xs);
+    }
     
     /* Hero Section Mobile */
     .zabal-hero {
@@ -840,6 +862,22 @@
         font-size: 9px;
         padding: 1px 4px;
     }
+
+    .timeline-mode-controls {
+        gap: var(--space-2);
+        padding: var(--space-3) var(--space-4);
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .mode-group {
+        justify-content: flex-start;
+    }
+
+    .timeline-mode-btn,
+    .timeline-print-btn {
+        min-height: 44px;
+    }
     
     /* MOBILE-FIRST TIMELINE: Single Column, Collapsed Cards */
     
@@ -999,6 +1037,12 @@
     .search-input {
         font-size: 14px;
         padding: var(--space-3);
+    }
+}
+
+@media (min-width: 601px) and (max-width: 1024px) {
+    .achievements-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 }
 
@@ -1411,7 +1455,15 @@
 @media print {
     .nav-menu,
     .back-button,
+    .whats-new-btn,
     .hero-scroll-indicator,
+    #hero-container,
+    #achievements-container,
+    .timeline-year-nav,
+    #timeline-footer,
+    .timeline-search,
+    .timeline-mode-controls,
+    .timeline-filters,
     .stream-embed,
     .chat-embed,
     .placeholder-actions {
@@ -1424,6 +1476,21 @@
     }
     
     .content-section {
+        page-break-inside: avoid;
+    }
+
+    .main-content {
+        position: static !important;
+        width: 100% !important;
+        height: auto !important;
+        overflow: visible !important;
+        transform: none !important;
+        opacity: 1 !important;
+        background: #fff !important;
+    }
+
+    .timeline-card {
+        break-inside: avoid;
         page-break-inside: avoid;
     }
 }

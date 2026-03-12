@@ -27,6 +27,18 @@
         </div>
         <div class="search-results-count" id="searchResultsCount" aria-live="polite"></div>
     </div>
+
+    <!-- Resume View Modes -->
+    <div class="timeline-mode-controls" role="group" aria-label="Resume view modes">
+        <div class="mode-group">
+            <button class="timeline-mode-btn active" data-mode="comprehensive" aria-pressed="true">Comprehensive</button>
+            <button class="timeline-mode-btn" data-mode="one-page" aria-pressed="false">One-Page Resume</button>
+            <button class="timeline-mode-btn" data-mode="featured" aria-pressed="false">Featured Resume</button>
+        </div>
+        <button class="timeline-print-btn" id="timelinePrintBtn" type="button" aria-label="Print resume view">
+            Print This View
+        </button>
+    </div>
     
     <!-- Category Filter Bar -->
     <div class="timeline-filters" role="group" aria-label="Filter timeline by category">
@@ -55,14 +67,6 @@
                 <span class="loading-spinner"></span>
                 <span>Loading timeline...</span>
             </div>
-        </div>
-    </div>
-    
-    <!-- Timeline End Marker -->
-    <div class="timeline-end" aria-hidden="true">
-        <div class="end-marker">
-            <span class="end-icon">🌱</span>
-            <span class="end-text">The beginning</span>
         </div>
     </div>
     

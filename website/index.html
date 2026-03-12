@@ -30,35 +30,35 @@
     <!-- Fonts - Preconnect and Preload for Performance -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
-    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"></noscript>
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=IBM+Plex+Serif:wght@400;500;600&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=IBM+Plex+Serif:wght@400;500;600&display=swap"></noscript>
     
     <!-- Critical CSS - Inline for fastest paint -->
     <style>
         /* Critical above-the-fold styles */
-        :root{--navy-900:#141e27;--navy-800:#1a2530;--cream-500:#e0ddaa;--cream-400:#d4d1a0;--zabal-primary:#10b981}
+        :root{--navy-900:#141e27;--navy-800:#1a2733;--cream-500:#e0ddaa;--cream-400:#d2cf9c;--zabal-primary:#e0ddaa}
         *{margin:0;padding:0;box-sizing:border-box}
-        body{font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;background:linear-gradient(135deg,var(--navy-900),var(--navy-800));color:var(--cream-500);min-height:100vh}
-        .nav-menu{position:fixed;top:0;left:0;width:100%;height:100vh;background:linear-gradient(135deg,var(--navy-900),var(--navy-800));z-index:1050;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}
-        .gradient-text{background:linear-gradient(135deg,var(--zabal-primary),#4f9cf9);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+        body{font-family:'IBM Plex Serif',-apple-system,BlinkMacSystemFont,serif;background:linear-gradient(145deg,var(--navy-900),var(--navy-800));color:var(--cream-500);min-height:100vh}
+        .nav-menu{position:fixed;top:0;left:0;width:100%;height:100vh;background:linear-gradient(145deg,var(--navy-900),var(--navy-800));z-index:1050;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}
+        .gradient-text{background:linear-gradient(130deg,var(--zabal-primary),#f3f1cd,#c7c28f);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
     </style>
     
     <!-- Modular CSS Imports - Non-blocking -->
-    <link rel="stylesheet" href="/assets/css/variables.css" media="print" onload="this.media='all'">
-    <link rel="stylesheet" href="/assets/css/base.css" media="print" onload="this.media='all'">
-    <link rel="stylesheet" href="/assets/css/components.css" media="print" onload="this.media='all'">
-    <link rel="stylesheet" href="/assets/css/sections.css" media="print" onload="this.media='all'">
-    <link rel="stylesheet" href="/assets/css/navigation.css" media="print" onload="this.media='all'">
-    <link rel="stylesheet" href="/assets/css/responsive.css" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="/assets/css/variables.css?v=20260312c" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="/assets/css/base.css?v=20260312c" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="/assets/css/components.css?v=20260312c" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="/assets/css/sections.css?v=20260312c" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="/assets/css/navigation.css?v=20260312c" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="/assets/css/responsive.css?v=20260312c" media="print" onload="this.media='all'">
     
     <!-- Fallback for no-JS -->
     <noscript>
-        <link rel="stylesheet" href="/assets/css/variables.css">
-        <link rel="stylesheet" href="/assets/css/base.css">
-        <link rel="stylesheet" href="/assets/css/components.css">
-        <link rel="stylesheet" href="/assets/css/sections.css">
-        <link rel="stylesheet" href="/assets/css/navigation.css">
-        <link rel="stylesheet" href="/assets/css/responsive.css">
+        <link rel="stylesheet" href="/assets/css/variables.css?v=20260312c">
+        <link rel="stylesheet" href="/assets/css/base.css?v=20260312c">
+        <link rel="stylesheet" href="/assets/css/components.css?v=20260312c">
+        <link rel="stylesheet" href="/assets/css/sections.css?v=20260312c">
+        <link rel="stylesheet" href="/assets/css/navigation.css?v=20260312c">
+        <link rel="stylesheet" href="/assets/css/responsive.css?v=20260312c">
     </noscript>
     
     <!-- Performance Optimizations -->
@@ -111,9 +111,6 @@
     </script>
 </head>
 <body>
-    <!-- Skip Link for Accessibility -->
-    <a href="#main-content" class="skip-link">Skip to main content</a>
-    
     <!-- Navigation Menu - Updated for ZABAL -->
     <nav class="nav-menu" id="navMenu">
         <div class="nav-header">
@@ -173,6 +170,9 @@
 
         <!-- Load Hero Section (Minimal) -->
         <div id="hero-container"></div>
+
+        <!-- Load Top Achievements Preview -->
+        <div id="achievements-container"></div>
         
         <!-- Timeline Year Navigation (Sticky) -->
         <nav class="timeline-year-nav" id="timelineYearNav" aria-label="Timeline year navigation">
@@ -263,10 +263,11 @@
         
         // Load HTML sections dynamically with performance tracking
         async function loadSection(containerId, sectionFile) {
+            const sectionVersion = '20260312a';
             const paths = [
-                `/sections/${sectionFile}`,
-                `sections/${sectionFile}`,
-                `./sections/${sectionFile}`
+                `/sections/${sectionFile}?v=${sectionVersion}`,
+                `sections/${sectionFile}?v=${sectionVersion}`,
+                `./sections/${sectionFile}?v=${sectionVersion}`
             ];
             
             for (const path of paths) {
@@ -295,6 +296,7 @@
             
             // Load hero (minimal) and timeline (primary content)
             await loadSection('hero-container', 'hero-zabal.html');
+            await loadSection('achievements-container', 'achievements-preview.html');
             await loadSection('timeline-container', 'timeline.html');
             
             console.log('✅ Homepage sections loaded');
@@ -511,12 +513,12 @@
     </script>
     
     <!-- Modular JavaScript Imports - Deferred for performance -->
-    <script src="/assets/js/utils.js?v=20260119e" defer></script>
-    <script src="/assets/js/main.js?v=20260119e" defer></script>
-    <script src="/assets/js/navigation.js?v=20260119e" defer></script>
-    <script src="/assets/js/animations.js?v=20260119e" defer></script>
-    <script src="/assets/js/streaming.js?v=20260119e" defer></script>
-    <script src="/assets/js/data-loader.js?v=20260119e" defer></script>
+    <script src="/assets/js/utils.js?v=20260312c" defer></script>
+    <script src="/assets/js/main.js?v=20260312c" defer></script>
+    <script src="/assets/js/navigation.js?v=20260312c" defer></script>
+    <script src="/assets/js/animations.js?v=20260312c" defer></script>
+    <script src="/assets/js/streaming.js?v=20260312c" defer></script>
+    <script src="/assets/js/data-loader.js?v=20260312c" defer></script>
     
     <!-- Analytics (placeholder for Google Analytics 4) - Async loading -->
     <!-- 

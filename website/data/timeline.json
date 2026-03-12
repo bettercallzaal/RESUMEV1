@@ -80,6 +80,119 @@
   ],
   "events": [
     {
+      "id": "coc-concertz-3",
+      "slug": "coc-concertz-3",
+      "era": "zabal-synthesis",
+      "year": "2026",
+      "date": "2026-03-07",
+      "title": "+COC Concertz #3",
+      "location": "StiloWorld (Spatial)",
+      "category": "productions",
+      "importance": "core",
+      "summary": "COC Concertz #3 in StiloWorld with Dúo Dø Musica, Jose Cabrera, and Stilo World plus an English vs Spanish WaveWarZ community battle. Zaal served as host, event organizer, and technical streaming coordinator.",
+      "fullDescription": "COC Concertz #3 took place on March 7, 2026 as a free metaverse concert in StiloWorld (Spatial). The lineup featured Dúo Dø Musica, Jose Cabrera, and Stilo World.\n\nThe event included a featured English vs Spanish WaveWarZ community battle, further connecting the concert format with competitive community engagement layers.\n\nAcross all COC Concertz events (#1, #2, #3), Zaal served as host, event organizer, and technical streaming coordinator, managing live flow and stream execution.",
+      "highlights": [
+        "March 7, 2026",
+        "Duo Do Musica + Jose Cabrera + Stilo World",
+        "English vs Spanish WaveWarZ Battle",
+        "Free Metaverse Concert",
+        "Host + Organizer + Technical Streaming Coordinator"
+      ],
+      "relatedLinks": [
+        {
+          "label": "COC Concertz",
+          "url": "https://www.cocconcertz.com/"
+        },
+        {
+          "label": "Spatial Venue",
+          "url": "https://www.spatial.io/s/Dope-Stilo-Music-Club-66ed19e8c23d0d0c2a3d51c0?share=865562415562507517"
+        },
+        {
+          "label": "ZAO DAO YouTube (performances archive)",
+          "url": "https://www.youtube.com/@bettercallzaal"
+        }
+      ],
+      "media": [],
+      "contributors": [
+        "Duo Do Musica",
+        "Jose Cabrera",
+        "Stilo World",
+        "Zaal Panthaki"
+      ],
+      "mediaNeeded": false
+    },
+    {
+      "id": "spaces-2025",
+      "slug": "spaces-in-2025",
+      "era": "zabal-synthesis",
+      "year": "2025",
+      "date": "2025-12-31",
+      "title": "Spaces in 2025",
+      "category": "community",
+      "importance": "supporting",
+      "seriesId": "live-spaces",
+      "isSeriesRoot": false,
+      "summary": "Hosted, co-hosted, and attended community Spaces throughout 2025, with recurring WaveWarZ and ZAO conversations plus mutual community collaborations.",
+      "fullDescription": "Throughout 2025, Spaces remained an active coordination channel across ZAO, WaveWarZ, and partner communities. Zaal participated in a mix of hosted, co-hosted, and attended sessions depending on topic and partner context.\n\nRecurring themes included creator monetization, community governance, event promotion, and mutual amplification between adjacent Web3 communities.\n\nThe format shifted toward higher-signal sessions tied to ongoing builds and campaigns rather than generic recurring calls, but Spaces continued to serve as a real-time social layer for relationship building and cross-community coordination.",
+      "highlights": [
+        "Hosted + Co-hosted + Attended",
+        "WaveWarZ + ZAO Space Cadence",
+        "Mutual Community Spaces",
+        "Coordination + Distribution Channel"
+      ],
+      "relatedLinks": [],
+      "media": [],
+      "contributors": [],
+      "mediaNeeded": false
+    },
+    {
+      "id": "coc-concertz-2",
+      "slug": "coc-concertz-2",
+      "era": "zabal-synthesis",
+      "year": "2025",
+      "date": "2025-10-11",
+      "title": "+COC Concertz #2",
+      "location": "SaltyVerse Auditorium / Spatial (Online)",
+      "category": "productions",
+      "importance": "supporting",
+      "summary": "Second COC Concertz event with Fellenz opening, Stilo World WaveWarZ segment, and AttaBotty closing performance. Zaal served as host, event organizer, and technical streaming coordinator. Built as a collaboration with the Salty Sharks community.",
+      "fullDescription": "COC Concertz #2 was held on October 11, 2025 and expanded the format with a three-part lineup: Fellenz opening set, Stilo World DJ/WaveWarZ segment, and AttaBotty closing set.\n\nThe event reinforced COC Concertz as a recurring metaverse concert series bridging live sets, WaveWarZ culture, and community-driven distribution.\n\nAcross all COC Concertz events (#1, #2, #3), Zaal served as host, event organizer, and technical streaming coordinator, managing live flow and stream execution.\n\nThis edition was developed in collaboration with the Salty Sharks community, expanding cross-community reach and participation.",
+      "highlights": [
+        "October 11, 2025",
+        "Fellenz + Stilo World + AttaBotty",
+        "WaveWarZ Segment on Spatial",
+        "Host + Organizer + Technical Streaming Coordinator",
+        "Salty Sharks Community Collaboration"
+      ],
+      "relatedLinks": [
+        {
+          "label": "COC Concertz",
+          "url": "https://www.cocconcertz.com/"
+        },
+        {
+          "label": "Stilo World Set (YouTube)",
+          "url": "https://www.youtube.com/watch?v=-nx9gZtK8ug"
+        },
+        {
+          "label": "AttaBotty Concertz #2 (YouTube)",
+          "url": "https://www.youtube.com/watch?v=YYyBFasvkuM"
+        },
+        {
+          "label": "Salty Sharks Community",
+          "url": "https://www.cocconcertz.com/"
+        }
+      ],
+      "media": [],
+      "contributors": [
+        "Fellenz",
+        "Stilo World",
+        "AttaBotty",
+        "Zaal Panthaki",
+        "Salty Sharks Community"
+      ],
+      "mediaNeeded": false
+    },
+    {
       "id": "zabal-2025",
       "slug": "zabal-development",
       "era": "zabal-synthesis",
@@ -116,6 +229,51 @@
         "@adamnusic (SongJam)"
       ],
       "isCurrent": true,
+      "mediaNeeded": false
+    },
+    {
+      "id": "heart-of-ellsworth-promotions-committee",
+      "slug": "heart-of-ellsworth-promotions-committee",
+      "era": "zabal-synthesis",
+      "year": "2025-2026",
+      "date": "2025-08-01",
+      "title": "Heart of Ellsworth Promotions Committee Volunteer",
+      "location": "Ellsworth, ME",
+      "category": "community",
+      "importance": "supporting",
+      "summary": "Volunteering on the Heart of Ellsworth Promotions Committee since August 2025, contributing to creative programming and downtown activation efforts.",
+      "fullDescription": "Since August 2025, Zaal has volunteered on the Heart of Ellsworth Promotions Committee, supporting local creative programming and community outreach.\n\nThe work complements his broader community-building background and includes coordination with local stakeholders around event promotion, participation, and cultural visibility in downtown Ellsworth.",
+      "highlights": [
+        "Started August 2025",
+        "Promotions Committee Volunteer",
+        "Downtown Ellsworth Creative Programming"
+      ],
+      "relatedLinks": [],
+      "media": [],
+      "contributors": [],
+      "mediaNeeded": false
+    },
+    {
+      "id": "ltaw3-first-guest",
+      "slug": "ltaw3-first-guest-episode",
+      "era": "zabal-synthesis",
+      "year": "2025",
+      "date": "2025-05-01",
+      "title": "Let's Talk About Web3: First Guest Episode (Approximate)",
+      "category": "tech",
+      "importance": "supporting",
+      "seriesId": "lets-talk-about-web3",
+      "isSeriesRoot": false,
+      "summary": "First episode featuring an external guest. Guest identity and episode number are Unknown; date is Approximate.",
+      "fullDescription": "By approximately May 2025, Let's Talk About Web3 introduced its first external guest beyond the three co-hosts. This marked a shift from co-host-only discussions to a format that included outside perspectives from the Web3 ecosystem.\n\nThe show would go on to feature guests including Will T!, Pichi, DuoDoMusica, GESD1, and HURRIC4N3IKE, though the exact order and episode numbers are not documented in this ledger.\n\nFirst guest identity, episode number, and exact date: Unknown (approximately May 2025).",
+      "highlights": [
+        "First Guest Episode",
+        "Approx. May 2025",
+        "Guest Identity Unknown"
+      ],
+      "relatedLinks": [],
+      "media": [],
+      "contributors": [],
       "mediaNeeded": false
     },
     {
@@ -193,27 +351,72 @@
       "mediaNeeded": false
     },
     {
-      "id": "ltaw3-first-guest",
-      "slug": "ltaw3-first-guest-episode",
+      "id": "coc-concertz-1",
+      "slug": "coc-concertz-1",
       "era": "zabal-synthesis",
       "year": "2025",
-      "date": "2025-05-01",
-      "title": "Let's Talk About Web3: First Guest Episode (Approximate)",
-      "category": "tech",
+      "date": "2025-03-29",
+      "title": "+COC Concertz #1",
+      "location": "Metaverse Concert (Online)",
+      "category": "productions",
       "importance": "supporting",
-      "seriesId": "lets-talk-about-web3",
-      "isSeriesRoot": false,
-      "summary": "First episode featuring an external guest. Guest identity and episode number are Unknown; date is Approximate.",
-      "fullDescription": "By approximately May 2025, Let's Talk About Web3 introduced its first external guest beyond the three co-hosts. This marked a shift from co-host-only discussions to a format that included outside perspectives from the Web3 ecosystem.\n\nThe show would go on to feature guests including Will T!, Pichi, DuoDoMusica, GESD1, and HURRIC4N3IKE, though the exact order and episode numbers are not documented in this ledger.\n\nFirst guest identity, episode number, and exact date: Unknown (approximately May 2025).",
+      "summary": "First COC Concertz metaverse show featuring AttaBotty and Clejan, with artist sets published via YouTube and community pages. Zaal served as host, event organizer, and technical streaming coordinator.",
+      "fullDescription": "COC Concertz #1 took place on March 29, 2025 as the first COC Concertz metaverse concert. The event featured performances by AttaBotty and Clejan and established the format for later COC concerts.\n\nThe event connected live performance, Web3-native community discovery, and post-event media distribution through embedded performance clips and artist community profiles.\n\nAcross all COC Concertz events (#1, #2, #3), Zaal served as host, event organizer, and technical streaming coordinator, managing live flow and stream execution.",
       "highlights": [
-        "First Guest Episode",
-        "Approx. May 2025",
-        "Guest Identity Unknown"
+        "March 29, 2025",
+        "COC Concertz Debut",
+        "AttaBotty + Clejan Performances",
+        "Host + Organizer + Technical Streaming Coordinator"
       ],
-      "relatedLinks": [],
+      "relatedLinks": [
+        {
+          "label": "COC Concertz",
+          "url": "https://www.cocconcertz.com/"
+        },
+        {
+          "label": "AttaBotty Intro (YouTube)",
+          "url": "https://www.youtube.com/watch?v=-ggYAdu4KRE"
+        },
+        {
+          "label": "Clejan Intro (YouTube)",
+          "url": "https://www.youtube.com/watch?v=4n1dFs5T4T4"
+        }
+      ],
+      "media": [],
+      "contributors": [
+        "AttaBotty",
+        "Clejan",
+        "Zaal Panthaki"
+      ],
+      "mediaNeeded": false
+    },
+    {
+      "id": "student-loanz-launch",
+      "slug": "student-loanz-base-launch",
+      "era": "zabal-synthesis",
+      "year": "2025",
+      "date": "2025-02-16",
+      "title": "Student $LOANZ Launch on Base",
+      "category": "tech",
+      "importance": "core",
+      "featured": true,
+      "summary": "Student $LOANZ launched on Base via Flaunch as an onchain coordination hub for student debt. Innovation currently on pause; mission and learnings feed into ZABAL.",
+      "fullDescription": "Student $LOANZ was launched on February 16, 2025 as an experiment in bringing student debt coordination onchain. Deployed on Base and launched via Flaunch, the project framed itself as a \"coordination hub & think tank\" for real solutions to the student loan crisis.\n\nThe protocol invited borrowers, builders, and allies into a shared Telegram and petition system to explore how onchain tools could support more just, transparent education finance. The smart contract at 0x03315307b202bf9c55ebebb8e9341d30411a0bc4 on Base served as the onchain anchor.\n\nRegulatory and operational complexity led to the project being paused. In the broader body of work, Student $LOANZ is treated as an innovation on pause: the mission and lessons inform later experiments like ZABAL rather than a live product.\n\nExact usage metrics and number of participants: Unknown.",
+      "highlights": [
+        "Launched on Base",
+        "Flaunch Experiment",
+        "Coordination Hub",
+        "Innovation on Pause"
+      ],
+      "relatedLinks": [
+        {
+          "label": "Contract on Base",
+          "url": "https://basescan.org/address/0x03315307b202bf9c55ebebb8e9341d30411a0bc4"
+        }
+      ],
       "media": [],
       "contributors": [],
-      "mediaNeeded": false
+      "mediaNeeded": true
     },
     {
       "id": "year-of-zao-newsletter",
@@ -243,32 +446,27 @@
       "contributors": []
     },
     {
-      "id": "student-loanz-launch",
-      "slug": "student-loanz-base-launch",
-      "era": "zabal-synthesis",
-      "year": "2025",
-      "date": "2025-02-16",
-      "title": "Student $LOANZ Launch on Base",
-      "category": "tech",
-      "importance": "core",
-      "featured": true,
-      "summary": "Student $LOANZ launched on Base via Flaunch as an onchain coordination hub for student debt. Innovation currently on pause; mission and learnings feed into ZABAL.",
-      "fullDescription": "Student $LOANZ was launched on February 16, 2025 as an experiment in bringing student debt coordination onchain. Deployed on Base and launched via Flaunch, the project framed itself as a \"coordination hub & think tank\" for real solutions to the student loan crisis.\n\nThe protocol invited borrowers, builders, and allies into a shared Telegram and petition system to explore how onchain tools could support more just, transparent education finance. The smart contract at 0x03315307b202bf9c55ebebb8e9341d30411a0bc4 on Base served as the onchain anchor.\n\nRegulatory and operational complexity led to the project being paused. In the broader body of work, Student $LOANZ is treated as an innovation on pause: the mission and lessons inform later experiments like ZABAL rather than a live product.\n\nExact usage metrics and number of participants: Unknown.",
+      "id": "spaces-2024",
+      "slug": "spaces-in-2024",
+      "era": "live-governance",
+      "year": "2024",
+      "date": "2024-12-31",
+      "title": "Spaces in 2024",
+      "category": "community",
+      "importance": "supporting",
+      "seriesId": "live-spaces",
+      "isSeriesRoot": false,
+      "summary": "Spaces matured into recurring governance infrastructure. Regular cadence across Twitter/X and Farcaster, supporting events, partnerships, and ecosystem coordination.",
+      "fullDescription": "In 2024, Spaces evolved from experimental sessions into recurring governance and community infrastructure. The cadence became regular, with weekly or themed calls supporting ZAO governance, event promotion (ZAO-PALOOZA, ZAO-CHELLA), and cross-community partnerships.\n\nPlatform mix shifted during this period. Twitter/X remained active, but Farcaster-native audio sessions emerged as an alternative venue, reflecting the broader ecosystem's migration toward decentralized social platforms.\n\nSpaces served as coordination layers for in-person events, onboarding pipelines for new contributors, and public-facing touchpoints for external communities.\n\nSpecific guest lists, episode counts, and archived recordings: Unknown. Future child events may document notable sessions as records are verified.",
       "highlights": [
-        "Launched on Base",
-        "Flaunch Experiment",
-        "Coordination Hub",
-        "Innovation on Pause"
+        "Recurring Cadence",
+        "Governance Infrastructure",
+        "Twitter/X + Farcaster"
       ],
-      "relatedLinks": [
-        {
-          "label": "Contract on Base",
-          "url": "https://basescan.org/address/0x03315307b202bf9c55ebebb8e9341d30411a0bc4"
-        }
-      ],
+      "relatedLinks": [],
       "media": [],
       "contributors": [],
-      "mediaNeeded": true
+      "mediaNeeded": false
     },
     {
       "id": "zao-chella",
@@ -327,26 +525,40 @@
       "mediaNeeded": false
     },
     {
-      "id": "zao-governance-meetings-begin",
-      "slug": "zao-governance-meetings-begin",
+      "id": "fractal-impact-concert",
+      "slug": "fractal-impact-concert-2024",
       "era": "live-governance",
       "year": "2024",
-      "date": "2024-01-01",
-      "title": "ZAO Governance Meetings Began",
-      "category": "governance",
-      "importance": "core",
-      "location": "Online",
-      "featured": true,
-      "summary": "Began recurring ZAO governance meetings focused on discussion-based coordination and decentralized decision-making.",
-      "fullDescription": "ZAO governance meetings began on January 1, 2024 as discussion-based sessions held on Zoom.\n\nThese meetings established the foundation for structured governance and weekly coordination within the ZAO ecosystem.",
+      "date": "2024-08-07",
+      "title": "Fractal Impact Concert",
+      "category": "productions",
+      "importance": "supporting",
+      "summary": "Cross-fractal collaboration concert featuring Jose Cabrera, Fellenz Music, and DuoDo Musicia. Hosted by Dan Singjoy (Eden Fractal), EzinCrypto (Token Smart), and BettercallZaal (ZAO Fractal).",
+      "fullDescription": "The Fractal Impact Concert brought together three fractal communities—Eden Fractal, Token Smart, and ZAO Fractal—for a collaborative music event on August 7, 2024.\n\nThe concert featured three musicians: Jose Cabrera, Fellenz Music, and DuoDo Musicia. It was co-hosted by Dan Singjoy from Eden Fractal, EzinCrypto from Token Smart, and BettercallZaal from ZAO Fractal, demonstrating cross-community coordination within the broader fractal ecosystem.\n\nThe event was livestreamed from two perspectives: Token Smart's POV and Eden Fractal's POV, allowing both communities to participate and document the collaboration.\n\nThis concert represented an experiment in inter-fractal coordination, testing whether governance communities could collaborate on cultural production beyond their individual ecosystems.",
       "highlights": [
-        "Launched ZAO governance process",
-        "Discussion-based coordination",
-        "Established recurring governance rhythm"
+        "3 Fractal Communities",
+        "3 Musicians",
+        "Dual Livestream Coverage",
+        "Cross-Community Coordination"
       ],
-      "relatedLinks": [],
+      "relatedLinks": [
+        {
+          "label": "Token Smart POV (YouTube)",
+          "url": "https://www.youtube.com/live/10dVBAkLMcI"
+        },
+        {
+          "label": "Eden Fractal POV (YouTube)",
+          "url": "https://www.youtube.com/live/JieC8aCozVk"
+        }
+      ],
       "media": [],
-      "contributors": [],
+      "contributors": [
+        "Dan Singjoy",
+        "EzinCrypto",
+        "Jose Cabrera",
+        "Fellenz Music",
+        "DuoDo Musicia"
+      ],
       "mediaNeeded": false
     },
     {
@@ -354,18 +566,19 @@
       "slug": "jackson-laboratory",
       "era": "live-governance",
       "year": "2024",
-      "date": "2024-01-01",
+      "date": "2024-08-01",
       "title": "Jackson Laboratory",
       "location": "Bar Harbor, Maine",
       "category": "career",
       "importance": "supporting",
-      "summary": "Building Automation Technician for biomedical research. 30% downtime reduction, 15% efficiency improvement, 24/7 operations.",
-      "fullDescription": "Jackson Laboratory is a renowned biomedical research institute based in Bar Harbor, Maine (founded 1929, NCI-designated Cancer Center). Zaal joined as a Building Automation Technician in 2024.\n\nResponsibilities include maintaining mission-critical facility systems (HVAC, fire safety, scientific equipment integration) in a 24/7 research environment. He achieved a 30% reduction in facility downtime and a 15% improvement in operational efficiency through automation work.\n\nThe role applies industrial automation experience to work that directly impacts human health. Zero-downtime thinking, learned in aerospace manufacturing, translates directly.\n\nMaine provides the environment for deep work: slower pace, tight-knit community, space to build ZABAL sustainably alongside a stable career.",
+      "summary": "Building Automation Technician at Jackson Laboratory (since Aug 2024). BAS/HVAC/fire reliability, 30% downtime reduction, 15% efficiency improvement.",
+      "fullDescription": "Zaal joined Jackson Laboratory in August 2024 as a Building Automation Technician in Bar Harbor, Maine. The role supports 24/7 biomedical research operations where BAS reliability is non-negotiable.\n\nCore responsibilities include maintaining and troubleshooting building automation systems, calibrating HVAC and fire systems, and coordinating facility response across Maintenance, IT, and external vendors. The work is executed in lab settings and mechanical-room environments with high uptime requirements.\n\nMeasured outcomes include a 30% reduction in downtime and a 15% improvement in operational efficiency. The role also strengthened stakeholder communication and rapid response discipline across departments.",
       "highlights": [
+        "Started August 2024",
         "30% Downtime Reduction",
         "15% Efficiency Improvement",
-        "24/7 Operations",
-        "Bar Harbor, Maine"
+        "BAS/HVAC/Fire Systems",
+        "Lab + Mechanical Room Operations"
       ],
       "relatedLinks": [],
       "media": [],
@@ -442,6 +655,429 @@
       "media": [],
       "contributors": [],
       "mediaNeeded": true
+    },
+    {
+      "id": "fractal-irl-governance",
+      "slug": "fractal-irl-governance-session",
+      "era": "live-governance",
+      "year": "2024",
+      "date": "2024-04-03",
+      "title": "First Governance Session During IRL Event",
+      "category": "governance",
+      "importance": "supporting",
+      "seriesId": "zao-fractal-governance",
+      "isSeriesRoot": false,
+      "summary": "First time fractal governance ran during an in-person ZAO event (ZAO-PALOOZA at NFT NYC). Format adaptation details are Unknown.",
+      "fullDescription": "On April 3, 2024, The ZAO ran a governance session during ZAO-PALOOZA at NFT NYC. This marked the first instance of fractal governance operating in an IRL context rather than purely virtual.\n\nAdapting the Respect Game format to a live event introduced new variables: physical space constraints, mixed attention from attendees, and the energy of an in-person gathering. The session tested whether the governance model could function outside its native digital environment.\n\nFormat adaptations, attendance, and outcomes: Unknown.",
+      "highlights": [
+        "First IRL Governance",
+        "ZAO-PALOOZA",
+        "April 3, 2024"
+      ],
+      "relatedLinks": [],
+      "media": [],
+      "contributors": [],
+      "mediaNeeded": false
+    },
+    {
+      "id": "first-farcaster-space",
+      "slug": "first-farcaster-native-space",
+      "era": "live-governance",
+      "year": "2024",
+      "date": "2024-03-01",
+      "title": "First Farcaster-Native Space (Approximate)",
+      "category": "community",
+      "importance": "supporting",
+      "seriesId": "live-spaces",
+      "isSeriesRoot": false,
+      "summary": "First live audio session hosted natively on Farcaster rather than Twitter/X. Exact date and format are Approximate.",
+      "fullDescription": "By approximately early 2024, live audio coordination moved beyond Twitter Spaces to include Farcaster-native formats. This marked a shift toward the decentralized social protocol that would become increasingly central to The ZAO's community engagement.\n\nFarcaster's integration with on-chain identity aligned with The ZAO's broader approach to soulbound reputation and verifiable participation.\n\nExact date, Farcaster channel, and attendance: Unknown (approximately March 2024).",
+      "highlights": [
+        "First Farcaster Space",
+        "Approx. March 2024",
+        "Platform Shift"
+      ],
+      "relatedLinks": [],
+      "media": [],
+      "contributors": [],
+      "mediaNeeded": false
+    },
+    {
+      "id": "fractal-first-facilitatorless",
+      "slug": "fractal-first-facilitatorless-session",
+      "era": "live-governance",
+      "year": "2024",
+      "date": "2024-02-01",
+      "title": "First Session Without Designated Facilitator (Approximate)",
+      "category": "governance",
+      "importance": "optional",
+      "seriesId": "zao-fractal-governance",
+      "isSeriesRoot": false,
+      "summary": "First Respect Game session that ran without a single designated facilitator. Introduced a change in process toward distributed moderation.",
+      "fullDescription": "By approximately early 2024, The ZAO tested running a Respect Game session without a single designated facilitator. This represented a shift toward distributed moderation, where participants shared responsibility for keeping the session on track.\n\nThe experiment tested whether the governance format could function without centralized coordination—a key question for any system claiming to be decentralized.\n\nExact date, session number, and whether this became standard practice: Unknown (approximately February 2024).",
+      "highlights": [
+        "First Facilitatorless Session",
+        "Approx. February 2024",
+        "Distributed Moderation Test"
+      ],
+      "relatedLinks": [],
+      "media": [],
+      "contributors": [],
+      "mediaNeeded": false
+    },
+    {
+      "id": "fractal-first-scoring-change",
+      "slug": "fractal-first-scoring-change",
+      "era": "live-governance",
+      "year": "2024",
+      "date": "2024-01-15",
+      "title": "First Respect Game Scoring Adjustment (Approximate)",
+      "category": "governance",
+      "importance": "optional",
+      "seriesId": "zao-fractal-governance",
+      "isSeriesRoot": false,
+      "summary": "First documented change to the Respect Game scoring or ranking rules. Specific adjustment and rationale are Unknown.",
+      "fullDescription": "By approximately January 2024, The ZAO made its first documented adjustment to the Respect Game scoring mechanics. This represented the governance system iterating on itself—using the process to refine the process.\n\nChanges to scoring rules affect how $ZAO Respect tokens are distributed, which in turn affects reputation and influence within the community. Any modification required community discussion and consensus.\n\nSpecific scoring change, rationale, and community vote results: Unknown (approximately January 2024).",
+      "highlights": [
+        "First Scoring Adjustment",
+        "Approx. January 2024",
+        "Details Unknown"
+      ],
+      "relatedLinks": [],
+      "media": [],
+      "contributors": [],
+      "mediaNeeded": false
+    },
+    {
+      "id": "zao-governance-meetings-begin",
+      "slug": "zao-governance-meetings-begin",
+      "era": "live-governance",
+      "year": "2024",
+      "date": "2024-01-01",
+      "title": "ZAO Governance Meetings Began",
+      "category": "governance",
+      "importance": "core",
+      "location": "Online",
+      "featured": true,
+      "summary": "Began recurring ZAO governance meetings focused on discussion-based coordination and decentralized decision-making.",
+      "fullDescription": "ZAO governance meetings began on January 1, 2024 as discussion-based sessions held on Zoom.\n\nThese meetings established the foundation for structured governance and weekly coordination within the ZAO ecosystem.",
+      "highlights": [
+        "Launched ZAO governance process",
+        "Discussion-based coordination",
+        "Established recurring governance rhythm"
+      ],
+      "relatedLinks": [],
+      "media": [],
+      "contributors": [],
+      "mediaNeeded": false
+    },
+    {
+      "id": "abb-robotics-certification",
+      "slug": "abb-robotics-certification",
+      "era": "live-governance",
+      "year": "2024",
+      "date": "2024-01-01",
+      "title": "ABB Robotics Training Certification",
+      "category": "learning",
+      "importance": "optional",
+      "featured": false,
+      "summary": "Completed ABB robotics training certification, expanding capabilities in multi-vendor robotic systems management.",
+      "fullDescription": "Earned ABB Robotics Training certification in 2024, adding ABB systems expertise to existing FANUC capabilities.\n\nThis multi-vendor certification enabled management of diverse robotic systems across manufacturing and laboratory automation environments.",
+      "highlights": [
+        "ABB robot programming",
+        "Multi-vendor robotics expertise",
+        "Laboratory automation support"
+      ],
+      "relatedLinks": [],
+      "media": [],
+      "contributors": [],
+      "mediaNeeded": false
+    },
+    {
+      "id": "optimism-fractal-recognition",
+      "slug": "optimism-fractal-recognition",
+      "era": "live-governance",
+      "year": "2023",
+      "date": "2023-12-01",
+      "title": "Optimism Fractal Recognition",
+      "category": "governance",
+      "importance": "supporting",
+      "summary": "ZAO Fractal featured on Optimism Fractal's feedback page. Third-party validation of governance model.",
+      "fullDescription": "The Optimism Fractal community formally recognized Zaal's work with ZAO Fractal. On their feedback page, Zaal is listed as 'Founder of Ztalent Music Agency and ZAO Fractal' alongside other notable Optimism contributors.\n\nRosmari, an Optimism Fractal co-founder, highlighted ZAO's impact in a testimonial: Zaal was called a 'highly respected Optimism Fractal community member' whose ZAO fractal 'already [has] 20+ events playing the beloved Respect Game.'\n\nZaal himself gave feedback on Optimism calls, stating: 'fractal governance through gamification is super exciting and I'm glad we at @ZAOMUSIC are building a fractal game to decentralize voting power in our community.'\n\nThis third-party validation positioned ZAO as a case study in creative-industry DAOs, demonstrating that fractal governance works beyond DeFi and developer communities.\n\nExact recognition date: Unknown (approximately late 2023, around Optimism Fractal's one-year anniversary).",
+      "highlights": [
+        "Optimism Fractal Featured",
+        "20+ Respect Games",
+        "Third-Party Validation",
+        "Creative-Industry DAO"
+      ],
+      "relatedLinks": [
+        {
+          "label": "Optimism Fractal Feedback",
+          "url": "https://optimismfractal.com/feedback"
+        }
+      ],
+      "media": [],
+      "contributors": []
+    },
+    {
+      "id": "first-event-lead-organizer",
+      "slug": "first-event-lead-organizer",
+      "era": "live-governance",
+      "year": "2023",
+      "date": "2023-11-19",
+      "title": "Produced First Event as Lead Organizer",
+      "category": "productions",
+      "importance": "core",
+      "location": "Online",
+      "featured": false,
+      "summary": "Led and organized the panel event 'Why Blockchain Matters for Musicians,' coordinating hosts, speakers, and educational flow.",
+      "fullDescription": "Produced and led the online panel 'Why Blockchain Matters for Musicians,' concluding on November 19, 2023.\n\nSet the agenda, controlled the flow, and coordinated hosts and panelists to educate musicians about Web3 concepts and applications.",
+      "highlights": [
+        "Led first event as primary organizer",
+        "Coordinated multi-host panel discussion",
+        "Focused on Web3 education for musicians"
+      ],
+      "relatedLinks": [],
+      "media": [],
+      "contributors": [],
+      "mediaNeeded": false
+    },
+    {
+      "id": "blockchain-musicians-workshop",
+      "slug": "blockchain-matters-musicians",
+      "era": "live-governance",
+      "year": "2023",
+      "date": "2023-11-18",
+      "title": "Why Blockchain Matters 4 Musicians",
+      "category": "community",
+      "importance": "supporting",
+      "summary": "First hosted event. Virtual workshop with Music Tech Connect on blockchain for independent musicians.",
+      "fullDescription": "This was Zaal's first public speaking event—a virtual workshop explaining blockchain technology to independent musicians. Co-hosted with Brandon David of Music Tech Connect.\n\nAnnounced on Twitter by @MusicTechMedia on November 11, 2023: 'Join us for Why Blockchain Matters 4 Musicians on Nov 18th, and dive deep into the harmony of music and technology.'\n\nThe session covered NFTs, decentralized platforms, and on-chain monetization for artists. This was the prototype for ZAO's educational mission: demystifying Web3 for creators.\n\nThe workshop attracted musicians curious about Web3 but intimidated by the technical jargon. Several attendees later joined The ZAO community.\n\nFormat: Unknown (likely Twitter Space or Zoom webinar). Recording: Unknown. Attendance count: Unknown.",
+      "highlights": [
+        "First Hosted Event",
+        "Music Tech Connect",
+        "Artist Education",
+        "November 18, 2023"
+      ],
+      "relatedLinks": [],
+      "media": [],
+      "contributors": [
+        "Brandon David (Music Tech Connect)"
+      ]
+    },
+    {
+      "id": "fractal-pre-optimism-recognition",
+      "slug": "fractal-pre-optimism-recognition",
+      "era": "live-governance",
+      "year": "2023",
+      "date": "2023-10-15",
+      "title": "Internal Milestone: 10+ Respect Games (Approximate)",
+      "category": "governance",
+      "importance": "optional",
+      "seriesId": "zao-fractal-governance",
+      "isSeriesRoot": false,
+      "summary": "The ZAO reached approximately 10 Respect Game sessions before external recognition from Optimism Fractal. Exact session count at this point is Approximate.",
+      "fullDescription": "By approximately mid-October 2023, The ZAO had run an estimated 10+ Respect Game sessions. This internal milestone preceded the formal recognition from Optimism Fractal that came in late 2023.\n\nThe consistency of weekly sessions—even without external validation—demonstrated the community's commitment to the governance model. Recognition came after the work, not before.\n\nExact session count at this milestone: Approximate (10+ sessions by October 2023). Attendance trends and notable decisions made: Unknown.",
+      "highlights": [
+        "10+ Sessions Milestone",
+        "Approx. October 2023",
+        "Pre-External Recognition"
+      ],
+      "relatedLinks": [],
+      "media": [],
+      "contributors": [],
+      "mediaNeeded": false
+    },
+    {
+      "id": "first-recurring-space-format",
+      "slug": "first-recurring-space-format",
+      "era": "live-governance",
+      "year": "2023",
+      "date": "2023-10-01",
+      "title": "First Recurring Space Format Established (Approximate)",
+      "category": "community",
+      "importance": "supporting",
+      "seriesId": "live-spaces",
+      "isSeriesRoot": false,
+      "summary": "First instance of a regularly scheduled Space format (weekly or themed). Exact schedule and topic focus are Unknown.",
+      "fullDescription": "By approximately October 2023, Spaces moved from ad-hoc sessions to a recurring format. This introduced predictability for community members and established a rhythm for governance and ecosystem discussions.\n\nThe shift from one-off calls to scheduled programming represented a formalization of live audio as a coordination tool rather than a promotional channel.\n\nExact schedule (weekly, bi-weekly), topic focus, and duration of the recurring format: Unknown (approximately October 2023).",
+      "highlights": [
+        "First Recurring Format",
+        "Approx. October 2023",
+        "Schedule Unknown"
+      ],
+      "relatedLinks": [],
+      "media": [],
+      "contributors": [],
+      "mediaNeeded": false
+    },
+    {
+      "id": "blockchain-101-collectables",
+      "slug": "blockchain-101-collectables",
+      "era": "live-governance",
+      "year": "2023",
+      "date": "2023-10-01",
+      "title": "Blockchain 101 Collectables (Unverified Details)",
+      "category": "learning",
+      "importance": "optional",
+      "summary": "Prototype onchain educational collectibles tentatively referred to as \"Blockchain 101 Collectables.\" Public documentation is limited; many specifics remain unverified.",
+      "fullDescription": "Around late 2023, Zaal experimented with turning blockchain education into a small series of onchain collectibles, internally referred to as \"Blockchain 101 Collectables.\" The intent was to pair simple educational prompts with low-stakes onchain actions.\n\nAt the time of this ledger entry, public documentation and contract references for this experiment are limited. The exact chain, contract address, number of items, and collector counts are Unknown (approximately October 2023).\n\nBecause independent verification is incomplete, this entry is maintained as a placeholder and should be treated as unverified until corroborated by onchain records or public posts.",
+      "highlights": [
+        "Educational Collectibles Prototype",
+        "Approx. October 2023",
+        "Details Unverified"
+      ],
+      "relatedLinks": [],
+      "media": [],
+      "contributors": [],
+      "mediaNeeded": true
+    },
+    {
+      "id": "fractal-bring-friends-incentive",
+      "slug": "fractal-bring-friends-incentive",
+      "era": "live-governance",
+      "year": "2023",
+      "date": "2023-09-01",
+      "title": "First Referral Incentive Experiment (Approximate)",
+      "category": "governance",
+      "importance": "optional",
+      "seriesId": "zao-fractal-governance",
+      "isSeriesRoot": false,
+      "summary": "Tested a 'bring 4 friends' incentive to earn bonus $ZAO Respect tokens. Exact mechanics and participation rates are Unknown.",
+      "fullDescription": "Around September 2023, The ZAO experimented with referral-based incentives within the fractal governance system. The concept: members who brought new participants to Respect Game sessions could earn additional $ZAO tokens.\n\nThis was an early test of growth mechanics within a soulbound token system. The challenge was balancing community expansion with quality participation—more members doesn't automatically mean better governance.\n\nExact incentive structure (e.g., 'bring 4 friends → earn X $ZAO'), participation rates, and whether the experiment continued: Unknown (approximately September 2023).",
+      "highlights": [
+        "Referral Incentive Test",
+        "Approx. September 2023",
+        "Mechanics Unknown"
+      ],
+      "relatedLinks": [],
+      "media": [],
+      "contributors": [],
+      "mediaNeeded": false
+    },
+    {
+      "id": "first-external-community-space",
+      "slug": "first-external-community-space",
+      "era": "live-governance",
+      "year": "2023",
+      "date": "2023-09-01",
+      "title": "First Space with External Community (Approximate)",
+      "category": "community",
+      "importance": "supporting",
+      "seriesId": "live-spaces",
+      "isSeriesRoot": false,
+      "summary": "First Twitter Space co-hosted or cross-promoted with a community outside The ZAO's immediate network. Partner community and topic are Unknown.",
+      "fullDescription": "By approximately September 2023, Zaal began hosting or co-hosting Twitter Spaces that involved communities beyond The ZAO's core membership. This represented a shift from internal coordination calls to cross-community engagement.\n\nThese collaborations introduced The ZAO's governance and creator-economy discussions to new audiences, and brought external perspectives into the ecosystem.\n\nPartner community name, Space topic, and attendance figures: Unknown (approximately September 2023).",
+      "highlights": [
+        "First Cross-Community Space",
+        "Approx. September 2023",
+        "Partner Unknown"
+      ],
+      "relatedLinks": [],
+      "media": [],
+      "contributors": [],
+      "mediaNeeded": false
+    },
+    {
+      "id": "first-hosted-space",
+      "slug": "first-hosted-space",
+      "era": "live-governance",
+      "year": "2023",
+      "date": "2023-08-05",
+      "title": "First Hosted Twitter Space (Approximate)",
+      "category": "community",
+      "importance": "supporting",
+      "seriesId": "live-spaces",
+      "isSeriesRoot": false,
+      "summary": "First time hosting a Twitter Space on X (Twitter), moving from guest to facilitator. Exact topic, guest list, and recording are Unknown.",
+      "fullDescription": "By approximately August 2023, Zaal was not just joining Twitter Spaces—he was hosting them. The first hosted Space marked a shift from participant to facilitator, testing formats that would later inform recurring governance, AMA, and education calls.\n\nPlatform: X (Twitter).\n\nExact date, event title, co-hosts, and link to any recording: Unknown (approximately August 5, 2023).",
+      "highlights": [
+        "First Hosted Space",
+        "Approx. August 2023",
+        "Platform: X (Twitter)"
+      ],
+      "relatedLinks": [],
+      "media": [],
+      "contributors": [],
+      "mediaNeeded": false
+    },
+    {
+      "id": "fractal-first-external-guest",
+      "slug": "fractal-first-external-guest",
+      "era": "live-governance",
+      "year": "2023",
+      "date": "2023-08-01",
+      "title": "First External Guest at Fractal Session (Approximate)",
+      "category": "governance",
+      "importance": "optional",
+      "seriesId": "zao-fractal-governance",
+      "isSeriesRoot": false,
+      "summary": "First time an external community member or collaborator joined a ZAO Fractal governance session. Guest identity and session topic are Unknown.",
+      "fullDescription": "By approximately August 2023, The ZAO's fractal governance sessions had attracted interest from outside the core community. The first external guest joined a session, marking a shift from internal coordination to broader ecosystem engagement.\n\nExternal participation validated the governance model's appeal beyond the founding group. It also introduced new perspectives into the Respect Game dynamics.\n\nExact date: Approximate (August 2023). Guest identity, session topic, and any resulting collaborations: Unknown.",
+      "highlights": [
+        "First External Guest",
+        "Approx. August 2023",
+        "Guest Identity Unknown"
+      ],
+      "relatedLinks": [],
+      "media": [],
+      "contributors": [],
+      "mediaNeeded": false
+    },
+    {
+      "id": "zao-leaderboard",
+      "slug": "zao-leaderboard-system",
+      "era": "live-governance",
+      "year": "2023",
+      "date": "2023-07-01",
+      "title": "ZAO Leaderboard System",
+      "category": "governance",
+      "importance": "supporting",
+      "summary": "Gamified contribution tracking. Points for introductions, meetings, articles, and artist profiles. Soulbound $ZAO linkage.",
+      "fullDescription": "The ZAO Leaderboard quantifies community contributions through a structured point system. Members earn points for specific actions:\n\n• Introduction in ZAO Verse: 25 points\n• Respect Game attendance (camera on): 10 points per meeting\n• Share contributions and help community: Points based on ranking\n• Full newsletter article: 50 points\n• Short article: 10 points\n• Editor: 10 points per edited piece\n• Artist profile on website: 50 points\n\nPoints correspond to soulbound $ZAO token balances, creating on-chain reputation that can't be bought or transferred. The system incentivizes consistent participation over one-time contributions.\n\nThis gamification layer laid the groundwork for ZABAL's cross-platform engagement tracking in 2025. After Farcaster ended its own rewards program, ZAO made the leaderboard cross-platform through ZABAL.\n\nExact launch date: Unknown (approximately mid-2023).",
+      "highlights": [
+        "Point System",
+        "On-Chain Reputation",
+        "Gamified Contributions",
+        "ZABAL Foundation"
+      ],
+      "relatedLinks": [
+        {
+          "label": "Leaderboard",
+          "url": "https://www.thezao.com/zao-leaderboard"
+        },
+        {
+          "label": "$ZAO Token",
+          "url": "https://www.thezao.com/zao-token"
+        }
+      ],
+      "media": [],
+      "contributors": []
+    },
+    {
+      "id": "first-space-appearance",
+      "slug": "first-space-appearance",
+      "era": "live-governance",
+      "year": "2023",
+      "date": "2023-06-09",
+      "title": "First Twitter Space Appearance",
+      "category": "community",
+      "importance": "supporting",
+      "seriesId": "live-spaces",
+      "isSeriesRoot": false,
+      "summary": "First time speaking live on a Twitter Space. Hosted by Love Story Unicorns (@LoveStoryGlobal). Recording status: Unknown.",
+      "fullDescription": "On June 9, 2023, Zaal joined a Twitter Space as a speaker for the first time. The Space was hosted by Love Story Unicorns (@LoveStoryGlobal).\n\nUntil this point, most Web3 participation was asynchronous—Discord, Telegram, group chats, and written updates. Speaking live introduced a different kind of accountability: ideas could be challenged in real time, and relationships were built through voice rather than text.\n\nThis appearance marked the beginning of regular live audio participation that would become central to The ZAO's community-building approach.\n\nExact Space title and link to any recording: Unknown.",
+      "highlights": [
+        "First Live Space",
+        "June 9, 2023",
+        "Host: @LoveStoryGlobal"
+      ],
+      "relatedLinks": [],
+      "media": [],
+      "contributors": [
+        "Love Story Unicorns (@LoveStoryGlobal)"
+      ],
+      "mediaNeeded": false
     },
     {
       "id": "wavewarz",
@@ -558,269 +1194,6 @@
       "contributors": []
     },
     {
-      "id": "fractal-first-respect-game",
-      "slug": "fractal-first-respect-game",
-      "era": "live-governance",
-      "year": "2023",
-      "date": "2023-06-15",
-      "title": "First Respect Game Session (Approximate)",
-      "category": "governance",
-      "importance": "supporting",
-      "seriesId": "zao-fractal-governance",
-      "isSeriesRoot": false,
-      "summary": "The ZAO's first Respect Game session, introducing fractal democracy mechanics to the community. Exact date and attendance are Approximate.",
-      "fullDescription": "The first Respect Game session marked The ZAO's formal adoption of fractal governance. Participants gathered to test the peer-evaluation mechanics that would become central to the community's decision-making process.\n\nThe Respect Game format involves small-group discussions followed by peer ranking. Contributors earn soulbound $ZAO tokens based on the quality of their participation as judged by peers—not moderators or algorithms.\n\nThis session established the template for 77+ weeks of subsequent governance calls.\n\nExact date: Approximate (mid-June 2023). Attendance count and participant names: Unknown.",
-      "highlights": [
-        "First Respect Game",
-        "Approx. June 2023",
-        "Attendance Unknown"
-      ],
-      "relatedLinks": [],
-      "media": [],
-      "contributors": [],
-      "mediaNeeded": false
-    },
-    {
-      "id": "fractal-first-external-guest",
-      "slug": "fractal-first-external-guest",
-      "era": "live-governance",
-      "year": "2023",
-      "date": "2023-08-01",
-      "title": "First External Guest at Fractal Session (Approximate)",
-      "category": "governance",
-      "importance": "optional",
-      "seriesId": "zao-fractal-governance",
-      "isSeriesRoot": false,
-      "summary": "First time an external community member or collaborator joined a ZAO Fractal governance session. Guest identity and session topic are Unknown.",
-      "fullDescription": "By approximately August 2023, The ZAO's fractal governance sessions had attracted interest from outside the core community. The first external guest joined a session, marking a shift from internal coordination to broader ecosystem engagement.\n\nExternal participation validated the governance model's appeal beyond the founding group. It also introduced new perspectives into the Respect Game dynamics.\n\nExact date: Approximate (August 2023). Guest identity, session topic, and any resulting collaborations: Unknown.",
-      "highlights": [
-        "First External Guest",
-        "Approx. August 2023",
-        "Guest Identity Unknown"
-      ],
-      "relatedLinks": [],
-      "media": [],
-      "contributors": [],
-      "mediaNeeded": false
-    },
-    {
-      "id": "fractal-bring-friends-incentive",
-      "slug": "fractal-bring-friends-incentive",
-      "era": "live-governance",
-      "year": "2023",
-      "date": "2023-09-01",
-      "title": "First Referral Incentive Experiment (Approximate)",
-      "category": "governance",
-      "importance": "optional",
-      "seriesId": "zao-fractal-governance",
-      "isSeriesRoot": false,
-      "summary": "Tested a 'bring 4 friends' incentive to earn bonus $ZAO Respect tokens. Exact mechanics and participation rates are Unknown.",
-      "fullDescription": "Around September 2023, The ZAO experimented with referral-based incentives within the fractal governance system. The concept: members who brought new participants to Respect Game sessions could earn additional $ZAO tokens.\n\nThis was an early test of growth mechanics within a soulbound token system. The challenge was balancing community expansion with quality participation—more members doesn't automatically mean better governance.\n\nExact incentive structure (e.g., 'bring 4 friends → earn X $ZAO'), participation rates, and whether the experiment continued: Unknown (approximately September 2023).",
-      "highlights": [
-        "Referral Incentive Test",
-        "Approx. September 2023",
-        "Mechanics Unknown"
-      ],
-      "relatedLinks": [],
-      "media": [],
-      "contributors": [],
-      "mediaNeeded": false
-    },
-    {
-      "id": "fractal-pre-optimism-recognition",
-      "slug": "fractal-pre-optimism-recognition",
-      "era": "live-governance",
-      "year": "2023",
-      "date": "2023-10-15",
-      "title": "Internal Milestone: 10+ Respect Games (Approximate)",
-      "category": "governance",
-      "importance": "optional",
-      "seriesId": "zao-fractal-governance",
-      "isSeriesRoot": false,
-      "summary": "The ZAO reached approximately 10 Respect Game sessions before external recognition from Optimism Fractal. Exact session count at this point is Approximate.",
-      "fullDescription": "By approximately mid-October 2023, The ZAO had run an estimated 10+ Respect Game sessions. This internal milestone preceded the formal recognition from Optimism Fractal that came in late 2023.\n\nThe consistency of weekly sessions—even without external validation—demonstrated the community's commitment to the governance model. Recognition came after the work, not before.\n\nExact session count at this milestone: Approximate (10+ sessions by October 2023). Attendance trends and notable decisions made: Unknown.",
-      "highlights": [
-        "10+ Sessions Milestone",
-        "Approx. October 2023",
-        "Pre-External Recognition"
-      ],
-      "relatedLinks": [],
-      "media": [],
-      "contributors": [],
-      "mediaNeeded": false
-    },
-    {
-      "id": "fractal-first-facilitatorless",
-      "slug": "fractal-first-facilitatorless-session",
-      "era": "live-governance",
-      "year": "2024",
-      "date": "2024-02-01",
-      "title": "First Session Without Designated Facilitator (Approximate)",
-      "category": "governance",
-      "importance": "optional",
-      "seriesId": "zao-fractal-governance",
-      "isSeriesRoot": false,
-      "summary": "First Respect Game session that ran without a single designated facilitator. Introduced a change in process toward distributed moderation.",
-      "fullDescription": "By approximately early 2024, The ZAO tested running a Respect Game session without a single designated facilitator. This represented a shift toward distributed moderation, where participants shared responsibility for keeping the session on track.\n\nThe experiment tested whether the governance format could function without centralized coordination—a key question for any system claiming to be decentralized.\n\nExact date, session number, and whether this became standard practice: Unknown (approximately February 2024).",
-      "highlights": [
-        "First Facilitatorless Session",
-        "Approx. February 2024",
-        "Distributed Moderation Test"
-      ],
-      "relatedLinks": [],
-      "media": [],
-      "contributors": [],
-      "mediaNeeded": false
-    },
-    {
-      "id": "fractal-first-scoring-change",
-      "slug": "fractal-first-scoring-change",
-      "era": "live-governance",
-      "year": "2024",
-      "date": "2024-01-15",
-      "title": "First Respect Game Scoring Adjustment (Approximate)",
-      "category": "governance",
-      "importance": "optional",
-      "seriesId": "zao-fractal-governance",
-      "isSeriesRoot": false,
-      "summary": "First documented change to the Respect Game scoring or ranking rules. Specific adjustment and rationale are Unknown.",
-      "fullDescription": "By approximately January 2024, The ZAO made its first documented adjustment to the Respect Game scoring mechanics. This represented the governance system iterating on itself—using the process to refine the process.\n\nChanges to scoring rules affect how $ZAO Respect tokens are distributed, which in turn affects reputation and influence within the community. Any modification required community discussion and consensus.\n\nSpecific scoring change, rationale, and community vote results: Unknown (approximately January 2024).",
-      "highlights": [
-        "First Scoring Adjustment",
-        "Approx. January 2024",
-        "Details Unknown"
-      ],
-      "relatedLinks": [],
-      "media": [],
-      "contributors": [],
-      "mediaNeeded": false
-    },
-    {
-      "id": "fractal-irl-governance",
-      "slug": "fractal-irl-governance-session",
-      "era": "live-governance",
-      "year": "2024",
-      "date": "2024-04-03",
-      "title": "First Governance Session During IRL Event",
-      "category": "governance",
-      "importance": "supporting",
-      "seriesId": "zao-fractal-governance",
-      "isSeriesRoot": false,
-      "summary": "First time fractal governance ran during an in-person ZAO event (ZAO-PALOOZA at NFT NYC). Format adaptation details are Unknown.",
-      "fullDescription": "On April 3, 2024, The ZAO ran a governance session during ZAO-PALOOZA at NFT NYC. This marked the first instance of fractal governance operating in an IRL context rather than purely virtual.\n\nAdapting the Respect Game format to a live event introduced new variables: physical space constraints, mixed attention from attendees, and the energy of an in-person gathering. The session tested whether the governance model could function outside its native digital environment.\n\nFormat adaptations, attendance, and outcomes: Unknown.",
-      "highlights": [
-        "First IRL Governance",
-        "ZAO-PALOOZA",
-        "April 3, 2024"
-      ],
-      "relatedLinks": [],
-      "media": [],
-      "contributors": [],
-      "mediaNeeded": false
-    },
-    {
-      "id": "first-event-lead-organizer",
-      "slug": "first-event-lead-organizer",
-      "era": "live-governance",
-      "year": "2023",
-      "date": "2023-11-19",
-      "title": "Produced First Event as Lead Organizer",
-      "category": "productions",
-      "importance": "core",
-      "location": "Online",
-      "featured": false,
-      "summary": "Led and organized the panel event 'Why Blockchain Matters for Musicians,' coordinating hosts, speakers, and educational flow.",
-      "fullDescription": "Produced and led the online panel 'Why Blockchain Matters for Musicians,' concluding on November 19, 2023.\n\nSet the agenda, controlled the flow, and coordinated hosts and panelists to educate musicians about Web3 concepts and applications.",
-      "highlights": [
-        "Led first event as primary organizer",
-        "Coordinated multi-host panel discussion",
-        "Focused on Web3 education for musicians"
-      ],
-      "relatedLinks": [],
-      "media": [],
-      "contributors": [],
-      "mediaNeeded": false
-    },
-    {
-      "id": "blockchain-musicians-workshop",
-      "slug": "blockchain-matters-musicians",
-      "era": "live-governance",
-      "year": "2023",
-      "date": "2023-11-18",
-      "title": "Why Blockchain Matters 4 Musicians",
-      "category": "community",
-      "importance": "supporting",
-      "summary": "First hosted event. Virtual workshop with Music Tech Connect on blockchain for independent musicians.",
-      "fullDescription": "This was Zaal's first public speaking event—a virtual workshop explaining blockchain technology to independent musicians. Co-hosted with Brandon David of Music Tech Connect.\n\nAnnounced on Twitter by @MusicTechMedia on November 11, 2023: 'Join us for Why Blockchain Matters 4 Musicians on Nov 18th, and dive deep into the harmony of music and technology.'\n\nThe session covered NFTs, decentralized platforms, and on-chain monetization for artists. This was the prototype for ZAO's educational mission: demystifying Web3 for creators.\n\nThe workshop attracted musicians curious about Web3 but intimidated by the technical jargon. Several attendees later joined The ZAO community.\n\nFormat: Unknown (likely Twitter Space or Zoom webinar). Recording: Unknown. Attendance count: Unknown.",
-      "highlights": [
-        "First Hosted Event",
-        "Music Tech Connect",
-        "Artist Education",
-        "November 18, 2023"
-      ],
-      "relatedLinks": [],
-      "media": [],
-      "contributors": [
-        "Brandon David (Music Tech Connect)"
-      ]
-    },
-    {
-      "id": "optimism-fractal-recognition",
-      "slug": "optimism-fractal-recognition",
-      "era": "live-governance",
-      "year": "2023",
-      "date": "2023-12-01",
-      "title": "Optimism Fractal Recognition",
-      "category": "governance",
-      "importance": "supporting",
-      "summary": "ZAO Fractal featured on Optimism Fractal's feedback page. Third-party validation of governance model.",
-      "fullDescription": "The Optimism Fractal community formally recognized Zaal's work with ZAO Fractal. On their feedback page, Zaal is listed as 'Founder of Ztalent Music Agency and ZAO Fractal' alongside other notable Optimism contributors.\n\nRosmari, an Optimism Fractal co-founder, highlighted ZAO's impact in a testimonial: Zaal was called a 'highly respected Optimism Fractal community member' whose ZAO fractal 'already [has] 20+ events playing the beloved Respect Game.'\n\nZaal himself gave feedback on Optimism calls, stating: 'fractal governance through gamification is super exciting and I'm glad we at @ZAOMUSIC are building a fractal game to decentralize voting power in our community.'\n\nThis third-party validation positioned ZAO as a case study in creative-industry DAOs, demonstrating that fractal governance works beyond DeFi and developer communities.\n\nExact recognition date: Unknown (approximately late 2023, around Optimism Fractal's one-year anniversary).",
-      "highlights": [
-        "Optimism Fractal Featured",
-        "20+ Respect Games",
-        "Third-Party Validation",
-        "Creative-Industry DAO"
-      ],
-      "relatedLinks": [
-        {
-          "label": "Optimism Fractal Feedback",
-          "url": "https://optimismfractal.com/feedback"
-        }
-      ],
-      "media": [],
-      "contributors": []
-    },
-    {
-      "id": "zao-leaderboard",
-      "slug": "zao-leaderboard-system",
-      "era": "live-governance",
-      "year": "2023",
-      "date": "2023-07-01",
-      "title": "ZAO Leaderboard System",
-      "category": "governance",
-      "importance": "supporting",
-      "summary": "Gamified contribution tracking. Points for introductions, meetings, articles, and artist profiles. Soulbound $ZAO linkage.",
-      "fullDescription": "The ZAO Leaderboard quantifies community contributions through a structured point system. Members earn points for specific actions:\n\n• Introduction in ZAO Verse: 25 points\n• Respect Game attendance (camera on): 10 points per meeting\n• Share contributions and help community: Points based on ranking\n• Full newsletter article: 50 points\n• Short article: 10 points\n• Editor: 10 points per edited piece\n• Artist profile on website: 50 points\n\nPoints correspond to soulbound $ZAO token balances, creating on-chain reputation that can't be bought or transferred. The system incentivizes consistent participation over one-time contributions.\n\nThis gamification layer laid the groundwork for ZABAL's cross-platform engagement tracking in 2025. After Farcaster ended its own rewards program, ZAO made the leaderboard cross-platform through ZABAL.\n\nExact launch date: Unknown (approximately mid-2023).",
-      "highlights": [
-        "Point System",
-        "On-Chain Reputation",
-        "Gamified Contributions",
-        "ZABAL Foundation"
-      ],
-      "relatedLinks": [
-        {
-          "label": "Leaderboard",
-          "url": "https://www.thezao.com/zao-leaderboard"
-        },
-        {
-          "label": "$ZAO Token",
-          "url": "https://www.thezao.com/zao-token"
-        }
-      ],
-      "media": [],
-      "contributors": []
-    },
-    {
       "id": "eth-pdx-transition",
       "slug": "eth-pdx-transition",
       "era": "live-governance",
@@ -840,6 +1213,27 @@
       "relatedLinks": [],
       "media": [],
       "contributors": []
+    },
+    {
+      "id": "first-dao",
+      "slug": "first-dao-eth-pdx",
+      "era": "live-governance",
+      "year": "2023",
+      "date": "2023-04-01",
+      "title": "First DAO-Style Community: ETH PDX",
+      "category": "community",
+      "importance": "supporting",
+      "summary": "Joined ETH PDX, Portland's Ethereum community, as the first DAO-style collective he participated in. Exact join date and role details are Unknown.",
+      "fullDescription": "ETH PDX was the first Ethereum-focused community Zaal treated as a DAO-style collective, even if it wasn't a formal onchain DAO. The group ran local meetups, shared learning resources, and experimented with community-driven programming.\n\nFor Zaal, it was an early experience of contributing to a shared agenda instead of only consuming content.\n\nExact join date, any organizer roles, and details of formal governance structure (if any): Unknown (approximately April 2023).",
+      "highlights": [
+        "First DAO-Style Collective",
+        "Portland Ethereum Community",
+        "Approx. April 2023"
+      ],
+      "relatedLinks": [],
+      "media": [],
+      "contributors": [],
+      "mediaNeeded": false
     },
     {
       "id": "first-onchain-transaction",
@@ -890,683 +1284,6 @@
       "mediaNeeded": false
     },
     {
-      "id": "first-dao",
-      "slug": "first-dao-eth-pdx",
-      "era": "live-governance",
-      "year": "2023",
-      "date": "2023-04-01",
-      "title": "First DAO-Style Community: ETH PDX",
-      "category": "community",
-      "importance": "supporting",
-      "summary": "Joined ETH PDX, Portland's Ethereum community, as the first DAO-style collective he participated in. Exact join date and role details are Unknown.",
-      "fullDescription": "ETH PDX was the first Ethereum-focused community Zaal treated as a DAO-style collective, even if it wasn't a formal onchain DAO. The group ran local meetups, shared learning resources, and experimented with community-driven programming.\n\nFor Zaal, it was an early experience of contributing to a shared agenda instead of only consuming content.\n\nExact join date, any organizer roles, and details of formal governance structure (if any): Unknown (approximately April 2023).",
-      "highlights": [
-        "First DAO-Style Collective",
-        "Portland Ethereum Community",
-        "Approx. April 2023"
-      ],
-      "relatedLinks": [],
-      "media": [],
-      "contributors": [],
-      "mediaNeeded": false
-    },
-    {
-      "id": "first-space-appearance",
-      "slug": "first-space-appearance",
-      "era": "live-governance",
-      "year": "2023",
-      "date": "2023-06-09",
-      "title": "First Twitter Space Appearance",
-      "category": "community",
-      "importance": "supporting",
-      "seriesId": "live-spaces",
-      "isSeriesRoot": false,
-      "summary": "First time speaking live on a Twitter Space. Hosted by Love Story Unicorns (@LoveStoryGlobal). Recording status: Unknown.",
-      "fullDescription": "On June 9, 2023, Zaal joined a Twitter Space as a speaker for the first time. The Space was hosted by Love Story Unicorns (@LoveStoryGlobal).\n\nUntil this point, most Web3 participation was asynchronous—Discord, Telegram, group chats, and written updates. Speaking live introduced a different kind of accountability: ideas could be challenged in real time, and relationships were built through voice rather than text.\n\nThis appearance marked the beginning of regular live audio participation that would become central to The ZAO's community-building approach.\n\nExact Space title and link to any recording: Unknown.",
-      "highlights": [
-        "First Live Space",
-        "June 9, 2023",
-        "Host: @LoveStoryGlobal"
-      ],
-      "relatedLinks": [],
-      "media": [],
-      "contributors": [
-        "Love Story Unicorns (@LoveStoryGlobal)"
-      ],
-      "mediaNeeded": false
-    },
-    {
-      "id": "first-hosted-space",
-      "slug": "first-hosted-space",
-      "era": "live-governance",
-      "year": "2023",
-      "date": "2023-08-05",
-      "title": "First Hosted Twitter Space (Approximate)",
-      "category": "community",
-      "importance": "supporting",
-      "seriesId": "live-spaces",
-      "isSeriesRoot": false,
-      "summary": "First time hosting a Twitter Space on X (Twitter), moving from guest to facilitator. Exact topic, guest list, and recording are Unknown.",
-      "fullDescription": "By approximately August 2023, Zaal was not just joining Twitter Spaces—he was hosting them. The first hosted Space marked a shift from participant to facilitator, testing formats that would later inform recurring governance, AMA, and education calls.\n\nPlatform: X (Twitter).\n\nExact date, event title, co-hosts, and link to any recording: Unknown (approximately August 5, 2023).",
-      "highlights": [
-        "First Hosted Space",
-        "Approx. August 2023",
-        "Platform: X (Twitter)"
-      ],
-      "relatedLinks": [],
-      "media": [],
-      "contributors": [],
-      "mediaNeeded": false
-    },
-    {
-      "id": "first-external-community-space",
-      "slug": "first-external-community-space",
-      "era": "live-governance",
-      "year": "2023",
-      "date": "2023-09-01",
-      "title": "First Space with External Community (Approximate)",
-      "category": "community",
-      "importance": "supporting",
-      "seriesId": "live-spaces",
-      "isSeriesRoot": false,
-      "summary": "First Twitter Space co-hosted or cross-promoted with a community outside The ZAO's immediate network. Partner community and topic are Unknown.",
-      "fullDescription": "By approximately September 2023, Zaal began hosting or co-hosting Twitter Spaces that involved communities beyond The ZAO's core membership. This represented a shift from internal coordination calls to cross-community engagement.\n\nThese collaborations introduced The ZAO's governance and creator-economy discussions to new audiences, and brought external perspectives into the ecosystem.\n\nPartner community name, Space topic, and attendance figures: Unknown (approximately September 2023).",
-      "highlights": [
-        "First Cross-Community Space",
-        "Approx. September 2023",
-        "Partner Unknown"
-      ],
-      "relatedLinks": [],
-      "media": [],
-      "contributors": [],
-      "mediaNeeded": false
-    },
-    {
-      "id": "first-farcaster-space",
-      "slug": "first-farcaster-native-space",
-      "era": "live-governance",
-      "year": "2024",
-      "date": "2024-03-01",
-      "title": "First Farcaster-Native Space (Approximate)",
-      "category": "community",
-      "importance": "supporting",
-      "seriesId": "live-spaces",
-      "isSeriesRoot": false,
-      "summary": "First live audio session hosted natively on Farcaster rather than Twitter/X. Exact date and format are Approximate.",
-      "fullDescription": "By approximately early 2024, live audio coordination moved beyond Twitter Spaces to include Farcaster-native formats. This marked a shift toward the decentralized social protocol that would become increasingly central to The ZAO's community engagement.\n\nFarcaster's integration with on-chain identity aligned with The ZAO's broader approach to soulbound reputation and verifiable participation.\n\nExact date, Farcaster channel, and attendance: Unknown (approximately March 2024).",
-      "highlights": [
-        "First Farcaster Space",
-        "Approx. March 2024",
-        "Platform Shift"
-      ],
-      "relatedLinks": [],
-      "media": [],
-      "contributors": [],
-      "mediaNeeded": false
-    },
-    {
-      "id": "first-recurring-space-format",
-      "slug": "first-recurring-space-format",
-      "era": "live-governance",
-      "year": "2023",
-      "date": "2023-10-01",
-      "title": "First Recurring Space Format Established (Approximate)",
-      "category": "community",
-      "importance": "supporting",
-      "seriesId": "live-spaces",
-      "isSeriesRoot": false,
-      "summary": "First instance of a regularly scheduled Space format (weekly or themed). Exact schedule and topic focus are Unknown.",
-      "fullDescription": "By approximately October 2023, Spaces moved from ad-hoc sessions to a recurring format. This introduced predictability for community members and established a rhythm for governance and ecosystem discussions.\n\nThe shift from one-off calls to scheduled programming represented a formalization of live audio as a coordination tool rather than a promotional channel.\n\nExact schedule (weekly, bi-weekly), topic focus, and duration of the recurring format: Unknown (approximately October 2023).",
-      "highlights": [
-        "First Recurring Format",
-        "Approx. October 2023",
-        "Schedule Unknown"
-      ],
-      "relatedLinks": [],
-      "media": [],
-      "contributors": [],
-      "mediaNeeded": false
-    },
-    {
-      "id": "spaces-2023",
-      "slug": "spaces-in-2023",
-      "era": "live-governance",
-      "year": "2023",
-      "date": "2023-12-31",
-      "title": "Spaces in 2023",
-      "category": "community",
-      "importance": "supporting",
-      "seriesId": "live-spaces",
-      "isSeriesRoot": false,
-      "summary": "Live audio emerged as a coordination layer. Early experimentation on Twitter/X with guest appearances, first hosted sessions, and initial recurring formats.",
-      "fullDescription": "In 2023, live audio became a primary tool for community coordination and ecosystem building. Spaces served multiple functions: onboarding new community members, discussing governance proposals, and connecting with aligned ecosystems.\n\nThe year began with guest appearances on partner-hosted Spaces and evolved into self-hosted sessions by mid-year. By late 2023, recurring formats began to take shape, establishing predictable touchpoints for the community.\n\nPlatform: Primarily Twitter/X throughout 2023.\n\nNotable guests, specific episode counts, and recordings from this period: Unknown. Future child events may document individual sessions as records surface.",
-      "highlights": [
-        "Early Experimentation",
-        "Twitter/X Primary",
-        "Guest → Host Evolution"
-      ],
-      "relatedLinks": [],
-      "media": [],
-      "contributors": [],
-      "mediaNeeded": false
-    },
-    {
-      "id": "spaces-2024",
-      "slug": "spaces-in-2024",
-      "era": "live-governance",
-      "year": "2024",
-      "date": "2024-12-31",
-      "title": "Spaces in 2024",
-      "category": "community",
-      "importance": "supporting",
-      "seriesId": "live-spaces",
-      "isSeriesRoot": false,
-      "summary": "Spaces matured into recurring governance infrastructure. Regular cadence across Twitter/X and Farcaster, supporting events, partnerships, and ecosystem coordination.",
-      "fullDescription": "In 2024, Spaces evolved from experimental sessions into recurring governance and community infrastructure. The cadence became regular, with weekly or themed calls supporting ZAO governance, event promotion (ZAO-PALOOZA, ZAO-CHELLA), and cross-community partnerships.\n\nPlatform mix shifted during this period. Twitter/X remained active, but Farcaster-native audio sessions emerged as an alternative venue, reflecting the broader ecosystem's migration toward decentralized social platforms.\n\nSpaces served as coordination layers for in-person events, onboarding pipelines for new contributors, and public-facing touchpoints for external communities.\n\nSpecific guest lists, episode counts, and archived recordings: Unknown. Future child events may document notable sessions as records are verified.",
-      "highlights": [
-        "Recurring Cadence",
-        "Governance Infrastructure",
-        "Twitter/X + Farcaster"
-      ],
-      "relatedLinks": [],
-      "media": [],
-      "contributors": [],
-      "mediaNeeded": false
-    },
-    {
-      "id": "spaces-2025",
-      "slug": "spaces-in-2025",
-      "era": "zabal-synthesis",
-      "year": "2025",
-      "date": "2025-12-31",
-      "title": "Spaces in 2025",
-      "category": "community",
-      "importance": "supporting",
-      "seriesId": "live-spaces",
-      "isSeriesRoot": false,
-      "summary": "Spaces integrated with ZABAL development and podcast formats. Lower volume, higher signal—live audio became a complement to structured content rather than standalone programming.",
-      "fullDescription": "In 2025, live audio Spaces shifted from high-frequency community calls to targeted, high-signal sessions. The format integrated more closely with ZABAL development streams and the Let's Talk About Web3 podcast, serving as live discussion layers rather than standalone programming.\n\nThis reflected a broader consolidation: rather than running parallel Spaces and streams, live audio became a complement to structured content—used for Q&A, governance check-ins, and real-time community feedback during development.\n\nPlatform: Continued presence on both Twitter/X and Farcaster, with platform choice driven by audience and context.\n\nSpecific session counts, guest appearances, and recordings: Unknown (year in progress). Future child events may document notable sessions as they occur.",
-      "highlights": [
-        "ZABAL Integration",
-        "Higher Signal",
-        "Podcast Complement"
-      ],
-      "relatedLinks": [],
-      "media": [],
-      "contributors": [],
-      "mediaNeeded": false
-    },
-    {
-      "id": "blockchain-101-collectables",
-      "slug": "blockchain-101-collectables",
-      "era": "live-governance",
-      "year": "2023",
-      "date": "2023-10-01",
-      "title": "Blockchain 101 Collectables (Unverified Details)",
-      "category": "learning",
-      "importance": "optional",
-      "summary": "Prototype onchain educational collectibles tentatively referred to as \"Blockchain 101 Collectables.\" Public documentation is limited; many specifics remain unverified.",
-      "fullDescription": "Around late 2023, Zaal experimented with turning blockchain education into a small series of onchain collectibles, internally referred to as \"Blockchain 101 Collectables.\" The intent was to pair simple educational prompts with low-stakes onchain actions.\n\nAt the time of this ledger entry, public documentation and contract references for this experiment are limited. The exact chain, contract address, number of items, and collector counts are Unknown (approximately October 2023).\n\nBecause independent verification is incomplete, this entry is maintained as a placeholder and should be treated as unverified until corroborated by onchain records or public posts.",
-      "highlights": [
-        "Educational Collectibles Prototype",
-        "Approx. October 2023",
-        "Details Unverified"
-      ],
-      "relatedLinks": [],
-      "media": [],
-      "contributors": [],
-      "mediaNeeded": true
-    },
-    {
-      "id": "zao-formation",
-      "slug": "zao-formation",
-      "era": "web3-awakening",
-      "year": "2022",
-      "date": "2022-12-01",
-      "title": "ZAO Formation Begins",
-      "category": "governance",
-      "importance": "core",
-      "summary": "Early ZAO formation with Samantha 'Candy' Kinney, who named the community. Experimentation in decentralized coordination.",
-      "fullDescription": "In 2022, Zaal formally founded The ZAO (ZTalent Artist Organization), crystallizing his vision for a Web3 music creators' collective.\n\nThe name 'ZAO' was coined with the help of Samantha 'Candy' Kinney, who is listed as a ZAO Co-Founder and Visual Brand Strategist. The ZAO started as conversations between Zaal and Candy about what decentralized coordination could look like for creators.\n\nThe founding followed Zaal's personal Web3 'rabbit hole' moment earlier in 2021—the GameStop saga showed him the power of decentralization. By late 2022, having experimented with educational DAOs (Web3 Academy) and local meetups, Zaal set out to build his own community for independent artists.\n\nEarly experiments were informal: group chats, shared docs, small governance tests. No tokens yet, no formal structure. Just people figuring out how to make decisions together.\n\nOne of the first artists in The ZAO was Jango UU—Zaal had managed Jango in the traditional music industry and brought him into the Web3 fold.\n\nExact inception date: Unknown (approximately late 2022).",
-      "highlights": [
-        "Named by Candy",
-        "Early Experiments",
-        "Pre-Token",
-        "Jango UU First Artist"
-      ],
-      "relatedLinks": [
-        {
-          "label": "The ZAO",
-          "url": "https://www.thezao.com"
-        }
-      ],
-      "media": [],
-      "contributors": [
-        "Samantha 'Candy' Kinney"
-      ]
-    },
-    {
-      "id": "web3-academy-end",
-      "slug": "web3-academy-dao-ends",
-      "era": "web3-awakening",
-      "year": "2022",
-      "date": "2022-12-01",
-      "title": "Web3 Academy DAO Ends",
-      "category": "learning",
-      "importance": "optional",
-      "summary": "The DAO wound down after a year of operation. Zaal took lessons about sustainability and governance.",
-      "fullDescription": "Web3 Academy DAO ran for about a year—educational content, community calls, governance experiments. Zaal participated as a learner and contributor.\n\nThe DAO ended in December 2022. Reasons were typical: contributor burnout, unclear value capture, bear market pressure. It wasn't a failure so much as a completed experiment.\n\nThe experience shaped Zaal's approach to governance: sustainability matters more than growth, clear value flows prevent burnout, and honest endings are better than zombie projects.",
-      "highlights": [
-        "Completed Experiment",
-        "Sustainability Lessons",
-        "Honest Ending"
-      ],
-      "relatedLinks": [],
-      "media": [],
-      "contributors": []
-    },
-    {
-      "id": "web3-academy-start",
-      "slug": "web3-academy-start",
-      "era": "web3-awakening",
-      "year": "2022",
-      "date": "2022-01-01",
-      "title": "Web3 Academy: Learning Phase",
-      "category": "learning",
-      "importance": "supporting",
-      "summary": "Joined Web3 Academy as a participant. First structured Web3 education beyond self-study.",
-      "fullDescription": "Web3 Academy provided Zaal's first structured Web3 education. Before this, learning was scattered—YouTube videos, Discord lurking, failed transactions on testnets.\n\nThe program covered fundamentals: wallet security, DeFi mechanics, DAO participation, NFT minting. More importantly, it introduced a cohort of builders at similar stages.\n\nThis was the transition from passive interest to active participation. By the end, Zaal was contributing to governance discussions, not just observing them.",
-      "highlights": [
-        "Structured Learning",
-        "Cohort Community",
-        "Active Participation"
-      ],
-      "relatedLinks": [],
-      "media": [],
-      "contributors": []
-    },
-    {
-      "id": "joined-wyman-gordon-manufacturing-engineer-coop",
-      "slug": "joined-wyman-gordon-manufacturing-engineer-coop",
-      "era": "early-career",
-      "year": "2021",
-      "date": "2021-01-01",
-      "title": "Joined Wyman Gordon as Manufacturing Engineer Co-op",
-      "category": "career",
-      "importance": "supporting",
-      "location": "Worcester, MA",
-      "featured": false,
-      "summary": "Joined Wyman Gordon as a manufacturing engineering co-op supporting forging operations, compliance systems, and documentation digitization.",
-      "fullDescription": "Joined Wyman Gordon in January 2021 as a Manufacturing Engineer Co-op at an isothermal forging facility.\n\nSupported machining, heat treat, quality, and compliance teams while digitizing over a decade of training documentation.",
-      "highlights": [
-        "Digitized 14 years of training documentation",
-        "Supported compliance and audit workflows",
-        "Worked across manufacturing departments"
-      ],
-      "relatedLinks": [],
-      "media": [],
-      "contributors": [],
-      "mediaNeeded": false
-    },
-    {
-      "id": "graduated-rit-electrical-engineering",
-      "slug": "graduated-rit-electrical-engineering",
-      "era": "web3-awakening",
-      "year": "2022",
-      "date": "2022-05-01",
-      "title": "Graduated from RIT with Electrical Engineering Degree",
-      "category": "learning",
-      "importance": "core",
-      "location": "Rochester, NY",
-      "featured": true,
-      "summary": "Completed Bachelor of Science in Electrical Engineering, concluding formal academic training in automation, controls, and applied engineering systems.",
-      "fullDescription": "Graduated from Rochester Institute of Technology in May 2022 with a Bachelor of Science in Electrical Engineering.\n\nThis milestone marked readiness for full-time engineering roles and industrial systems work.",
-      "highlights": [
-        "Earned B.S. in Electrical Engineering",
-        "Completed control systems and electronics coursework",
-        "Transitioned to professional engineering roles"
-      ],
-      "relatedLinks": [],
-      "media": [],
-      "contributors": [],
-      "mediaNeeded": false
-    },
-    {
-      "id": "founded-zao",
-      "slug": "founded-zao",
-      "era": "web3-awakening",
-      "year": "2022",
-      "date": "2022-01-01",
-      "title": "Founded ZAO",
-      "category": "community",
-      "importance": "core",
-      "featured": true,
-      "summary": "Founded ZAO, a decentralized creative ecosystem focused on empowering artists through Web3 tools, governance, and community coordination.",
-      "fullDescription": "Founded ZAO in 2022 as a decentralized creative ecosystem for artists and builders.\n\nThe initiative combined community coordination, Web3 experimentation, and emerging governance models.",
-      "highlights": [
-        "Founded decentralized creative ecosystem",
-        "Focused on artist empowerment",
-        "Built foundation for governance experiments"
-      ],
-      "relatedLinks": [],
-      "media": [],
-      "contributors": [],
-      "mediaNeeded": false
-    },
-    {
-      "id": "joined-pcc-structurals-automation-engineer",
-      "slug": "joined-pcc-structurals-automation-engineer",
-      "era": "web3-awakening",
-      "year": "2022",
-      "date": "2022-05-01",
-      "title": "Joined PCC Structurals as Automation Engineer",
-      "category": "career",
-      "importance": "core",
-      "location": "Portland, OR",
-      "featured": true,
-      "summary": "Joined PCC Structurals as Automation Engineer, leading capital automation projects and improving manufacturing throughput.",
-      "fullDescription": "Joined PCC Structurals in May 2022 as an Automation Engineer supporting aerospace manufacturing operations.\n\nLed a ~$1M automation project delivered under budget, compressing a six-month timeline into three months and achieving a sevenfold throughput improvement. Maintained full-time employment while independently building Web3 projects outside work hours.",
-      "highlights": [
-        "Led ~$1M automation capital project",
-        "Compressed project timeline from six months to three",
-        "Achieved ~7× manufacturing throughput improvement",
-        "Delivered project under budget"
-      ],
-      "relatedLinks": [],
-      "media": [],
-      "contributors": [],
-      "mediaNeeded": false
-    },
-    {
-      "id": "pcc-structurals",
-      "slug": "pcc-structurals",
-      "era": "web3-awakening",
-      "year": "2022-2024",
-      "date": "2022-06-01",
-      "title": "PCC Structurals",
-      "location": "Portland, OR",
-      "category": "career",
-      "importance": "supporting",
-      "summary": "Automation Engineer for aerospace manufacturing. $1.5M robotics project, 7× throughput increase, 20% error reduction.",
-      "fullDescription": "PCC Structurals is a division of Precision Castparts Corp, specializing in aerospace metal castings. Zaal worked as an Automation Engineer from 2022 to 2024.\n\nHe led a $1.5 million robotics project that achieved a 7× increase in throughput, and managed capital projects totaling up to $2 million involving FANUC and ABB robotic systems. He also reduced production errors by 20% through PLC (programmable logic controller) programming improvements.\n\nThe work demanded zero-downtime thinking. Aircraft parts require perfection—failure isn't an option. This mindset transferred directly to smart contract development: build systems that don't fail.\n\nPortland's blockchain community was active. Nights and weekends meant meetups, hackathons, Solidity tutorials. The day job funded the Web3 education.\n\nExact employment dates: Unknown (approximately mid-2022 through mid-2024).",
-      "highlights": [
-        "$1.5M Robotics Project",
-        "$2M Capital Projects",
-        "7× Throughput",
-        "20% Error Reduction",
-        "FANUC/ABB Certified"
-      ],
-      "relatedLinks": [],
-      "media": [],
-      "contributors": []
-    },
-    {
-      "id": "joined-me-engineering-electrical-coop",
-      "slug": "joined-me-engineering-electrical-coop",
-      "era": "early-career",
-      "year": "2020",
-      "date": "2020-01-01",
-      "title": "Joined M/E Engineering as Electrical Engineering Co-op",
-      "category": "career",
-      "importance": "supporting",
-      "location": "Rochester, NY",
-      "featured": false,
-      "summary": "Joined M/E Engineering as an electrical engineering co-op supporting CAD-based electrical design and contract drawing revisions.",
-      "fullDescription": "Joined M/E Engineering in early 2020 as an Electrical Engineering Co-op and CAD Operator.\n\nWorked on electrical contract drawings using Revit and MicroStation while applying NEMA standards.",
-      "highlights": [
-        "Produced and revised electrical contract drawings",
-        "Used Revit and MicroStation",
-        "Applied NEMA standards"
-      ],
-      "relatedLinks": [],
-      "media": [],
-      "contributors": [],
-      "mediaNeeded": false
-    },
-    {
-      "id": "theta-chi",
-      "slug": "theta-chi-leadership",
-      "era": "early-career",
-      "year": "2020-2022",
-      "date": "2020-09-01",
-      "title": "Theta Chi Fraternity Leadership",
-      "location": "Rochester, NY",
-      "category": "community",
-      "importance": "supporting",
-      "summary": "Held leadership and coordination roles. Managed events, budgets, and member relations.",
-      "fullDescription": "Zaal held leadership positions in Theta Chi at RIT—roles involving event coordination, budget management, and member relations. The fraternity operated like a small organization with real stakes.\n\nCoordinating 50+ members taught practical governance: how to run meetings that don't waste time, how to allocate limited resources fairly, how to handle conflict without destroying relationships.\n\nThese weren't blockchain skills, but they were coordination skills. The patterns repeat at every scale.",
-      "highlights": [
-        "Event Coordination",
-        "Budget Management",
-        "Member Relations"
-      ],
-      "relatedLinks": [],
-      "media": [],
-      "contributors": []
-    },
-    {
-      "id": "rit-flag-football",
-      "slug": "rit-flag-football",
-      "era": "early-career",
-      "year": "2017-2022",
-      "date": "2017-09-01",
-      "title": "RIT Flag Football: Events Coordinator",
-      "location": "Rochester, NY",
-      "category": "community",
-      "importance": "optional",
-      "summary": "Executive board member. Organized tournaments, managed logistics, built team culture.",
-      "fullDescription": "Zaal served on the executive board of RIT's flag football club, handling event coordination across multiple seasons. The role involved tournament organization, equipment logistics, and team scheduling.\n\nThe club competed regionally, which meant coordinating travel, managing budgets, and representing RIT at external events. Small-scale, but real responsibility.\n\nThis was early practice in community coordination: getting people aligned, handling logistics, creating experiences that people remember.",
-      "highlights": [
-        "Executive Board",
-        "Tournament Organization",
-        "Regional Competition"
-      ],
-      "relatedLinks": [],
-      "media": [],
-      "contributors": []
-    },
-    {
-      "id": "began-electrical-engineering-degree-rit",
-      "slug": "began-electrical-engineering-degree-rit",
-      "era": "early-career",
-      "year": "2018",
-      "date": "2018-09-01",
-      "title": "Began Electrical Engineering Degree at RIT",
-      "category": "learning",
-      "importance": "core",
-      "location": "Rochester, NY",
-      "featured": true,
-      "summary": "Entered Rochester Institute of Technology as an Electrical Engineering student, focusing on control systems, electronics, and applied engineering fundamentals.",
-      "fullDescription": "Began a Bachelor of Science in Electrical Engineering at Rochester Institute of Technology in Fall 2018.\n\nThe program emphasized control systems, electronics, and applied engineering principles, forming the technical foundation for future automation and systems engineering work.",
-      "highlights": [
-        "Entered B.S. Electrical Engineering program",
-        "Focused on control systems and electronics",
-        "Prepared for industry co-op placements"
-      ],
-      "relatedLinks": [],
-      "media": [],
-      "contributors": [],
-      "mediaNeeded": false
-    },
-    {
-      "id": "rit",
-      "slug": "rochester-institute-technology",
-      "era": "early-career",
-      "year": "2018-2022",
-      "date": "2018-08-01",
-      "title": "Rochester Institute of Technology",
-      "location": "Rochester, NY",
-      "category": "career",
-      "importance": "core",
-      "summary": "B.S. Electrical Engineering. Systems thinking foundation. Met Jango UU. GameStop 2021 as Web3 catalyst.",
-      "fullDescription": "Zaal attended RIT from Fall 2018 and graduated in 2022 with a B.S. in Electrical Engineering. The program taught him to think in systems—not individual components, but how everything connects, how failures cascade, how to build resilience, how to debug complex interactions.\n\nThe technical foundation—circuits, control systems, signal processing—translates directly to blockchain architecture. Both domains reward careful thinking about edge cases and failure modes.\n\nThe catalyst for Web3 came during senior year: the early 2021 GameStop stock saga. When Robinhood halted trading of $GME, Zaal realized the need for decentralized systems. This led him to crypto—first via GameStop's NFT marketplace and wallet—and he started thinking about tokenizing music.\n\nMost importantly, RIT is where Zaal met Jango UU. At the time, he was managing Jango in the traditional music industry. He found that traditional music management was limiting and that Web3 could be the answer—giving artists ownership and new revenue streams.\n\nGraduation date: Unknown (approximately May 2022).",
-      "highlights": [
-        "B.S. Electrical Engineering",
-        "Systems Thinking",
-        "Met Jango UU",
-        "GameStop 2021 Catalyst"
-      ],
-      "relatedLinks": [],
-      "media": [],
-      "contributors": [
-        "Jango UU"
-      ]
-    },
-    {
-      "id": "mobed-training",
-      "slug": "mobed-training-india",
-      "era": "foundations",
-      "year": "2011",
-      "date": "2011-07-01",
-      "title": "Mobed Training in India",
-      "category": "learning",
-      "importance": "supporting",
-      "summary": "Completed Mobed (Zoroastrian priesthood) training in India as a teenager. Exact school, city, and curriculum details are Unknown.",
-      "fullDescription": "Long before engineering school or Web3, Zaal trained as a Mobed—a Zoroastrian priest. The training took place in India and involved memorization, ritual practice, and community service.\n\nThis experience introduced an early form of stewardship: being accountable to a community, preserving tradition, and leading ceremonies with care.\n\nExact training institution, city, and detailed curriculum: Unknown (approximately mid-2011).",
-      "highlights": [
-        "Mobed Training",
-        "Spiritual Stewardship",
-        "Approx. 2011"
-      ],
-      "relatedLinks": [],
-      "media": [],
-      "contributors": [],
-      "mediaNeeded": false
-    },
-    {
-      "id": "eagle-scout-award-earned",
-      "slug": "eagle-scout-award-earned",
-      "era": "foundations",
-      "year": "2016",
-      "date": "2016-09-01",
-      "title": "Eagle Scout Award Earned",
-      "category": "milestones",
-      "importance": "core",
-      "featured": false,
-      "summary": "Earned the Eagle Scout rank, completing a leadership service project and demonstrating sustained commitment to responsibility and community service.",
-      "fullDescription": "Earned the Eagle Scout Award in 2016, the highest rank in the Boy Scouts of America. The achievement required years of participation, leadership development, and completion of a major service project.\n\nThis milestone established an early foundation of leadership, accountability, and long-term project ownership that would later influence engineering and community-building work.",
-      "highlights": [
-        "Achieved highest rank in Boy Scouts of America",
-        "Completed a major leadership service project",
-        "Demonstrated long-term commitment and responsibility"
-      ],
-      "relatedLinks": [],
-      "media": [],
-      "contributors": [],
-      "mediaNeeded": false
-    },
-    {
-      "id": "eagle-scout",
-      "slug": "eagle-scout-project",
-      "era": "foundations",
-      "year": "2015-2016",
-      "date": "2016-07-15",
-      "title": "Eagle Scout Rank & Senior Patrol Leader",
-      "category": "milestones",
-      "importance": "supporting",
-      "summary": "Served as Senior Patrol Leader (2015–2016). Completed Eagle Scout rank and service project in July 2016. Project details are Unknown.",
-      "fullDescription": "Zaal served as Senior Patrol Leader (SPL) from 2015 to 2016, a role requiring coordination of troop activities, mentorship of younger scouts, and liaison between youth members and adult leadership.\n\nThe Eagle Scout service project was completed in approximately July 2016. Earning the rank required planning and executing a significant community service project, organizing volunteers, and documenting measurable impact.\n\nThese experiences predate engineering school and Web3 but foreshadow later work: coordinating people, stewarding resources, and leaving something better than found.\n\nExact project description, location, and beneficiary organization: Unknown.",
-      "highlights": [
-        "Senior Patrol Leader 2015–2016",
-        "Eagle Scout July 2016",
-        "Project Details Unknown"
-      ],
-      "relatedLinks": [],
-      "media": [],
-      "contributors": [],
-      "mediaNeeded": false
-    },
-    {
-      "id": "card-board-games-club",
-      "slug": "card-board-games-club-president",
-      "era": "foundations",
-      "year": "2014-2017",
-      "date": "2014-09-01",
-      "title": "Card & Board Games Club — President",
-      "location": "Xaverian High School",
-      "category": "community",
-      "importance": "supporting",
-      "summary": "President of the Card & Board Games Club at Xaverian High School (2014–2017). Weekly meetings, organized tournaments, community outreach, membership growth.",
-      "fullDescription": "At Xaverian High School, Zaal served as President of the Card & Board Games Club from 2014 to 2017. The role involved organizing weekly meetings, coordinating tournaments, conducting community outreach, and growing club membership.\n\nThis was early practice in community building: creating consistent programming, managing logistics, and fostering an environment where people wanted to participate. The skills—showing up regularly, coordinating events, growing a group—would later transfer directly to Web3 community work.\n\nExact membership numbers, tournament formats, and specific outreach activities: Unknown.",
-      "highlights": [
-        "President 2014–2017",
-        "Weekly Meetings",
-        "Tournament Organization",
-        "Membership Growth"
-      ],
-      "relatedLinks": [],
-      "media": [],
-      "contributors": [],
-      "mediaNeeded": false
-    },
-    {
-      "id": "started-college-education",
-      "slug": "started-college-education",
-      "era": "early-career",
-      "year": "2017",
-      "date": "2017-09-01",
-      "title": "Started College Education",
-      "category": "learning",
-      "importance": "core",
-      "featured": false,
-      "summary": "Began college education, marking the transition from secondary education into formal higher education and technical academic training.",
-      "fullDescription": "Started college education in Fall 2017, marking the first step into higher education.\n\nThis period initiated structured academic learning that later progressed into a formal electrical engineering degree program.",
-      "highlights": [
-        "Entered higher education",
-        "Began formal academic training",
-        "Set trajectory toward engineering studies"
-      ],
-      "relatedLinks": [],
-      "media": [],
-      "contributors": [],
-      "mediaNeeded": false
-    },
-    {
-      "id": "gdit-comtech-internship",
-      "slug": "gdit-comtech-internship",
-      "era": "early-career",
-      "year": "2017-2020",
-      "date": "2017-06-01",
-      "title": "GDIT / Comtech Internship",
-      "location": "Westwood, MA",
-      "category": "career",
-      "importance": "supporting",
-      "summary": "Senior Technical Intern (2017–2020). GPS integration for NextGen 911 systems. AWS firewall security improvements (25%). Began via AFCEA fellowship.",
-      "fullDescription": "Zaal worked as a Senior Technical Intern at GDIT/Comtech in Westwood, MA from 2017 to 2020. The internship began via an AFCEA fellowship—a self-initiated opportunity—and continued for three additional summers.\n\nResponsibilities included GPS integration work for NextGen 911 emergency response systems and AWS firewall security improvements that achieved a 25% enhancement in security posture.\n\nThe internship spanned both pre-college and concurrent-with-RIT periods, providing early exposure to mission-critical systems and enterprise security practices. This experience established patterns of working on systems where reliability matters.\n\nExact project names, team size, and detailed technical scope: Unknown.",
-      "highlights": [
-        "AFCEA Fellowship",
-        "NextGen 911 GPS Integration",
-        "25% AWS Security Improvement",
-        "3+ Summers"
-      ],
-      "relatedLinks": [],
-      "media": [],
-      "contributors": [],
-      "mediaNeeded": false
-    },
-    {
-      "id": "lean-six-sigma-yellow-belt",
-      "slug": "lean-six-sigma-yellow-belt",
-      "era": "web3-awakening",
-      "year": "2022",
-      "date": "2022-01-01",
-      "title": "Lean Six Sigma Yellow Belt Certification",
-      "category": "learning",
-      "importance": "optional",
-      "featured": false,
-      "summary": "Earned Lean Six Sigma Yellow Belt certification, supporting process improvement and quality management in manufacturing engineering roles.",
-      "fullDescription": "Completed Lean Six Sigma Yellow Belt certification in 2022, focusing on process improvement methodologies and quality management principles.\n\nThis certification supported manufacturing engineering work at PCC Structurals, enabling data-driven process optimization and waste reduction.",
-      "highlights": [
-        "Process improvement methodology",
-        "Quality management principles",
-        "Manufacturing optimization"
-      ],
-      "relatedLinks": [],
-      "media": [],
-      "contributors": [],
-      "mediaNeeded": false
-    },
-    {
       "id": "fanuc-robotics-certification",
       "slug": "fanuc-robotics-certification",
       "era": "live-governance",
@@ -1582,28 +1299,6 @@
         "FANUC robot programming",
         "Industrial automation systems",
         "Enabled $1M+ capital projects"
-      ],
-      "relatedLinks": [],
-      "media": [],
-      "contributors": [],
-      "mediaNeeded": false
-    },
-    {
-      "id": "abb-robotics-certification",
-      "slug": "abb-robotics-certification",
-      "era": "live-governance",
-      "year": "2024",
-      "date": "2024-01-01",
-      "title": "ABB Robotics Training Certification",
-      "category": "learning",
-      "importance": "optional",
-      "featured": false,
-      "summary": "Completed ABB robotics training certification, expanding capabilities in multi-vendor robotic systems management.",
-      "fullDescription": "Earned ABB Robotics Training certification in 2024, adding ABB systems expertise to existing FANUC capabilities.\n\nThis multi-vendor certification enabled management of diverse robotic systems across manufacturing and laboratory automation environments.",
-      "highlights": [
-        "ABB robot programming",
-        "Multi-vendor robotics expertise",
-        "Laboratory automation support"
       ],
       "relatedLinks": [],
       "media": [],
@@ -1637,40 +1332,392 @@
       "mediaNeeded": false
     },
     {
-      "id": "fractal-impact-concert",
-      "slug": "fractal-impact-concert-2024",
-      "era": "live-governance",
-      "year": "2024",
-      "date": "2024-08-07",
-      "title": "Fractal Impact Concert",
-      "category": "productions",
-      "importance": "supporting",
-      "summary": "Cross-fractal collaboration concert featuring Jose Cabrera, Fellenz Music, and DuoDo Musicia. Hosted by Dan Singjoy (Eden Fractal), EzinCrypto (Token Smart), and BettercallZaal (ZAO Fractal).",
-      "fullDescription": "The Fractal Impact Concert brought together three fractal communities—Eden Fractal, Token Smart, and ZAO Fractal—for a collaborative music event on August 7, 2024.\n\nThe concert featured three musicians: Jose Cabrera, Fellenz Music, and DuoDo Musicia. It was co-hosted by Dan Singjoy from Eden Fractal, EzinCrypto from Token Smart, and BettercallZaal from ZAO Fractal, demonstrating cross-community coordination within the broader fractal ecosystem.\n\nThe event was livestreamed from two perspectives: Token Smart's POV and Eden Fractal's POV, allowing both communities to participate and document the collaboration.\n\nThis concert represented an experiment in inter-fractal coordination, testing whether governance communities could collaborate on cultural production beyond their individual ecosystems.",
+      "id": "zao-formation",
+      "slug": "zao-formation",
+      "era": "web3-awakening",
+      "year": "2022",
+      "date": "2022-12-01",
+      "title": "ZAO Formation Pivot",
+      "category": "governance",
+      "importance": "core",
+      "summary": "Pivoted from ZTalent Agency to The ZAO in December 2022, based on guidance from Candy Toybox, formalizing a broader creator-community mission.",
+      "fullDescription": "In December 2022, Zaal pivoted from ZTalent Agency toward The ZAO as the core ecosystem direction. The shift was made after strategic guidance from Candy Toybox and reflected a move from artist-management framing to community-owned creative infrastructure.\n\nThe pivot expanded scope from a single-agency model into a decentralized creator ecosystem centered on governance, cultural production, and collaborative tooling.\n\nThis became the operating foundation for subsequent ZAO governance, events, and product development across 2023 onward.",
       "highlights": [
-        "3 Fractal Communities",
-        "3 Musicians",
-        "Dual Livestream Coverage",
-        "Cross-Community Coordination"
+        "December 2022 Pivot",
+        "ZTalent Agency -> The ZAO",
+        "Guidance from Candy Toybox",
+        "Creator-Ecosystem Direction Formalized"
       ],
       "relatedLinks": [
         {
-          "label": "Token Smart POV (YouTube)",
-          "url": "https://www.youtube.com/live/10dVBAkLMcI"
-        },
-        {
-          "label": "Eden Fractal POV (YouTube)",
-          "url": "https://www.youtube.com/live/JieC8aCozVk"
+          "label": "The ZAO",
+          "url": "https://www.thezao.com"
         }
       ],
       "media": [],
       "contributors": [
-        "Dan Singjoy",
-        "EzinCrypto",
-        "Jose Cabrera",
-        "Fellenz Music",
-        "DuoDo Musicia"
+        "Samantha 'Candy' Kinney",
+        "Candy Toybox"
+      ]
+    },
+    {
+      "id": "web3-academy-end",
+      "slug": "web3-academy-dao-ends",
+      "era": "web3-awakening",
+      "year": "2022",
+      "date": "2022-12-01",
+      "title": "Web3 Academy DAO Ends",
+      "category": "learning",
+      "importance": "optional",
+      "summary": "The DAO wound down after a year of operation. Zaal took lessons about sustainability and governance.",
+      "fullDescription": "Web3 Academy DAO ran for about a year—educational content, community calls, governance experiments. Zaal participated as a learner and contributor.\n\nThe DAO ended in December 2022. Reasons were typical: contributor burnout, unclear value capture, bear market pressure. It wasn't a failure so much as a completed experiment.\n\nThe experience shaped Zaal's approach to governance: sustainability matters more than growth, clear value flows prevent burnout, and honest endings are better than zombie projects.",
+      "highlights": [
+        "Completed Experiment",
+        "Sustainability Lessons",
+        "Honest Ending"
       ],
+      "relatedLinks": [],
+      "media": [],
+      "contributors": []
+    },
+    {
+      "id": "joined-pcc-structurals-automation-engineer",
+      "slug": "joined-pcc-structurals-automation-engineer",
+      "era": "web3-awakening",
+      "year": "2022",
+      "date": "2022-07-01",
+      "title": "Joined PCC Structurals as Automation Engineer",
+      "category": "career",
+      "importance": "core",
+      "location": "Portland, OR",
+      "featured": true,
+      "summary": "Joined PCC Structurals in July 2022 to lead capital automation projects in aerospace manufacturing.",
+      "fullDescription": "Joined PCC Structurals in July 2022 as an Automation Engineer supporting aerospace manufacturing operations.\n\nPlanned and executed capital projects from conceptual design to close-out, including new construction, facility upgrades, and robotic cell expansions with budgets up to $2 million.\n\nLed a $1.5 million structured-light scanning initiative that reduced inspection timelines by 50% and increased throughput by 7x.",
+      "highlights": [
+        "Started July 2022",
+        "Capital Projects up to $2M",
+        "$1.5M Structured-Light Scanning Project",
+        "50% Faster Inspection",
+        "7x Throughput Improvement"
+      ],
+      "relatedLinks": [],
+      "media": [],
+      "contributors": [],
+      "mediaNeeded": false
+    },
+    {
+      "id": "pcc-structurals",
+      "slug": "pcc-structurals",
+      "era": "web3-awakening",
+      "year": "2022-2024",
+      "date": "2022-07-01",
+      "title": "PCC Structurals",
+      "location": "Portland, OR",
+      "category": "career",
+      "importance": "supporting",
+      "summary": "Automation Engineer at PCC Structurals (July 2022 - July 2024). Capital projects up to $2M, 7x throughput, 50% faster inspection, 20% fewer production errors.",
+      "fullDescription": "PCC Structurals is a Precision Castparts division focused on aerospace castings. Zaal worked there as an Automation Engineer from July 2022 through July 2024 in Portland, Oregon.\n\nHe planned and executed capital projects from conceptual design to close-out with budgets up to $2 million, including new construction, facility upgrades, and robotic cell expansion.\n\nA flagship initiative was a $1.5 million structured-light scanning project that cut inspection timelines by 50% and increased throughput by 7x. He also diagnosed robotic grinding hardware/software issues and implemented PLC improvements that reduced production errors by 20%.\n\nWork required cross-functional collaboration with engineers, maintenance teams, contractors, and vendors, with adherence to IBC, NFPA, and OSHA requirements.",
+      "highlights": [
+        "July 2022 - July 2024",
+        "$2M Capital Project Scope",
+        "$1.5M Scanning Initiative",
+        "50% Inspection Time Reduction",
+        "7x Throughput",
+        "20% Error Reduction"
+      ],
+      "relatedLinks": [],
+      "media": [],
+      "contributors": []
+    },
+    {
+      "id": "graduated-rit-electrical-engineering",
+      "slug": "graduated-rit-electrical-engineering",
+      "era": "web3-awakening",
+      "year": "2022",
+      "date": "2022-05-01",
+      "title": "Graduated from RIT with Electrical Engineering Degree",
+      "category": "learning",
+      "importance": "core",
+      "location": "Rochester, NY",
+      "featured": true,
+      "summary": "Graduated from RIT in May 2022 with a B.S. in Electrical Engineering (GPA 3.3).",
+      "fullDescription": "Graduated from Rochester Institute of Technology in May 2022 with a Bachelor of Science in Electrical Engineering (GPA 3.3).\n\nRelevant coursework included Digital Systems I/II, Circuits I/II, Computation Problem Solving (C), Semiconductor Devices, Linear Systems, Electromagnetic Fields and Transmission Lines, and Digital Electronics.\n\nThe program established a strong base in systems thinking, controls, and reliability engineering that carried directly into automation, capital projects, and later Web3 product building.",
+      "highlights": [
+        "Graduated May 2022",
+        "B.S. Electrical Engineering",
+        "GPA 3.3",
+        "Controls + Reliability Foundation"
+      ],
+      "relatedLinks": [],
+      "media": [],
+      "contributors": [],
+      "mediaNeeded": false
+    },
+    {
+      "id": "web3-academy-start",
+      "slug": "web3-academy-start",
+      "era": "web3-awakening",
+      "year": "2022",
+      "date": "2022-01-01",
+      "title": "Web3 Academy: Learning Phase",
+      "category": "learning",
+      "importance": "supporting",
+      "summary": "Joined Web3 Academy as a participant. First structured Web3 education beyond self-study.",
+      "fullDescription": "Web3 Academy provided Zaal's first structured Web3 education. Before this, learning was scattered—YouTube videos, Discord lurking, failed transactions on testnets.\n\nThe program covered fundamentals: wallet security, DeFi mechanics, DAO participation, NFT minting. More importantly, it introduced a cohort of builders at similar stages.\n\nThis was the transition from passive interest to active participation. By the end, Zaal was contributing to governance discussions, not just observing them.",
+      "highlights": [
+        "Structured Learning",
+        "Cohort Community",
+        "Active Participation"
+      ],
+      "relatedLinks": [],
+      "media": [],
+      "contributors": []
+    },
+    {
+      "id": "lean-six-sigma-yellow-belt",
+      "slug": "lean-six-sigma-yellow-belt",
+      "era": "web3-awakening",
+      "year": "2022",
+      "date": "2022-01-01",
+      "title": "Lean Six Sigma Yellow Belt Certification",
+      "category": "learning",
+      "importance": "optional",
+      "featured": false,
+      "summary": "Earned Lean Six Sigma Yellow Belt certification, supporting process improvement and quality management in manufacturing engineering roles.",
+      "fullDescription": "Completed Lean Six Sigma Yellow Belt certification in 2022, focusing on process improvement methodologies and quality management principles.\n\nThis certification supported manufacturing engineering work at PCC Structurals, enabling data-driven process optimization and waste reduction.",
+      "highlights": [
+        "Process improvement methodology",
+        "Quality management principles",
+        "Manufacturing optimization"
+      ],
+      "relatedLinks": [],
+      "media": [],
+      "contributors": [],
+      "mediaNeeded": false
+    },
+    {
+      "id": "joined-wyman-gordon-manufacturing-engineer-coop",
+      "slug": "joined-wyman-gordon-manufacturing-engineer-coop",
+      "era": "early-career",
+      "year": "2021",
+      "date": "2021-01-01",
+      "title": "Joined Wyman Gordon as Manufacturing Engineer Co-op",
+      "category": "career",
+      "importance": "supporting",
+      "location": "Worcester, MA",
+      "featured": false,
+      "summary": "Joined Wyman Gordon as a manufacturing engineering co-op supporting forging operations, compliance systems, and documentation digitization.",
+      "fullDescription": "Joined Wyman Gordon in January 2021 as a Manufacturing Engineer Co-op at an isothermal forging facility.\n\nSupported machining, heat treat, quality, and compliance teams while digitizing over a decade of training documentation.",
+      "highlights": [
+        "Digitized 14 years of training documentation",
+        "Supported compliance and audit workflows",
+        "Worked across manufacturing departments"
+      ],
+      "relatedLinks": [],
+      "media": [],
+      "contributors": [],
+      "mediaNeeded": false
+    },
+    {
+      "id": "theta-chi",
+      "slug": "theta-chi-leadership",
+      "era": "early-career",
+      "year": "2020-2022",
+      "date": "2020-09-01",
+      "title": "Theta Chi Fraternity Leadership",
+      "location": "Rochester, NY",
+      "category": "community",
+      "importance": "supporting",
+      "summary": "Held leadership and coordination roles. Managed events, budgets, and member relations.",
+      "fullDescription": "Zaal held leadership positions in Theta Chi at RIT—roles involving event coordination, budget management, and member relations. The fraternity operated like a small organization with real stakes.\n\nCoordinating 50+ members taught practical governance: how to run meetings that don't waste time, how to allocate limited resources fairly, how to handle conflict without destroying relationships.\n\nThese weren't blockchain skills, but they were coordination skills. The patterns repeat at every scale.",
+      "highlights": [
+        "Event Coordination",
+        "Budget Management",
+        "Member Relations"
+      ],
+      "relatedLinks": [],
+      "media": [],
+      "contributors": []
+    },
+    {
+      "id": "joined-me-engineering-electrical-coop",
+      "slug": "joined-me-engineering-electrical-coop",
+      "era": "early-career",
+      "year": "2020",
+      "date": "2020-01-01",
+      "title": "Joined M/E Engineering as Electrical Engineering Co-op",
+      "category": "career",
+      "importance": "supporting",
+      "location": "Rochester, NY",
+      "featured": false,
+      "summary": "Joined M/E Engineering as an electrical engineering co-op supporting CAD-based electrical design and contract drawing revisions.",
+      "fullDescription": "Joined M/E Engineering in early 2020 as an Electrical Engineering Co-op and CAD Operator.\n\nWorked on electrical contract drawings using Revit and MicroStation while applying NEMA standards.",
+      "highlights": [
+        "Produced and revised electrical contract drawings",
+        "Used Revit and MicroStation",
+        "Applied NEMA standards"
+      ],
+      "relatedLinks": [],
+      "media": [],
+      "contributors": [],
+      "mediaNeeded": false
+    },
+    {
+      "id": "rit-flag-football",
+      "slug": "rit-flag-football",
+      "era": "early-career",
+      "year": "2017-2022",
+      "date": "2017-09-01",
+      "title": "RIT Flag Football: Events Coordinator",
+      "location": "Rochester, NY",
+      "category": "community",
+      "importance": "optional",
+      "summary": "Executive board member. Organized tournaments, managed logistics, built team culture.",
+      "fullDescription": "Zaal served on the executive board of RIT's flag football club, handling event coordination across multiple seasons. The role involved tournament organization, equipment logistics, and team scheduling.\n\nThe club competed regionally, which meant coordinating travel, managing budgets, and representing RIT at external events. Small-scale, but real responsibility.\n\nThis was early practice in community coordination: getting people aligned, handling logistics, creating experiences that people remember.",
+      "highlights": [
+        "Executive Board",
+        "Tournament Organization",
+        "Regional Competition"
+      ],
+      "relatedLinks": [],
+      "media": [],
+      "contributors": []
+    },
+    {
+      "id": "started-college-education",
+      "slug": "started-college-education",
+      "era": "early-career",
+      "year": "2017-2022",
+      "date": "2017-09-01",
+      "title": "College Journey and RIT Engineering Path",
+      "category": "learning",
+      "importance": "core",
+      "featured": true,
+      "summary": "Started college in September 2017 and completed the RIT Electrical Engineering path, culminating in a B.S. in May 2022.",
+      "fullDescription": "Zaal began college in September 2017 and continued into Rochester Institute of Technology, where he pursued Electrical Engineering as his core academic path.\n\nThe college period built a foundation in systems thinking, controls, and applied engineering, while overlapping with internships and leadership activities that informed later execution style.\n\nThis journey concluded with completion of the B.S. in Electrical Engineering in May 2022 and transition into full-time automation engineering work.",
+      "highlights": [
+        "College Start: September 2017",
+        "RIT Electrical Engineering Path",
+        "B.S. Completed: May 2022",
+        "Built Systems + Controls Foundation"
+      ],
+      "relatedLinks": [],
+      "media": [],
+      "contributors": [],
+      "mediaNeeded": false,
+      "location": "Rochester, NY"
+    },
+    {
+      "id": "gdit-comtech-internship",
+      "slug": "gdit-comtech-internship",
+      "era": "early-career",
+      "year": "2017-2020",
+      "date": "2017-06-01",
+      "title": "GDIT / Comtech Internship",
+      "location": "Westwood, MA",
+      "category": "career",
+      "importance": "supporting",
+      "summary": "Technical Intern to Senior Technical Intern (2017-2020) across GDIT and Comtech, supporting NextGen 9-1-1 infrastructure, AWS/Terraform security changes, and field operations.",
+      "fullDescription": "From 2017 through 2020, Zaal held internship roles across General Dynamics IT and Comtech Telecommunications, primarily based in Westwood, MA (with additional work in Stoughton, MA).\n\n2017-2018 (Technical Intern, GDIT): supported NG911 response system work, assembled PSAP systems for QA before delivery, tested antivirus options for NG911 servers, and documented cabling/component flows for a third NG911 data center.\n\n2019 (Senior Technical Intern, Comtech): supported relocation of an active 911 call-taking center in Sandwich, MA; produced technical documentation for wiring and circuit tools; inventoried 7,000+ NG911 components across six Massachusetts depots; and supported project transition from GDIT to Comtech.\n\n2020 (Senior Technical Intern, Comtech): collaborated with cloud architects on production code changes, updated RDS Oracle versions in Terraform on AWS, modified repository code for data-center communication, and modularized WAF configuration code.\n\nThis internship pipeline built early experience in mission-critical systems, emergency infrastructure, technical writing, and cloud security execution.",
+      "highlights": [
+        "Summers 2017-2020",
+        "Westwood, MA + Stoughton, MA",
+        "NextGen 9-1-1 Infrastructure",
+        "7,000+ Components Inventoried",
+        "AWS/Terraform + WAF Changes"
+      ],
+      "relatedLinks": [],
+      "media": [],
+      "contributors": [],
+      "mediaNeeded": false
+    },
+    {
+      "id": "eagle-scout-award-earned",
+      "slug": "eagle-scout-award-earned",
+      "era": "foundations",
+      "year": "2016",
+      "date": "2016-09-01",
+      "title": "Eagle Scout Award Earned",
+      "category": "milestones",
+      "importance": "core",
+      "featured": false,
+      "summary": "Earned Eagle Scout rank in 2016 after completing a community infrastructure project at Hale Reservation in Westwood, MA.",
+      "fullDescription": "Earned the Eagle Scout Award in 2016, the highest rank in the Boy Scouts of America.\n\nThe culminating project improved safe access to the Nurses Station at Hale Reservation (Westwood, MA) by building erosion-prevention steps on a 65-foot sloped pathway.\n\nThe project mobilized 177 volunteer hours and was later recognized in the Fall 2016 Powissett Press newsletter.",
+      "highlights": [
+        "Eagle Scout (2016)",
+        "Hale Reservation Service Project",
+        "177 Volunteer Hours Mobilized",
+        "Recognized in Powissett Press (Fall 2016)"
+      ],
+      "relatedLinks": [],
+      "media": [],
+      "contributors": [],
+      "mediaNeeded": false
+    },
+    {
+      "id": "eagle-scout",
+      "slug": "eagle-scout-project",
+      "era": "foundations",
+      "year": "2015-2016",
+      "date": "2016-07-15",
+      "title": "Eagle Scout Rank & Senior Patrol Leader",
+      "category": "milestones",
+      "importance": "supporting",
+      "summary": "Served as Senior Patrol Leader (2015-2016) and completed Eagle Scout project at Hale Reservation, building erosion-prevention steps along a 65-foot path to the Nurses Station.",
+      "fullDescription": "Zaal served as Senior Patrol Leader from 2015 to 2016, coordinating troop activities, mentoring younger scouts, and managing execution of service initiatives.\n\nFor his Eagle Scout project (completed July 2016), he designed and led construction of erosion-prevention steps using lumber and gravel along a 65-foot sloped dirt path to the Nurses Station at Hale Reservation in Westwood, Massachusetts.\n\nThe project logged 177 volunteer hours in total, including 60 hours contributed directly by Zaal. This work established an early track record of planning, volunteer coordination, and measurable community impact.",
+      "highlights": [
+        "Senior Patrol Leader (2015-2016)",
+        "Eagle Scout Project Completed July 2016",
+        "65-foot Path Improvement at Hale Reservation",
+        "177 Total Volunteer Hours (60 Personal)"
+      ],
+      "relatedLinks": [],
+      "media": [],
+      "contributors": [],
+      "mediaNeeded": false
+    },
+    {
+      "id": "card-board-games-club",
+      "slug": "card-board-games-club-president",
+      "era": "foundations",
+      "year": "2014-2017",
+      "date": "2014-09-01",
+      "title": "Card & Board Games Club — President",
+      "location": "Xaverian High School",
+      "category": "community",
+      "importance": "supporting",
+      "summary": "President of the Card & Board Games Club at Xaverian High School (2014–2017). Weekly meetings, organized tournaments, community outreach, membership growth.",
+      "fullDescription": "At Xaverian High School, Zaal served as President of the Card & Board Games Club from 2014 to 2017. The role involved organizing weekly meetings, coordinating tournaments, conducting community outreach, and growing club membership.\n\nThis was early practice in community building: creating consistent programming, managing logistics, and fostering an environment where people wanted to participate. The skills—showing up regularly, coordinating events, growing a group—would later transfer directly to Web3 community work.\n\nExact membership numbers, tournament formats, and specific outreach activities: Unknown.",
+      "highlights": [
+        "President 2014–2017",
+        "Weekly Meetings",
+        "Tournament Organization",
+        "Membership Growth"
+      ],
+      "relatedLinks": [],
+      "media": [],
+      "contributors": [],
+      "mediaNeeded": false
+    },
+    {
+      "id": "mobed-training",
+      "slug": "mobed-training-india",
+      "era": "foundations",
+      "year": "2011",
+      "date": "2011-07-01",
+      "title": "Mobed Training in India",
+      "category": "learning",
+      "importance": "supporting",
+      "summary": "Completed Mobed (Zoroastrian priesthood) training in India as a teenager. Exact school, city, and curriculum details are Unknown.",
+      "fullDescription": "Long before engineering school or Web3, Zaal trained as a Mobed—a Zoroastrian priest. The training took place in India and involved memorization, ritual practice, and community service.\n\nThis experience introduced an early form of stewardship: being accountable to a community, preserving tradition, and leading ceremonies with care.\n\nExact training institution, city, and detailed curriculum: Unknown (approximately mid-2011).",
+      "highlights": [
+        "Mobed Training",
+        "Spiritual Stewardship",
+        "Approx. 2011"
+      ],
+      "relatedLinks": [],
+      "media": [],
+      "contributors": [],
       "mediaNeeded": false
     }
   ],
@@ -1744,7 +1791,7 @@
     "creditContributors": true
   },
   "metadata": {
-    "totalEvents": 62,
-    "lastUpdated": "2026-01-19"
+    "totalEvents": 61,
+    "lastUpdated": "2026-03-12"
   }
 }

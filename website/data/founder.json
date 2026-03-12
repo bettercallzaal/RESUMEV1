@@ -11,26 +11,44 @@
         "id": "rochester",
         "locationIcon": "🏫",
         "locationName": "Rochester, NY",
-        "duration": "2018-2022",
+        "duration": "2018 - May 2022",
         "company": "Rochester Institute of Technology",
-        "description": "Electrical Engineering. Five years learning to build systems that don't fail. Met Jango UU here—planted the seed for everything after.",
+        "description": "Electrical Engineering at RIT (GPA 3.3). Built systems-thinking across controls, electronics, and reliability. Graduated May 2022 and carried that discipline into capital automation and Web3 coordination.",
         "badges": [
-          { "text": "RIT Electrical Engineering", "class": "badge-secondary" },
-          { "text": "Automation Systems", "class": "badge-secondary" },
-          { "text": "Origin Vision", "class": "badge-secondary" }
+          {
+            "text": "RIT Electrical Engineering",
+            "class": "badge-secondary"
+          },
+          {
+            "text": "Automation Systems",
+            "class": "badge-secondary"
+          },
+          {
+            "text": "Origin Vision",
+            "class": "badge-secondary"
+          }
         ]
       },
       {
         "id": "portland",
         "locationIcon": "🌲",
         "locationName": "Portland, OR",
-        "duration": "2022-2024",
+        "duration": "July 2022 - July 2024",
         "company": "PCC Structurals",
-        "description": "Automation Engineer. $2M+ projects, zero-downtime requirements, FANUC robotics. Nights and weekends in PDX blockchain meetups. Two worlds started merging.",
+        "description": "Automation Engineer at PCC Structurals. Led capital projects up to $2M, including a $1.5M structured-light scanning initiative that reduced inspection timelines by 50% and increased throughput 7x. Worked across FANUC/ABB systems, PLC integration, and cross-functional vendor delivery.",
         "badges": [
-          { "text": "$2M+ Projects", "class": "badge-secondary" },
-          { "text": "PDX Blockchain", "class": "badge-secondary" },
-          { "text": "Web3 Discovery", "class": "badge-secondary" }
+          {
+            "text": "$2M+ Projects",
+            "class": "badge-secondary"
+          },
+          {
+            "text": "PDX Blockchain",
+            "class": "badge-secondary"
+          },
+          {
+            "text": "Web3 Discovery",
+            "class": "badge-secondary"
+          }
         ]
       },
       {
@@ -38,13 +56,22 @@
         "current": true,
         "locationIcon": "🏔️",
         "locationName": "Maine",
-        "duration": "2024+",
+        "duration": "August 2024 - Present",
         "company": "Jackson Laboratory",
-        "description": "Building automation for biomedical research. Mission-critical systems, 24/7 uptime. Meanwhile, ZABAL takes shape. Maine is home now.",
+        "description": "Building Automation Technician at Jackson Laboratory. Maintain BAS/HVAC/fire systems in a 24/7 biomedical research environment, reducing downtime by 30% and improving operational efficiency by 15% through coordinated work with Maintenance, IT, and external vendors.",
         "badges": [
-          { "text": "ZABAL Development", "class": "badge-primary" },
-          { "text": "Local Communities", "class": "badge-primary" },
-          { "text": "Creator Economy", "class": "badge-primary" }
+          {
+            "text": "ZABAL Development",
+            "class": "badge-primary"
+          },
+          {
+            "text": "Local Communities",
+            "class": "badge-primary"
+          },
+          {
+            "text": "Creator Economy",
+            "class": "badge-primary"
+          }
         ]
       }
     ],
@@ -52,9 +79,26 @@
       "title": "Operating Range",
       "description": "Maine is home base. The work extends across the Northeast:",
       "hubs": [
-        { "icon": "🏔️", "name": "Maine", "role": "Home base, daily building" },
-        { "icon": "🏛️", "name": "Boston", "role": "DAO ties, Zoroastrian community" },
-        { "icon": "🗽", "name": "NYC", "role": "ZAO-PALOOZA, NFT NYC" }
+        {
+          "icon": "🏔️",
+          "name": "Maine",
+          "role": "Home base, daily building"
+        },
+        {
+          "icon": "🏛️",
+          "name": "Boston",
+          "role": "DAO ties, Zoroastrian community"
+        },
+        {
+          "icon": "🗽",
+          "name": "NYC",
+          "role": "ZAO-PALOOZA, NFT NYC"
+        },
+        {
+          "icon": "🏡",
+          "name": "Westwood, MA",
+          "role": "Hometown and early leadership roots"
+        }
       ]
     }
   },
@@ -67,8 +111,18 @@
         "icon": "🦅",
         "title": "Leadership Foundation",
         "items": [
-          { "label": "Eagle Scout", "text": "Learned to lead projects, coordinate people, and finish what you start." },
-          { "label": "Former Zoroastrian Priest", "text": "Trained in ritual, community coordination, and cultural stewardship. Different context, same skills." }
+          {
+            "label": "Eagle Scout",
+            "text": "Learned to lead projects, coordinate people, and finish what you start."
+          },
+          {
+            "label": "Former Zoroastrian Priest",
+            "text": "Trained in ritual, community coordination, and cultural stewardship. Different context, same skills."
+          },
+          {
+            "label": "National Ski Patrol",
+            "text": "500+ volunteer hours at Blue Hills Ski Area with training in safety, rescue techniques, and emergency care."
+          }
         ],
         "connection": "Community comes before code"
       },
@@ -77,8 +131,14 @@
         "icon": "⚙️",
         "title": "Industrial Discipline",
         "items": [
-          { "label": "Automation Engineering", "text": "Systems that cannot fail. Zero-downtime requirements. Rigorous testing before deployment." },
-          { "label": "Corporate Track Record", "text": "GDIT, PCC Structurals, Jackson Laboratory. Scaling reliable systems under real constraints." }
+          {
+            "label": "Automation Engineering",
+            "text": "Systems that cannot fail. Zero-downtime requirements. Rigorous testing before deployment."
+          },
+          {
+            "label": "Corporate Track Record",
+            "text": "GDIT/Comtech, PCC Structurals, and Jackson Laboratory. Delivered mission-critical systems under uptime, budget, and compliance constraints (IBC, NFPA, OSHA)."
+          }
         ],
         "connection": "Zero exploits, zero excuses"
       },
@@ -87,8 +147,14 @@
         "icon": "🔥",
         "title": "Zoroastrian Heritage",
         "items": [
-          { "label": "ZAGBA Community", "text": "Active in Zoroastrian Association of Greater Boston Area. Cultural roots that ground the work." },
-          { "label": "Core Principle", "text": "\"Good thoughts, good words, good deeds.\" Applied to every system, every community, every decision." }
+          {
+            "label": "ZAGBA Community",
+            "text": "Active in Zoroastrian Association of Greater Boston Area. Cultural roots that ground the work."
+          },
+          {
+            "label": "Core Principle",
+            "text": "\"Good thoughts, good words, good deeds.\" Applied to every system, every community, every decision."
+          }
         ],
         "connection": "Build tools that help, not extract"
       }
@@ -121,12 +187,30 @@
     "statement": "ZABAL launches January 2026. Until then: weekly streams, governance sessions, community building, and shipping code. Roadmap is public. Development is live. Door is open.",
     "focusTitle": "What I'm Building Now:",
     "focusItems": [
-      { "icon": "🛠️", "text": "ZABAL core infrastructure" },
-      { "icon": "🌐", "text": "Solana + Base + Optimism integration" },
-      { "icon": "👥", "text": "First 100 ZABAL creators" },
-      { "icon": "📺", "text": "Weekly streams, public building" },
-      { "icon": "🏔️", "text": "Maine blockchain community" },
-      { "icon": "🤝", "text": "Farcaster + Pods.Media integration" }
+      {
+        "icon": "🛠️",
+        "text": "ZABAL core infrastructure"
+      },
+      {
+        "icon": "🌐",
+        "text": "Solana + Base + Optimism integration"
+      },
+      {
+        "icon": "👥",
+        "text": "First 100 ZABAL creators"
+      },
+      {
+        "icon": "📺",
+        "text": "Weekly streams, public building"
+      },
+      {
+        "icon": "🏔️",
+        "text": "Maine blockchain community"
+      },
+      {
+        "icon": "🤝",
+        "text": "Farcaster + Pods.Media integration"
+      }
     ]
   }
 }
