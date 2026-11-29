@@ -90,13 +90,13 @@ document.addEventListener('DOMContentLoaded', function() {
                 `
             },
             '2022': {
-                title: '2022: PCC Structurals + ZAO Founded',
+                title: '2022: PCC Structurals',
                 content: `
                     <h3>Dual Launch: Industrial Career + Web3 Ecosystem</h3>
                     <ul>
                         <li>Started as Automation Engineer managing $2M capital projects</li>
                         <li>Led $1.5M robotics scanning project achieving 7× throughput increase</li>
-                        <li>Founded The ZAO ecosystem with vision of democratizing technology</li>
+                        <li>The ZAO ecosystem started in January 2024 with the vision of democratizing technology</li>
                         <li>First smart contract deployments and community building experiments</li>
                     </ul>
                 `
