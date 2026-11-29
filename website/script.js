@@ -92,11 +92,10 @@ document.addEventListener('DOMContentLoaded', function() {
             '2022': {
                 title: '2022: PCC Structurals',
                 content: `
-                    <h3>Dual Launch: Industrial Career + Web3 Ecosystem</h3>
+                    <h3>Industrial Career + First Web3 Experiments</h3>
                     <ul>
                         <li>Started as Automation Engineer managing $2M capital projects</li>
                         <li>Led $1.5M robotics scanning project achieving 7× throughput increase</li>
-                        <li>The ZAO ecosystem started in January 2024 with the vision of democratizing technology</li>
                         <li>First smart contract deployments and community building experiments</li>
                     </ul>
                 `
@@ -122,6 +121,7 @@ document.addEventListener('DOMContentLoaded', function() {
                         <li>30% downtime reduction through systematic optimization</li>
                         <li>First responder for production incidents and crisis management</li>
                         <li>HVAC, fire systems, scientific equipment coordination</li>
+                        <li>The ZAO ecosystem started in January 2024 with the vision of democratizing technology</li>
                     </ul>
                 `
             },
